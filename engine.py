@@ -10,11 +10,11 @@ from google.genai import types
 from google.genai.errors import ClientError, ServerError
 from ddgs import DDGS
 
-# फ्री टियर के लिए प्राथमिकता के क्रम में मॉडल्स
+# उपलब्ध फ्री-टियर मॉडल्स की प्राथमिकता सूची
 CANDIDATE_MODELS = [
     "gemini-3.5-flash-lite",
-    "gemini-2.5-flash-lite",
-    "gemini-3-flash",
+    "gemini-3.5-flash",
+    "gemini-3-flash-preview",
 ]
 
 def load_config():
@@ -66,13 +66,29 @@ def free_web_search(queries, max_results=6):
                 evidence_bundle.append(f"### QUERY FAILED ({q}): {e}")
     return "\n".join(evidence_bundle)
 
+def discover_available_models(client):
+    """API Key के लिए वास्तव में उपलब्ध Gemini Flash मॉडल्स की सूची निकालता है"""
+    models = list(CANDIDATE_MODELS)
+    try:
+        for m in client.models.list():
+            name = getattr(m, "name", "").replace("models/", "")
+            methods = getattr(m, "supported_generation_methods", []) or []
+            if "flash" in name and "generateContent" in methods and name not in models:
+                models.append(name)
+    except Exception:
+        pass
+    return models
+
 def generate_with_fallback(client, prompt_text, temperature=0.25):
-    """429 कोटा, 404 मॉडल, या 503 सर्वर ओवरलोड आने पर अपने आप अगले फ्री मॉडल पर स्विच करता है"""
+    """503 सर्वर ओवरलोड या 429 कोटा आने पर बढ़ते इंतज़ार (Backoff) के साथ रीट्राय और फ़ॉलबैक करता है"""
+    models_to_try = discover_available_models(client)
     last_error = None
-    for model_name in CANDIDATE_MODELS:
-        for attempt in range(2):
+    wait_schedule = [15, 30, 45, 60]
+
+    for model_name in models_to_try:
+        for attempt in range(4):
             try:
-                print(f"  -> Calling {model_name} (attempt {attempt + 1})...")
+                print(f"  -> Calling {model_name} (attempt {attempt + 1}/4)...")
                 response = client.models.generate_content(
                     model=model_name,
                     contents=prompt_text,
@@ -81,17 +97,19 @@ def generate_with_fallback(client, prompt_text, temperature=0.25):
                 return response.text, model_name
             except ServerError as e:
                 last_error = e
-                print(f"  -> Server busy/503 on {model_name}. Waiting 15s before retry/fallback...")
-                time.sleep(15)
+                wait_sec = wait_schedule[min(attempt, len(wait_schedule) - 1)]
+                print(f"  -> Server busy (503) on {model_name}. Waiting {wait_sec}s before retry...")
+                time.sleep(wait_sec)
             except ClientError as e:
                 last_error = e
                 err_str = str(e)
                 if "404" in err_str:
-                    print(f"  -> {model_name} unavailable (404), trying next model...")
+                    print(f"  -> {model_name} not enabled (404), trying next model...")
                     break
                 if "429" in err_str:
-                    print(f"  -> Quota limit (429) on {model_name}. Waiting 25s before retry/fallback...")
-                    time.sleep(25)
+                    wait_sec = wait_schedule[min(attempt, len(wait_schedule) - 1)] + 10
+                    print(f"  -> Quota limit (429) on {model_name}. Waiting {wait_sec}s...")
+                    time.sleep(wait_sec)
                 else:
                     raise
     raise RuntimeError(f"All candidate models failed. Last error: {last_error}")
@@ -189,7 +207,6 @@ Execute ONLY PHASE 0, PHASE 1, and PHASE 2 right now using the retrieved live US
 """
     cheap_screen_output, used_model_1 = generate_with_fallback(client, step1_instruction, temperature=0.3)
 
-    # शॉर्टलिस्ट के लिए डीप-रिसर्च क्वेरीज़ निकालना
     followup_queries = [
         line.replace("SEARCH_QUERY:", "").strip()
         for line in cheap_screen_output.splitlines()
@@ -206,7 +223,6 @@ Execute ONLY PHASE 0, PHASE 1, and PHASE 2 right now using the retrieved live US
     print(f"[{timestamp_str}] Step 1.5: Running {len(followup_queries)} targeted deep-research searches...")
     deep_signals_text = free_web_search(followup_queries, max_results=5)
 
-    # Free Tier RPM लिमिट से बचने के लिए 15 सेकंड का कूलडाउन
     time.sleep(15)
 
     # ---------------------------------------------------------
@@ -233,7 +249,6 @@ Now execute PHASE 3, PHASE 4, PHASE 5, PHASE 6, and PHASE 7 for the shortlisted 
 """
     final_output, used_model_2 = generate_with_fallback(client, step2_instruction, temperature=0.2)
 
-    # आउटपुट सेव करना
     os.makedirs("output", exist_ok=True)
     report_path = f"output/report_{timestamp_str}.md"
     json_path = f"output/slate_{timestamp_str}.json"
