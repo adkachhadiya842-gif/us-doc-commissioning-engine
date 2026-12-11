@@ -4,9 +4,9 @@ on:
   workflow_dispatch:       # मोबाइल से मैन्युअल चलाने के लिए
   push:
     paths:
-      - 'config.yaml'      # config.yaml बदलते ही Stage 1 + Stage 2 दोनों ऑटो-रन होंगे
+      - 'config.yaml'      # config.yaml मैन्युअल एडिट करने पर तुरंत रन होगा
   schedule:
-    - cron: '0 13 * * 1'   # हर सोमवार सुबह 8:00 AM US Eastern पर ऑटो-रन
+    - cron: '0 13 * * *'   # हर रोज़ (Daily) सुबह 8:00 AM US Eastern (6:30 PM IST) पर ऑटो-रन
 
 permissions:
   contents: write
@@ -43,6 +43,6 @@ jobs:
         run: |
           git config --global user.name "Documentary-Pipeline-Bot"
           git config --global user.email "bot@users.noreply.github.com"
-          git add output/
-          git commit -m "Pipeline Run (Stage 1 + Stage 2): $(date -u +'%Y-%m-%d %H:%M UTC')" || echo "No new changes"
+          git add output/ config.yaml
+          git commit -m "Daily Pipeline Run (Stage 1 + Stage 2): $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]" || echo "No new changes"
           git push
