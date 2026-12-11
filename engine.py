@@ -2,12 +2,20 @@ import os
 import json
 import yaml
 import re
+import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from google import genai
 from google.genai import types
+from google.genai.errors import ClientError
+from ddgs import DDGS
 
-MODEL_NAME = "gemini-3.5-flash-lite"
+# फ्री टियर के लिए प्राथमिकता के क्रम में मॉडल्स
+CANDIDATE_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash-lite",
+    "gemini-3-flash",
+]
 
 def load_config():
     with open("config.yaml", "r", encoding="utf-8") as f:
@@ -41,6 +49,49 @@ EXCLUDED_TOPICS: {json.dumps(cfg.get('EXCLUDED_TOPICS', []))}
 PREFERRED_STORY_TYPES: {json.dumps(cfg.get('PREFERRED_STORY_TYPES', []))}
 """
 
+def free_web_search(queries, max_results=6):
+    """बिना किसी API कोटा के DuckDuckGo से लाइव US सिग्नल और सोर्स निकालता है"""
+    evidence_bundle = []
+    with DDGS() as ddgs:
+        for q in queries:
+            try:
+                results = list(ddgs.text(q, region="us-en", timelimit="m", max_results=max_results))
+                evidence_bundle.append(f"### QUERY: {q}")
+                for r in results:
+                    evidence_bundle.append(
+                        f"- Title: {r.get('title')}\n  URL: {r.get('href')}\n  Snippet: {r.get('body')}"
+                    )
+                time.sleep(1.5)
+            except Exception as e:
+                evidence_bundle.append(f"### QUERY FAILED ({q}): {e}")
+    return "\n".join(evidence_bundle)
+
+def generate_with_fallback(client, prompt_text, temperature=0.25):
+    """429 कोटा या 404 मॉडल एरर आने पर अपने आप अगले फ्री मॉडल पर स्विच करता है"""
+    last_error = None
+    for model_name in CANDIDATE_MODELS:
+        for attempt in range(2):
+            try:
+                print(f"  -> Calling {model_name} (attempt {attempt + 1})...")
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt_text,
+                    config=types.GenerateContentConfig(temperature=temperature),
+                )
+                return response.text, model_name
+            except ClientError as e:
+                last_error = e
+                err_str = str(e)
+                if "404" in err_str:
+                    print(f"  -> {model_name} unavailable (404), trying next model...")
+                    break
+                if "429" in err_str:
+                    print(f"  -> Quota limit (429) on {model_name}. Waiting 25s before retry/fallback...")
+                    time.sleep(25)
+                else:
+                    raise
+    raise RuntimeError(f"All candidate models failed. Last error: {last_error}")
+
 def extract_json_and_report(text):
     json_match = re.search(r'(\{\s*"version"\s*:\s*"5\.0".*\})', text, re.DOTALL)
     parsed_json = None
@@ -67,63 +118,88 @@ def run_pipeline():
     timestamp_str = et_now.strftime("%Y-%m-%d_%H-%M-ET")
 
     config_block = build_config_block(cfg, signal_date_et)
-    search_tool = types.Tool(google_search=types.GoogleSearch())
+    theme = cfg.get("THEME", "US corporate and financial investigation")
+
+    # ---------------------------------------------------------
+    # STEP 0: लाइव US सिग्नल गैदरिंग (100% Free Web Search)
+    # ---------------------------------------------------------
+    print(f"[{timestamp_str}] Step 0: Gathering live US signals via free web search...")
+    broad_queries = [
+        f"{theme} SEC DOJ FTC enforcement action 2026",
+        f"{theme} class action lawsuit investigation United States",
+        f"{theme} whistleblower federal register GAO report",
+        f"{theme} consumer fraud scandal US news",
+    ]
+    live_signals_text = free_web_search(broad_queries, max_results=6)
 
     # ---------------------------------------------------------
     # STEP 1: PHASE 0, PHASE 1 (Decomposition) & PHASE 2 (Cheap Screen)
     # ---------------------------------------------------------
-    print(f"[{timestamp_str}] Running Step 1: Phase 0-2 (Cheap Screen) using {MODEL_NAME}...")
+    print(f"[{timestamp_str}] Step 1: Phase 0-2 (Cheap Screen)...")
     step1_instruction = f"""
 {base_prompt}
 
 {config_block}
 
+RETRIEVED LIVE US WEB EVIDENCE (TIER A SEARCH RESULTS):
+{live_signals_text}
+
 EXECUTION DIRECTIVE FOR THIS CALL:
-Execute ONLY PHASE 0, PHASE 1, and PHASE 2 right now.
+Execute ONLY PHASE 0, PHASE 1, and PHASE 2 right now using the retrieved live US web evidence above.
 - Current US Eastern Timestamp: {et_now.isoformat()} | UTC Timestamp: {utc_now.isoformat()}
+- Declare Tool Capability truthfully: Web search snippets retrieved via DuckDuckGo US index; full paywalled dockets/Trends exact numbers are Tier B/unverified unless present in snippets.
 - Decompose the theme into 5-6 distinct sub-themes.
 - Generate 12-15 candidates and run the CHEAP SCREEN (Gates R1, R2, R4, R5 + DEDUPE against COVERED_TOPICS).
 - Advance AT MOST 5 candidates (max 2 per sub-theme) to the shortlist.
-- Output a clean structured markdown summary of Phase 0, Phase 1, the Rejected Cheap-Screen candidates (with 1-line killer reasons), and the 5 Shortlisted candidates ready for Phase 3 Deep Research.
+- Output:
+  1) Structured Markdown summary of Phase 0, Phase 1, Rejected Cheap-Screen candidates (with 1-line killer reasons), and the 5 Shortlisted candidates.
+  2) At the very end, output 6 targeted follow-up search queries (1 per line, prefixed with `SEARCH_QUERY:`) to verify primary/institutional records for the shortlisted candidates.
 """
-    step1_response = client.models.generate_content(
-        model=MODEL_NAME,
-        contents=step1_instruction,
-        config=types.GenerateContentConfig(
-            tools=[search_tool],
-            temperature=0.3,
-        )
-    )
-    cheap_screen_output = step1_response.text
+    cheap_screen_output, used_model_1 = generate_with_fallback(client, step1_instruction, temperature=0.3)
+
+    # शॉर्टलिस्ट के लिए डीप-रिसर्च क्वेरीज़ निकालना
+    followup_queries = [
+        line.replace("SEARCH_QUERY:", "").strip()
+        for line in cheap_screen_output.splitlines()
+        if line.strip().startswith("SEARCH_QUERY:")
+    ][:6]
+
+    if not followup_queries:
+        followup_queries = [
+            f"{theme} SEC filing complaint PDF",
+            f"{theme} DOJ press release indictment",
+            f"{theme} FTC complaint consent order",
+        ]
+
+    print(f"[{timestamp_str}] Step 1.5: Running {len(followup_queries)} targeted deep-research searches...")
+    deep_signals_text = free_web_search(followup_queries, max_results=5)
+
+    # Free Tier RPM लिमिट से बचने के लिए 15 सेकंड का कूलडाउन
+    time.sleep(15)
 
     # ---------------------------------------------------------
     # STEP 2: PHASE 3 to PHASE 7 (Deep Research, Scoring, Verdicts & Final JSON)
     # ---------------------------------------------------------
-    print(f"[{timestamp_str}] Running Step 2: Phase 3-7 (Deep Research & Commissioning) using {MODEL_NAME}...")
+    print(f"[{timestamp_str}] Step 2: Phase 3-7 (Deep Research & Commissioning)...")
     step2_instruction = f"""
 {base_prompt}
 
 {config_block}
 
-PREVIOUSLY COMPLETED PHASE 0-2 SHORTLIST (USE THIS EXACT SHORTLIST):
+PREVIOUSLY COMPLETED PHASE 0-2 SHORTLIST:
 {cheap_screen_output}
+
+TARGETED DEEP-RESEARCH EVIDENCE FOR SHORTLISTED CANDIDATES:
+{deep_signals_text}
 
 EXECUTION DIRECTIVE FOR THIS CALL:
 Now execute PHASE 3, PHASE 4, PHASE 5, PHASE 6, and PHASE 7 for the shortlisted candidates above.
 - Current US Eastern Timestamp: {et_now.isoformat()} | UTC Timestamp: {utc_now.isoformat()}
-- Use Google Search to verify primary/institutional sources (SEC, DOJ, FTC, court dockets, Congress, major US news) across at least 2-3 independent layers per candidate.
+- Ground every claim ONLY in the retrieved URLs and facts above. Never invent URLs, dates, or precise numbers not present in the evidence; label any unretrieved metrics as null/UNAVAILABLE per Section 2 & Section 14 NULL MATH rules.
 - Strictly enforce all HARD GATES (R1-R10), NULL MATH for Score B, and VERDICT ENGINE rules.
 - Output the complete Section 18 REPORT BODY, the exact valid Section 18 JSON object, and the Section 20 CLOSING BLOCK.
 """
-    step2_response = client.models.generate_content(
-        model=MODEL_NAME,
-        contents=step2_instruction,
-        config=types.GenerateContentConfig(
-            tools=[search_tool],
-            temperature=0.2,
-        )
-    )
-    final_output = step2_response.text
+    final_output, used_model_2 = generate_with_fallback(client, step2_instruction, temperature=0.2)
 
     # आउटपुट सेव करना
     os.makedirs("output", exist_ok=True)
@@ -132,7 +208,8 @@ Now execute PHASE 3, PHASE 4, PHASE 5, PHASE 6, and PHASE 7 for the shortlisted 
     latest_json_path = "output/latest_slate.json"
 
     with open(report_path, "w", encoding="utf-8") as f:
-        f.write(f"# US Documentary Commissioning Report ({signal_date_et})\n\n")
+        f.write(f"# US Documentary Commissioning Report ({signal_date_et})\n")
+        f.write(f"_Models used: Step 1 = `{used_model_1}`, Step 2 = `{used_model_2}`_\n\n")
         f.write("## Phase 0-2 Cheap Screen Log\n\n")
         f.write(cheap_screen_output + "\n\n---\n\n")
         f.write("## Phase 3-7 Deep Research & Final Slate\n\n")
