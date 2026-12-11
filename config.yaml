@@ -1,0 +1,25 @@
+OUTPUT_LANGUAGE: "English (US)"
+FORMAT: "Faceless Investigative Documentary"
+DURATION: "18-24 minutes"
+THEME: "Corporate Espionage, Financial Crime & Regulatory Failures"
+TONE: "Investigative, authoritative, cinematic (Vox Explained meets Alex Gibney)"
+VISUAL_STYLE: "2D minimalist vector motion graphics, archival documents, dark UI"
+PRODUCTION_METHOD: "Automated AI visuals + motion graphics + ElevenLabs narration"
+BATCH_SIZE: 3
+LEAD_TIME_DAYS: 21
+CAPACITY: 4
+CHANNEL_BASELINE_VIEWS: null
+CHANNEL_SUBSCRIBERS: null
+MONETIZATION_PRIORITY: "high"
+RESEARCH_BUDGET: "6 searches + 4 scrapes per shortlisted candidate"
+CHANNEL_POSITIONING: "Exposing hidden financial and corporate mechanisms affecting everyday Americans"
+COVERED_TOPICS:
+  - "2008 Subprime Mortgage Crisis"
+  - "Enron Accounting Scandal"
+EXCLUDED_TOPICS:
+  - "Partisan election campaigning"
+  - "Graphic violent crime"
+PREFERRED_STORY_TYPES:
+  - "Regulatory loopholes"
+  - "Whistleblower SEC/DOJ filings"
+  - "Systemic consumer fraud"
