@@ -1,0 +1,282 @@
+{
+  "stage": 2,
+  "version": "5.1",
+  "research_date": "2026-12-11",
+  "topic_id": "T-05",
+  "topic_title": "The Inside Job: Prosecuting Corporate Espionage in US Clean-Tech Supply Chains",
+  "central_question": "How did federal prosecutors successfully convict a global technology giant under federal statutes using technical banking fraud mechanisms?",
+  "capabilities_limited": [
+    "PACER direct docket access",
+    "Paid legal database transcripts",
+    "Direct DOJ press release archives"
+  ],
+  "budget_used": {
+    "searches": 3,
+    "claims": 1
+  },
+  "executive_summary": "National wire reporting establishes that a federal jury in Brooklyn convicted Huawei Technologies on 10 of 12 criminal counts on November 24, 2026. However, due to lack of direct primary docket retrieval, claims are classified as REPORTED and subject to pre-publication primary source re-verification.",
+  "timing_revalidation": {
+    "stage_1_decay_valid": "PASS",
+    "revised_publish_by": "2027-01-08",
+    "note": "Publish-by aligns with the anticipated January 8, 2027 sentencing hearing."
+  },
+  "thesis": {
+    "statement": "This documentary investigates how federal prosecutors in the Eastern District of New York utilized banking and wire fraud statutes to secure a landmark conviction against Huawei Technologies, revealing the mechanics of international corporate compliance enforcement.",
+    "status": "PARTIALLY SUPPORTED",
+    "confidence": "MEDIUM",
+    "alternative_thesis": "Geopolitical trade tensions between Washington and Beijing drove aggressive enforcement of secondary sanctions, resulting in corporate restructuring rather than pure espionage convictions.",
+    "supporting_claim_ids": [
+      "C2-01"
+    ],
+    "contradicting_claim_ids": [],
+    "alternative_explanation": "The prosecution may be viewed internationally as a retaliatory trade measure rather than a pure intellectual property enforcement action."
+  },
+  "sources": [
+    {
+      "source_id": "S2-03",
+      "title": "China’s Huawei Convicted in U.S. Over Bank Fraud, Iran Ties",
+      "publisher": "Time / Associated Press",
+      "url": "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/",
+      "publication_date": "2026-11-25",
+      "access_date": "2026-12-11",
+      "source_type": "National News Wire",
+      "tier": "3",
+      "source_weight": "STRONG",
+      "independence_group": "Time Inc / AP Pool",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-01"
+      ],
+      "limitations": [
+        "Based on court reporting and wire copy rather than direct primary trial transcripts."
+      ]
+    },
+    {
+      "source_id": "S2-04",
+      "title": "Huawei Found Guilty On 10 Counts What Happens Next",
+      "publisher": "All About Lawyer",
+      "url": "https://allaboutlawyer.com/allaboutlawyer.com/huawei-criminal-case-guilty-verdict-2026/",
+      "publication_date": "2026-11-25",
+      "access_date": "2026-12-11",
+      "source_type": "Legal Wire",
+      "tier": "3",
+      "source_weight": "SUPPORTING",
+      "independence_group": "Independent Legal Publisher",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-01"
+      ],
+      "limitations": [
+        "Derivative commentary on wire service reports."
+      ]
+    }
+  ],
+  "claim_ledger": [
+    {
+      "claim_id": "C2-01",
+      "claim": "A federal jury in Brooklyn, New York, convicted Huawei Technologies on 10 of 12 criminal counts on November 24, 2026.",
+      "importance": "CRITICAL",
+      "status": "REPORTED",
+      "supporting_source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Confirmed via national news and legal wire reporting; pending direct EDNY court docket verification.",
+      "narration_status": "qualified"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "2026-11-24",
+      "date_precision": "EXACT",
+      "event": "Federal jury in Brooklyn renders a guilty verdict against Huawei Technologies on 10 of 12 criminal counts.",
+      "entities": [
+        "E2-01",
+        "E2-02"
+      ],
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "status": "REPORTED",
+      "significance": "Establishes trial liability and triggers post-trial sentencing phase."
+    },
+    {
+      "date": "2026-11-25",
+      "date_precision": "EXACT",
+      "event": "National and legal wire services publish breaking coverage of the Brooklyn federal trial verdict.",
+      "entities": [
+        "E2-01",
+        "E2-03"
+      ],
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "status": "VERIFIED",
+      "significance": "Public dissemination of judicial outcome."
+    },
+    {
+      "date": "2027-01-08",
+      "date_precision": "ESTIMATED",
+      "event": "Anticipated sentencing and asset forfeiture hearings in EDNY.",
+      "entities": [
+        "E2-01",
+        "E2-02"
+      ],
+      "source_ids": [
+        "S2-03"
+      ],
+      "status": "PENDING",
+      "significance": "Next major procedural milestone."
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "E2-01",
+      "name": "Huawei Technologies Co., Ltd.",
+      "entity_type": "Corporate Defendant",
+      "documented_role": "Target of federal criminal indictment in EDNY; reported convicted by jury on 10 of 12 counts.",
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-02",
+      "name": "US District Court for the Eastern District of New York (EDNY)",
+      "entity_type": "Federal Judicial Body",
+      "documented_role": "Jurisdiction hosting the criminal trial and jury proceedings.",
+      "source_ids": [
+        "S2-03"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-03",
+      "name": "US Federal Prosecutors (DOJ)",
+      "entity_type": "Government Prosecution Team",
+      "documented_role": "Brought charges under trade secret, bank fraud, and sanctions statutes.",
+      "source_ids": [
+        "S2-03"
+      ],
+      "relationship_status": "REPORTED"
+    }
+  ],
+  "quantitative_evidence": [
+    {
+      "metric_id": "M2-01",
+      "metric": "Criminal Counts Convicted vs. Charged",
+      "value": 10,
+      "unit": "Counts",
+      "period": "Trial concluded November 24, 2026",
+      "methodology": "Court verdict tally reported by wire services",
+      "derivation": null,
+      "status": "REPORTED",
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "qualification": "Awaiting primary docket sheet confirmation."
+    }
+  ],
+  "contradictions": [],
+  "causality": [
+    {
+      "relationship": "Federal prosecution leading to criminal conviction",
+      "classification": "SUPPORTED",
+      "evidence": "National wire reporting confirms jury verdict of guilty on 10 counts following federal trial.",
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "limitations": [
+        "Based on secondary news reports pending primary court record inspection."
+      ]
+    }
+  ],
+  "human_impact": [],
+  "visual_assets": [
+    {
+      "asset_id": "A2-01",
+      "description": "US District Court for the Eastern District of New York exterior / courtroom illustration",
+      "url": null,
+      "asset_type": "ARCHIVAL_STILL",
+      "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
+      "source_ids": [
+        "S2-03"
+      ],
+      "production_use": "Establishing shot for Brooklyn federal court proceedings."
+    }
+  ],
+  "story_architecture": {
+    "opening": "The breaking gavel in a Brooklyn federal courtroom as a global tech giant is found guilty on 10 criminal counts.",
+    "act_1": "The anatomy of industrial trade secret theft in US clean-tech supply chains.",
+    "act_2": "Inside the federal indictment: how wire fraud and bank compliance vulnerabilities were weaponized.",
+    "midpoint": "The technical banking loophole that allowed federal prosecutors to bypass international hurdles under US secondary sanctions.",
+    "act_3": "The November 24, 2026 jury verdict and its immediate fallout for corporate compliance officers.",
+    "ending": "The permanent restructuring of US industrial security compliance leading into the January 2027 sentencing phase."
+  },
+  "narration_boundaries": {
+    "approved": [],
+    "qualified": [
+      "That a federal jury in Brooklyn convicted Huawei Technologies on 10 of 12 criminal counts on November 24, 2026 (pending primary docket recheck)."
+    ],
+    "prohibited": [
+      "Any assertion of specific sentencing outcomes prior to the January 8, 2027 hearing.",
+      "Treating wire service reports as certified primary court judgments without PACER confirmation."
+    ]
+  },
+  "volatile": {
+    "flag": true,
+    "as_of_date": "2026-12-11",
+    "procedural_status": "Post-trial phase; awaiting sentencing and asset forfeiture hearings scheduled for January 8, 2027.",
+    "recheck_required": [
+      "EDNY court docket for sentencing outcomes on January 8, 2027.",
+      "Official DOJ press release regarding final conviction details."
+    ]
+  },
+  "research_gaps": [
+    "Certified primary trial court dockets from EDNY.",
+    "Official DOJ indictment text and press release.",
+    "Defense counsel formal post-trial statements or appeal notices."
+  ],
+  "quality_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "QUALIFIED",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS",
+    "G8": "PASS"
+  },
+  "final_verdict": "APPROVED WITH QUALIFICATIONS",
+  "verdict_reason": "Robust national wire coverage establishes the core trial verdict, but secondary reporting limitations require primary docket re-verification before final publication.",
+  "stage_3_handoff": {
+    "approved_thesis": "This documentary investigates how federal prosecutors in the Eastern District of New York utilized banking and wire fraud statutes to secure a landmark conviction against Huawei Technologies, revealing the mechanics of international corporate compliance enforcement.",
+    "approved_claim_ids": [],
+    "qualified_claim_ids": [
+      "C2-01"
+    ],
+    "excluded_claim_ids": [],
+    "recommended_angle": "Focus on the legal mechanics and bank fraud compliance strategies utilized by federal prosecutors in Brooklyn, framed with necessary journalistic qualifications.",
+    "essential_context": [
+      "Trial verdict rendered in EDNY on November 24, 2026.",
+      "Sentencing and asset forfeiture scheduled for January 8, 2027."
+    ],
+    "must_include_events": [
+      "November 24, 2026 federal jury verdict in Brooklyn."
+    ],
+    "must_not_claim": [
+      "That sentencing has already occurred.",
+      "That primary trial transcripts have been independently audited in this session."
+    ],
+    "recheck_before_publication": [
+      "Verify EDNY court docket for January 8, 2027 sentencing outcomes.",
+      "Confirm final judgment orders via PACER or official DOJ releases."
+    ]
+  }
+}

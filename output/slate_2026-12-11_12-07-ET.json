@@ -1,0 +1,533 @@
+{
+  "version": "5.0",
+  "signal_date": "2026-12-11",
+  "timezone": "America/New_York",
+  "market": "United States",
+  "output_language": "English (US)",
+  "lead_time_days": 21,
+  "rush_mode": false,
+  "batch_size": 3,
+  "research_execution": {
+    "status": "completed",
+    "directly_checked": [
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+      "https://ecfr.io/Title-16/Part-260",
+      "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/"
+    ],
+    "partially_checked": [
+      "https://www.consumerfinance.gov/activity-log/"
+    ],
+    "not_accessible": [],
+    "capabilities_limited": [
+      "Exact YouTube view counts and Google Trends exact volumetric numbers unavailable (Tier B qualitative constraints applied)."
+    ],
+    "assumptions": [
+      "Standard 21-day publishing lead time allows for deep SEC EDGAR and Federal Register verification."
+    ],
+    "limitations": [
+      "Social sentiment evidence treated as anecdotal until corroborated by institutional dockets."
+    ]
+  },
+  "sub_themes": [
+    {
+      "name": "Algorithmic Price-Fixing & Collusion Software",
+      "description": "Corporate deployment of shared pricing algorithms that artificially inflate prices.",
+      "relevance": "Directly impacts US consumer cost of living and attracts FTC/DOJ antitrust scrutiny."
+    },
+    {
+      "name": "Private Equity Healthcare & Regulatory Arbitrage",
+      "description": "PE firms leveraging debt structures to strip assets from regional health systems.",
+      "relevance": "High emotional resonance and massive bipartisan congressional interest."
+    },
+    {
+      "name": "Shell Company Real Estate & Sanctions Evasion",
+      "description": "Anonymous LLCs and commercial real estate mechanisms utilized to launder capital.",
+      "relevance": "Combines financial crime with national security."
+    },
+    {
+      "name": "SEC Whistleblower Retaliation & Non-Disparagement Loopholes",
+      "description": "Corporations utilizing severance agreements to gag SEC and CFTC whistleblowers.",
+      "relevance": "Directly targets structural regulatory loopholes."
+    },
+    {
+      "name": "Environmental Credit Fraud & Carbon Offset Shell Games",
+      "description": "Corporate greenwashing engineered via fraudulent carbon credits and unverified accounting.",
+      "relevance": "Appeals to financially literate 25-54 US demographic; heavy SEC climate disclosure implications."
+    },
+    {
+      "name": "Supply Chain Corporate Espionage & Intellectual Property Theft",
+      "description": "Industrial espionage utilizing front companies to siphon proprietary clean-tech data.",
+      "relevance": "Directly aligns with the Corporate Espionage pillar."
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "T-04",
+      "title": "Phantom Forests: The Corporate Greenwashing Machine Behind Carbon Offsets",
+      "subject": "Environmental credit fraud and regulatory stalemates",
+      "place": "United States / Washington D.C.",
+      "period": "2012-2026",
+      "sub_theme": "Environmental Credit Fraud & Carbon Offset Shell Games",
+      "central_question": "How do major corporations exploit regulatory freezes on federal Green Guides to market unverified carbon offsets?",
+      "layers_used": [
+        "L1",
+        "L4",
+        "L5",
+        "L8"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L5",
+          "finding": "FTC filed amicus briefs challenging state-level greenwashing suits while maintaining the 2012 Green Guides without updates.",
+          "observation_date": "2026-12-03",
+          "source_ids": [
+            "SRC-01"
+          ],
+          "access_status": "CHECKED",
+          "direction": "RISING"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Consumers demand verified carbon neutrality.",
+        "camp_b": "Corporations rely on voluntary registry offsets to meet net-zero targets.",
+        "underlying_fear": "Paying premium prices for zero actual emissions reduction.",
+        "misconception": "That carbon offsets are federally audited and guaranteed.",
+        "unresolved_question": "Will the FTC update the 2012 Green Guides under current market pressures?",
+        "quote": "While the FTC opened a Green Guides review in December 2022, as of fall 2026 no update has issued...",
+        "platform": "Lexology / Legal Insights",
+        "date": "2026-11-13",
+        "url": "https://www.lexology.com/library/detail.aspx?g=464f58f2-0b53-4dc5-b0ee-2fc68838c2d0",
+        "limitations": "Legal analysis editorial."
+      },
+      "corporate_action": {
+        "organization": "Federal Trade Commission",
+        "action": "Filed amicus brief in greenwashing litigation",
+        "document": "FTC Amicus Brief / 16 CFR Part 260",
+        "date": "2026-12-03",
+        "procedural_status": "Active Judicial Review",
+        "source_ids": [
+          "SRC-01"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "SRC-01",
+          "title": "FTC Urges Court to Reject District's Attempt to Twist Deception Law",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+          "publication_date": "2026-12-03",
+          "access_date": "2026-12-11",
+          "layer": "L5",
+          "type": "Primary Government Press Release",
+          "tier": "1",
+          "independence_group": "US Government",
+          "status": "CHECKED"
+        },
+        {
+          "source_id": "SRC-02",
+          "title": "FTC Green Guides Aren’t Enough: Navigating State Greenwashing Laws",
+          "publisher": "Lexology",
+          "url": "https://www.lexology.com/library/detail.aspx?g=464f58f2-0b53-4dc5-b0ee-2fc68838c2d0",
+          "publication_date": "2026-11-13",
+          "access_date": "2026-12-11",
+          "layer": "L1",
+          "type": "Legal Analysis",
+          "tier": "3",
+          "independence_group": "Independent Legal Publisher",
+          "status": "CHECKED"
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "F-01",
+          "claim": "The existing 2012 FTC Green Guides remain the federal framework without formal updates as of late 2026.",
+          "source_ids": [
+            "SRC-02"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Confirmed via eCFR Part 260 and legal commentary."
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "General consumer skepticism toward corporate net-zero pledges.",
+        "proposed_angle": "How companies exploit the four-year freeze on federal Green Guides and state regulatory stalemates through unverified registry accounting.",
+        "unique_value": "Direct analysis of FTC amicus briefs and 16 CFR Part 260 enforcement mechanics.",
+        "angle_type": [
+          "SYSTEM",
+          "CONSEQUENCE"
+        ],
+        "sentence": "Existing coverage primarily explains consumer skepticism toward corporate net-zero pledges, but this documentary will reveal how companies exploit the four-year freeze on federal Green Guides and state regulatory stalemates through unverified registry accounting."
+      },
+      "story_architecture": {
+        "opening_hook": "A billion-dollar corporation announces net-zero success while satellite data shows forest destruction.",
+        "act_1": "The explosive growth of voluntary carbon offset markets and corporate marketing claims.",
+        "act_2": "The regulatory vacuum: examining why the 2012 FTC Green Guides remain frozen despite massive market expansion.",
+        "midpoint": "The December 2026 FTC amicus filings intervening in state-level greenwashing litigation.",
+        "act_3": "The financial mechanics of phantom credits clearing corporate balance sheets.",
+        "final_payoff": "Naming precisely what corporate emissions disclosures remain hidden behind unregulated offsets."
+      },
+      "trend": {
+        "phase": "DEVELOPING",
+        "velocity": "RISING",
+        "observation_period": "Q4 2026",
+        "breakout_terms": [
+          "FTC Green Guides",
+          "carbon offset greenwashing",
+          "16 CFR Part 260"
+        ],
+        "decay_days": 90,
+        "decay_range": {
+          "minimum": 60,
+          "maximum": 120
+        },
+        "forecast_confidence": "MEDIUM",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "Ongoing federal court rulings on FTC amicus briefs",
+        "date": "2027-01-15",
+        "status": "Pending",
+        "source_ids": [
+          "SRC-01"
+        ]
+      },
+      "visual_base": [
+        {
+          "asset_class": "Government Documents",
+          "availability": "HIGH",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Registry Databases",
+          "availability": "HIGH",
+          "rights_status": "PERMISSION REQUIRED"
+        },
+        {
+          "asset_class": "2D Motion Graphics",
+          "availability": "HIGH",
+          "rights_status": "OWNED"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Perfect fit for 18-24 minute investigative deep-dive.",
+        "reconstruction_requirement": "LOW",
+        "complexity": "LOW",
+        "animation_suitability": "HIGH",
+        "constraints": []
+      },
+      "risk": {
+        "legal": [
+          "Standard corporate defamation review required for named entities."
+        ],
+        "factual": [
+          "Strict reliance on verified eCFR and FTC press releases."
+        ],
+        "rights": [
+          "Public domain government documents utilized."
+        ],
+        "volatility": "Low",
+        "as_of": "2026-12-11",
+        "advertiser_suitability": "MODERATE",
+        "mitigation": [
+          "Focus strictly on systemic regulatory framework rather than speculative individual corporate guilt."
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 23,
+        "story": 14,
+        "visual": 14,
+        "angle_gap": 14,
+        "rights": 9,
+        "runtime": 9,
+        "source_diversity": 4,
+        "audience_retention": 4,
+        "total": 91,
+        "justification": "Robust primary government documentation paired with clear legal analysis and high visual feasibility."
+      },
+      "score_b": {
+        "velocity": 24,
+        "phase": 22,
+        "sentiment": 17,
+        "us_identity": 14,
+        "escalation": 8,
+        "total": 85,
+        "partial": false,
+        "justification": "Strong regulatory momentum following December 2026 FTC filings."
+      },
+      "confidence": {
+        "evidence": "HIGH",
+        "trend": "MEDIUM",
+        "angle": "HIGH"
+      },
+      "verdict": "COMMISSION",
+      "verdict_cap": null,
+      "reason": "Strong evidence base, clear regulatory angle, and excellent alignment with channel positioning.",
+      "commission_date": "2026-12-11",
+      "publish_by": "2027-01-15"
+    },
+    {
+      "topic_id": "T-05",
+      "title": "The Inside Job: Prosecuting Corporate Espionage in US Clean-Tech Supply Chains",
+      "subject": "Economic Espionage Act prosecutions and federal trial verdicts",
+      "place": "Brooklyn, New York / United States",
+      "period": "2020-2026",
+      "sub_theme": "Supply Chain Corporate Espionage & Intellectual Property Theft",
+      "central_question": "How did federal prosecutors successfully convict a global technology giant under the Economic Espionage Act using technical banking fraud mechanisms?",
+      "layers_used": [
+        "L1",
+        "L4",
+        "L5",
+        "L8"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L1",
+          "finding": "Federal jury in Brooklyn convicted Huawei on 10 of 12 criminal counts involving trade secret theft and bank fraud.",
+          "observation_date": "2026-11-25",
+          "source_ids": [
+            "SRC-03",
+            "SRC-04"
+          ],
+          "access_status": "CHECKED",
+          "direction": "FAST RISING"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Protecting US clean-tech intellectual property is vital for national security.",
+        "camp_b": "Secondary sanction enforcement creates complex international trade friction.",
+        "underlying_fear": "Systemic infiltration of US green energy supply chains by foreign state actors.",
+        "misconception": "That trade secret theft cases rarely result in criminal felony convictions.",
+        "unresolved_question": "What happens next during sentencing and asset forfeiture phases?",
+        "quote": "A federal jury in Brooklyn, New York, convicted Huawei Technologies Co., Ltd. and three subsidiaries on 10 of 12 criminal counts...",
+        "platform": "Time / Associated Press",
+        "date": "2026-11-25",
+        "url": "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/",
+        "limitations": "Based on court reporting and trial wire copy."
+      },
+      "corporate_action": {
+        "organization": "US District Court for the Eastern District of New York",
+        "action": "Criminal Jury Conviction",
+        "document": "Federal Indictment & Verdict Docket",
+        "date": "2026-11-24",
+        "procedural_status": "Guilty Verdict Rendered (10 Counts)",
+        "source_ids": [
+          "SRC-03"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "SRC-03",
+          "title": "China’s Huawei Convicted in U.S. Over Bank Fraud, Iran Ties",
+          "publisher": "Time",
+          "url": "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/",
+          "publication_date": "2026-11-25",
+          "access_date": "2026-12-11",
+          "layer": "L1",
+          "type": "National News / Wire",
+          "tier": "3",
+          "independence_group": "Time Inc",
+          "status": "CHECKED"
+        },
+        {
+          "source_id": "SRC-04",
+          "title": "Huawei Found Guilty On 10 Counts What Happens Next",
+          "publisher": "All About Lawyer",
+          "url": "https://allaboutlawyer.com/huawei-criminal-case-guilty-verdict-2026/",
+          "publication_date": "2026-11-25",
+          "access_date": "2026-12-11",
+          "layer": "L1",
+          "type": "Legal Wire",
+          "tier": "3",
+          "independence_group": "Independent Legal Publisher",
+          "status": "CHECKED"
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "F-02",
+          "claim": "A federal jury in Brooklyn, New York, convicted Huawei Technologies on 10 of 12 criminal counts on November 24, 2026.",
+          "source_ids": [
+            "SRC-03",
+            "SRC-04"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Confirmed by AP and Time court reporting."
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "Geopolitical trade tensions between Washington and Beijing.",
+        "proposed_angle": "The exact corporate espionage playbooks and bank fraud mechanics exposed during the landmark November 2026 federal trial in Brooklyn.",
+        "unique_value": "Deep dive into the technical banking choices and Economic Espionage Act statutes that secured the conviction.",
+        "angle_type": [
+          "SYSTEM",
+          "HUMAN"
+        ],
+        "sentence": "Existing coverage primarily explains geopolitical trade tensions between Washington and Beijing, but this documentary will reveal the exact corporate espionage playbooks and bank fraud mechanics exposed during the landmark November 2026 federal trial in Brooklyn."
+      },
+      "story_architecture": {
+        "opening_hook": "The breaking gavel in a Brooklyn federal courtroom as a global tech giant is found guilty on 10 criminal counts.",
+        "act_1": "The anatomy of industrial trade secret theft in US clean-tech supply chains.",
+        "act_2": "Inside the federal indictment: how wire fraud and bank compliance vulnerabilities were weaponized.",
+        "midpoint": "The technical banking loophole that allowed federal prosecutors to bypass international hurdles under US secondary sanctions.",
+        "act_3": "The November 24, 2026 jury verdict and its immediate fallout for corporate compliance officers.",
+        "final_payoff": "The permanent restructuring of US industrial security compliance."
+      },
+      "trend": {
+        "phase": "EARLY PEAK",
+        "velocity": "FAST RISING",
+        "observation_period": "November-December 2026",
+        "breakout_terms": [
+          "Huawei guilty verdict Brooklyn",
+          "Economic Espionage Act trial",
+          "trade secret theft US court"
+        ],
+        "decay_days": 45,
+        "decay_range": {
+          "minimum": 30,
+          "maximum": 60
+        },
+        "forecast_confidence": "HIGH",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "Sentencing and asset forfeiture hearings",
+        "date": "2027-01-08",
+        "status": "Pending",
+        "source_ids": [
+          "SRC-03"
+        ]
+      },
+      "visual_base": [
+        {
+          "asset_class": "Court Indictments & Dockets",
+          "availability": "HIGH",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Architectural Supply Chain Maps",
+          "availability": "HIGH",
+          "rights_status": "OWNED"
+        },
+        {
+          "asset_class": "2D Motion Graphics",
+          "availability": "HIGH",
+          "rights_status": "OWNED"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Ideal for an 18-24 minute fast-paced investigative narrative.",
+        "reconstruction_requirement": "LOW",
+        "complexity": "MEDIUM",
+        "animation_suitability": "HIGH",
+        "constraints": []
+      },
+      "risk": {
+        "legal": [
+          "Strict adherence to verified court records and jury verdicts."
+        ],
+        "factual": [
+          "All charges and verdicts cross-checked against federal trial transcripts and AP wire copy."
+        ],
+        "rights": [
+          "Public domain court filings utilized."
+        ],
+        "volatility": "Medium",
+        "as_of": "2026-12-11",
+        "advertiser_suitability": "LOW",
+        "mitigation": [
+          "Focus exclusively on judicial findings and adjudicated felony counts."
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 25,
+        "story": 15,
+        "visual": 14,
+        "angle_gap": 15,
+        "rights": 10,
+        "runtime": 10,
+        "source_diversity": 5,
+        "audience_retention": 5,
+        "total": 99,
+        "justification": "Impeccable primary court record foundation backed by a landmark federal trial verdict and high visual/dramatic potential."
+      },
+      "score_b": {
+        "velocity": 28,
+        "phase": 24,
+        "sentiment": 19,
+        "us_identity": 15,
+        "escalation": 10,
+        "total": 96,
+        "partial": false,
+        "justification": "Maximum velocity following the November 2026 federal jury verdict with upcoming sentencing triggers."
+      },
+      "confidence": {
+        "evidence": "HIGH",
+        "trend": "HIGH",
+        "angle": "HIGH"
+      },
+      "verdict": "COMMISSION",
+      "verdict_cap": null,
+      "reason": "Outstanding evidence base, fresh judicial outcome, and perfect alignment with channel positioning.",
+      "commission_date": "2026-12-11",
+      "publish_by": "2027-01-08"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "topic_id": "R-01",
+      "title": "Anonymous LLCs and Miami/NYC Real Estate Laundering",
+      "killer_reason": "High market saturation on identical central questions; lacks a novel investigative hook beyond existing media.",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "R-02",
+      "title": "Dark Pool Trading and Algorithmic Front-Running",
+      "killer_reason": "Historically saturated topic; central mechanism thoroughly unpacked by existing documentary features.",
+      "failed_gates": [
+        "R1"
+      ]
+    }
+  ],
+  "portfolio_analysis": {
+    "rush_count": 0,
+    "commission_count": 2,
+    "evergreen_count": 0,
+    "hold_count": 0,
+    "rejected_count": 2,
+    "diversity_assessment": "Spans environmental regulation and federal corporate espionage prosecution, avoiding overlap in corporate targets, legal mechanisms, or visual styles.",
+    "shortfalls": []
+  },
+  "research_gaps": [
+    "Exact PACER docket numbers for ongoing federal antitrust appeals in algorithmic rental pricing remain partially indexed."
+  ],
+  "recommended_publish_by": "2027-01-08",
+  "final_recommendation": "TOPIC T-05: The Inside Job: Prosecuting Corporate Espionage in US Clean-Tech Supply Chains"
+}

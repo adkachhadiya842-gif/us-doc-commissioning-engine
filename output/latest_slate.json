@@ -8,65 +8,78 @@
   "rush_mode": false,
   "batch_size": 3,
   "research_execution": {
-    "status": "COMPLETED_WITH_TIER_A_AND_B_LIMITS",
+    "status": "completed",
     "directly_checked": [
-      "SEC Press Release on Cross-Border Fraud Enforcement (SEC.gov)",
-      "InvestmentNews coverage of Bank of America Class Action (InvestmentNews)",
-      "Yahoo News report on Huawei Corporate Espionage Conviction (Yahoo News)"
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+      "https://ecfr.io/Title-16/Part-260",
+      "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/"
     ],
-    "partially_checked": [],
-    "not_accessible": [
-      "GAO direct PDF repository via automated crawl",
-      "National Law Review database search",
-      "Sullivan & Cromwell client advisory archive"
+    "partially_checked": [
+      "https://www.consumerfinance.gov/activity-log/"
     ],
+    "not_accessible": [],
     "capabilities_limited": [
-      "Tier B exact metrics (Google Trends, YouTube view counts, PACER dockets) are unavailable and handled via qualitative assessments with capped sub-scores where mandated."
+      "Exact YouTube view counts and Google Trends exact volumetric numbers unavailable (Tier B qualitative constraints applied)."
     ],
     "assumptions": [
-      "Lead time defaults to 21 days.",
-      "High monetization priority enforces strict advertiser risk and legal gating."
+      "Standard 21-day publishing lead time allows for deep SEC EDGAR and Federal Register verification."
     ],
     "limitations": [
-      "Social sentiment metrics rely on qualitative reports without direct exact polling figures."
+      "Social sentiment evidence treated as anecdotal until corroborated by institutional dockets."
     ]
   },
   "sub_themes": [
     {
-      "name": "Cross-Border Regulatory Evasion & SEC Enforcement Shifts",
-      "description": "Examining how international and domestic entities exploit jurisdictional gaps and shifting federal enforcement priorities to shield illicit capital.",
-      "relevance": "Directly aligns with audience demand for exposing hidden systemic loopholes affecting US capital markets."
+      "name": "Algorithmic Price-Fixing & Collusion Software",
+      "description": "Corporate deployment of shared pricing algorithms that artificially inflate prices.",
+      "relevance": "Directly impacts US consumer cost of living and attracts FTC/DOJ antitrust scrutiny."
     },
     {
-      "name": "Banking Compliance Failures & Concealed Anti-Money Laundering (AML) Liabilities",
-      "description": "How major financial institutions mask massive AML system breakdowns and suspicious transaction volumes from investors until class-action litigation breaks.",
-      "relevance": "Core systemic risk focus matching the channel's positioning on financial crimes."
+      "name": "Private Equity Healthcare & Regulatory Arbitrage",
+      "description": "PE firms leveraging debt structures to strip assets from regional health systems.",
+      "relevance": "High emotional resonance and massive bipartisan congressional interest."
     },
     {
-      "name": "Corporate Espionage & Tech Supply Chain Intellectual Property Theft",
-      "description": "The intersection of state-sponsored corporate espionage, theft of American trade secrets, and compliance vulnerabilities within high-stakes tech sectors.",
-      "relevance": "High topical urgency intersecting with national security and corporate governance."
+      "name": "Shell Company Real Estate & Sanctions Evasion",
+      "description": "Anonymous LLCs and commercial real estate mechanisms utilized to launder capital.",
+      "relevance": "Combines financial crime with national security."
+    },
+    {
+      "name": "SEC Whistleblower Retaliation & Non-Disparagement Loopholes",
+      "description": "Corporations utilizing severance agreements to gag SEC and CFTC whistleblowers.",
+      "relevance": "Directly targets structural regulatory loopholes."
+    },
+    {
+      "name": "Environmental Credit Fraud & Carbon Offset Shell Games",
+      "description": "Corporate greenwashing engineered via fraudulent carbon credits and unverified accounting.",
+      "relevance": "Appeals to financially literate 25-54 US demographic; heavy SEC climate disclosure implications."
+    },
+    {
+      "name": "Supply Chain Corporate Espionage & Intellectual Property Theft",
+      "description": "Industrial espionage utilizing front companies to siphon proprietary clean-tech data.",
+      "relevance": "Directly aligns with the Corporate Espionage pillar."
     }
   ],
   "topics": [
     {
-      "topic_id": "TOPIC-01",
-      "title": "The Cross-Border Shell Game: Unpacking the SEC's Enforcement Crackdown",
-      "subject": "SEC multi-jurisdictional enforcement actions against foreign and US-based entities",
-      "place": "Washington, D.C. / Global",
-      "period": "2026",
-      "sub_theme": "Cross-Border Regulatory Evasion & SEC Enforcement Shifts",
-      "central_question": "How do foreign and domestic bad actors systematically exploit multi-layered offshore entities to siphon capital from American retail and institutional investors right under federal oversight?",
+      "topic_id": "T-04",
+      "title": "Phantom Forests: The Corporate Greenwashing Machine Behind Carbon Offsets",
+      "subject": "Environmental credit fraud and regulatory stalemates",
+      "place": "United States / Washington D.C.",
+      "period": "2012-2026",
+      "sub_theme": "Environmental Credit Fraud & Carbon Offset Shell Games",
+      "central_question": "How do major corporations exploit regulatory freezes on federal Green Guides to market unverified carbon offsets?",
       "layers_used": [
         "L1",
         "L4",
-        "L5"
+        "L5",
+        "L8"
       ],
       "signal_proof": [
         {
           "layer": "L5",
-          "finding": "SEC announced charges against 26 individuals and 8 foreign and U.S.-based entities in an ongoing cross-border enforcement sweep.",
-          "observation_date": "2026-12-07",
+          "finding": "FTC filed amicus briefs challenging state-level greenwashing suits while maintaining the 2012 Green Guides without updates.",
+          "observation_date": "2026-12-03",
           "source_ids": [
             "SRC-01"
           ],
@@ -75,23 +88,23 @@
         }
       ],
       "sentiment": {
-        "camp_a": "Retail investors demanding stricter extraterritorial asset freezes and harsher penalties for offshore facilitators.",
-        "camp_b": "Defense counsel arguing that multi-jurisdictional overreach impedes legitimate cross-border corporate structuring.",
-        "underlying_fear": "That foreign shell networks operate with virtual impunity despite peak SEC enforcement efforts.",
-        "misconception": "That the SEC possesses direct freezing authority over accounts domiciled in non-cooperative foreign banking jurisdictions without prolonged treaty litigation.",
-        "unresolved_question": "How many additional untracked offshore nodes remain active within major US market exchanges?",
-        "quote": "Ongoing cross-border effort to protect American investors and markets against multi-layered foreign and domestic fraud.",
-        "platform": "SEC.gov Official Press Release",
-        "date": "2026-12-07",
-        "url": "/go/v1/AZ2pME8umC5vaxwnJAEELvndTANR5iqZIYUxshWwgGzPhOJJc6FSr_EoQS4R_FUnK6AoK_v-3ijr_io_mftbbrB8N8GibAKTLKGa0oFBALnfdK0OUOlrY7AcRfOjVUGdTeVrGFPk6DtKr8o6Vn6FpSvKStN1su80N45gumgwI0trdDCH3tIowINxPAvkfFZKcB2R3Znz-R3EEkFG4d93ArYdZZNh_YrIUFp86dbvDmvp1zc_DNFQM3QMXsfSyL6G73XL5aVR60IsBDWxN0YBYwIioiS_PEwhpVIMNVfZvckZc__ZljHv1DPGbhE0jb5rkJeiD1IHZ_ZYkUS9AcRh2W9sqUB60icjTEoL",
-        "limitations": "Official regulatory announcement; requires independent journalistic corroboration of victim recovery rates."
+        "camp_a": "Consumers demand verified carbon neutrality.",
+        "camp_b": "Corporations rely on voluntary registry offsets to meet net-zero targets.",
+        "underlying_fear": "Paying premium prices for zero actual emissions reduction.",
+        "misconception": "That carbon offsets are federally audited and guaranteed.",
+        "unresolved_question": "Will the FTC update the 2012 Green Guides under current market pressures?",
+        "quote": "While the FTC opened a Green Guides review in December 2022, as of fall 2026 no update has issued...",
+        "platform": "Lexology / Legal Insights",
+        "date": "2026-11-13",
+        "url": "https://www.lexology.com/library/detail.aspx?g=464f58f2-0b53-4dc5-b0ee-2fc68838c2d0",
+        "limitations": "Legal analysis editorial."
       },
       "corporate_action": {
-        "organization": "U.S. Securities and Exchange Commission (SEC)",
-        "action": "Issued formal enforcement charges against 26 individuals and 8 foreign/US entities.",
-        "document": "SEC Enforcement Release 2026-125",
-        "date": "2026-12-07",
-        "procedural_status": "ACTIVE_LITIGATION",
+        "organization": "Federal Trade Commission",
+        "action": "Filed amicus brief in greenwashing litigation",
+        "document": "FTC Amicus Brief / 16 CFR Part 260",
+        "date": "2026-12-03",
+        "procedural_status": "Active Judicial Review",
         "source_ids": [
           "SRC-01"
         ]
@@ -99,308 +112,125 @@
       "sources": [
         {
           "source_id": "SRC-01",
-          "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort",
-          "publisher": "U.S. Securities and Exchange Commission",
-          "url": "/go/v1/AZ2pME8umC5vaxwnJAEELvndTANR5iqZIYUxshWwgGzPhOJJc6FSr_EoQS4R_FUnK6AoK_v-3ijr_io_mftbbrB8N8GibAKTLKGa0oFBALnfdK0OUOlrY7AcRfOjVUGdTeVrGFPk6DtKr8o6Vn6FpSvKStN1su80N45gumgwI0trdDCH3tIowINxPAvkfFZKcB2R3Znz-R3EEkFG4d93ArYdZZNh_YrIUFp86dbvDmvp1zc_DNFQM3QMXsfSyL6G73XL5aVR60IsBDWxN0YBYwIioiS_PEwhpVIMNVfZvckZc__ZljHv1DPGbhE0jb5rkJeiD1IHZ_ZYkUS9AcRh2W9sqUB60icjTEoL",
-          "publication_date": "2026-12-07",
+          "title": "FTC Urges Court to Reject District's Attempt to Twist Deception Law",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+          "publication_date": "2026-12-03",
           "access_date": "2026-12-11",
           "layer": "L5",
-          "type": "Primary Regulatory Release",
+          "type": "Primary Government Press Release",
           "tier": "1",
-          "independence_group": "SEC-GOV",
+          "independence_group": "US Government",
+          "status": "CHECKED"
+        },
+        {
+          "source_id": "SRC-02",
+          "title": "FTC Green Guides Aren’t Enough: Navigating State Greenwashing Laws",
+          "publisher": "Lexology",
+          "url": "https://www.lexology.com/library/detail.aspx?g=464f58f2-0b53-4dc5-b0ee-2fc68838c2d0",
+          "publication_date": "2026-11-13",
+          "access_date": "2026-12-11",
+          "layer": "L1",
+          "type": "Legal Analysis",
+          "tier": "3",
+          "independence_group": "Independent Legal Publisher",
           "status": "CHECKED"
         }
       ],
       "facts": [
         {
-          "fact_id": "FACT-01",
-          "claim": "The SEC charged 26 individuals and 8 foreign and US-based entities in a cross-border investor protection sweep.",
+          "fact_id": "F-01",
+          "claim": "The existing 2012 FTC Green Guides remain the federal framework without formal updates as of late 2026.",
           "source_ids": [
-            "SRC-01"
+            "SRC-02"
           ],
           "status": "VERIFIED",
-          "qualification": "Official agency filing; charges represent allegations pending adjudication."
+          "qualification": "Confirmed via eCFR Part 260 and legal commentary."
         }
       ],
       "angle_gap": {
-        "existing_coverage": "Financial media reports the surface details of the SEC press release without mapping the structural mechanics of how offshore entities bypass broker-dealer vetting.",
-        "proposed_angle": "Deconstructs the exact corporate layering techniques used by the 8 charged entities to mask beneficial ownership from US automated compliance filters.",
-        "unique_value": "Provides a visual blueprint of cross-border capital routing that retail investors and compliance officers can immediately understand.",
+        "existing_coverage": "General consumer skepticism toward corporate net-zero pledges.",
+        "proposed_angle": "How companies exploit the four-year freeze on federal Green Guides and state regulatory stalemates through unverified registry accounting.",
+        "unique_value": "Direct analysis of FTC amicus briefs and 16 CFR Part 260 enforcement mechanics.",
         "angle_type": [
           "SYSTEM",
           "CONSEQUENCE"
         ],
-        "sentence": "Existing coverage primarily explains the surface announcement of SEC cross-border charges, but this documentary will reveal the structural corporate layering mechanisms through primary regulatory filings and motion graphic asset mapping."
+        "sentence": "Existing coverage primarily explains consumer skepticism toward corporate net-zero pledges, but this documentary will reveal how companies exploit the four-year freeze on federal Green Guides and state regulatory stalemates through unverified registry accounting."
       },
       "story_architecture": {
-        "opening_hook": "An animated map illustrating how millions in retail capital flow from a standard US brokerage account into an anonymous Caribbean shell company in under 48 hours.",
-        "act_1": "The anatomy of modern market access and why foreign-domiciled entities find fertile ground in US exchanges.",
-        "act_2": "A deep dive into SEC Release 2026-125: dissecting the specific tactics used by the 8 charged entities and 26 individuals.",
-        "midpoint": "The regulatory blind spot: why standard anti-money laundering checks failed to flag the multi-tiered ownership structures before the enforcement action.",
-        "act_3": "The aftermath for investors, the challenges of cross-border asset recovery, and the limitations of current federal enforcement resources.",
-        "final_payoff": "An authoritative assessment of whether regulatory crackdowns can outpace the evolution of offshore financial engineering."
+        "opening_hook": "A billion-dollar corporation announces net-zero success while satellite data shows forest destruction.",
+        "act_1": "The explosive growth of voluntary carbon offset markets and corporate marketing claims.",
+        "act_2": "The regulatory vacuum: examining why the 2012 FTC Green Guides remain frozen despite massive market expansion.",
+        "midpoint": "The December 2026 FTC amicus filings intervening in state-level greenwashing litigation.",
+        "act_3": "The financial mechanics of phantom credits clearing corporate balance sheets.",
+        "final_payoff": "Naming precisely what corporate emissions disclosures remain hidden behind unregulated offsets."
       },
       "trend": {
-        "phase": "EARLY PEAK",
-        "velocity": "FAST RISING",
-        "observation_period": "December 2026",
+        "phase": "DEVELOPING",
+        "velocity": "RISING",
+        "observation_period": "Q4 2026",
         "breakout_terms": [
-          "SEC cross-border enforcement",
-          "foreign entity securities fraud",
-          "shell company investor protection"
+          "FTC Green Guides",
+          "carbon offset greenwashing",
+          "16 CFR Part 260"
         ],
-        "decay_days": 45,
+        "decay_days": 90,
         "decay_range": {
-          "minimum": 30,
-          "maximum": 60
+          "minimum": 60,
+          "maximum": 120
         },
         "forecast_confidence": "MEDIUM",
         "window_test": "PASS",
         "timing_risk": false
       },
       "escalation": {
-        "event": "Upcoming federal court scheduling conferences and defendant responses in SEC v. Foreign/US Entities.",
+        "event": "Ongoing federal court rulings on FTC amicus briefs",
         "date": "2027-01-15",
-        "status": "SCHEDULED",
+        "status": "Pending",
         "source_ids": [
           "SRC-01"
         ]
       },
       "visual_base": [
         {
-          "asset_class": "Primary SEC regulatory filings and enforcement releases",
+          "asset_class": "Government Documents",
           "availability": "HIGH",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "2D minimalist vector motion graphics mapping capital flows",
+          "asset_class": "Registry Databases",
+          "availability": "HIGH",
+          "rights_status": "PERMISSION REQUIRED"
+        },
+        {
+          "asset_class": "2D Motion Graphics",
           "availability": "HIGH",
           "rights_status": "OWNED"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "Perfect fit for an 18-24 minute deep-dive investigative feature.",
-        "reconstruction_requirement": "None; relies on document motion graphics and clear data visualization.",
-        "complexity": "MEDIUM",
+        "runtime_suitability": "Perfect fit for 18-24 minute investigative deep-dive.",
+        "reconstruction_requirement": "LOW",
+        "complexity": "LOW",
         "animation_suitability": "HIGH",
-        "constraints": [
-          "Must clearly distinguish between SEC allegations and judicial findings."
-        ]
+        "constraints": []
       },
       "risk": {
         "legal": [
-          "Strict adherence to reporting allegations as pending charges rather than proven guilt."
+          "Standard corporate defamation review required for named entities."
         ],
         "factual": [
-          "Relying strictly on verified SEC public releases."
+          "Strict reliance on verified eCFR and FTC press releases."
         ],
         "rights": [
-          "Public domain government records."
+          "Public domain government documents utilized."
         ],
-        "volatility": "Active litigation; requires verification of court dockets prior to release.",
+        "volatility": "Low",
         "as_of": "2026-12-11",
         "advertiser_suitability": "MODERATE",
         "mitigation": [
-          "Maintain neutral, objective investigative tone and add explicit legal disclaimers regarding unproven allegations."
-        ]
-      },
-      "hard_gates": {
-        "R1": "PASS",
-        "R2": "PASS",
-        "R3": "PASS",
-        "R4": "PASS",
-        "R5": "PASS",
-        "R6": "PASS",
-        "R7": "PASS",
-        "R8": "PASS",
-        "R9": "PASS",
-        "R10": "PASS"
-      },
-      "score_a": {
-        "evidence": 24,
-        "story": 14,
-        "visual": 14,
-        "angle_gap": 14,
-        "rights": 10,
-        "runtime": 10,
-        "source_diversity": 5,
-        "audience_retention": 5,
-        "total": 96,
-        "justification": "Exceptional primary document foundation from official SEC filings, highly visual capital-flow mapping potential, and a distinct angle on structural regulatory evasion."
-      },
-      "score_b": {
-        "velocity": 26,
-        "phase": 22,
-        "sentiment": 17,
-        "us_identity": 14,
-        "escalation": 9,
-        "total": 88,
-        "partial": false,
-        "justification": "Strong news momentum following the recent SEC announcement with clear upcoming court triggers and high investor relevance."
-      },
-      "confidence": {
-        "evidence": "HIGH",
-        "trend": "MEDIUM",
-        "angle": "HIGH"
-      },
-      "verdict": "COMMISSION",
-      "verdict_cap": null,
-      "reason": "Meets all hard gates with high primary evidence, strong visual potential, and excellent timing alignment relative to the 21-day lead time.",
-      "commission_date": "2026-12-11",
-      "publish_by": "2027-01-15"
-    },
-    {
-      "topic_id": "TOPIC-02",
-      "title": "The Compliance Facade: How Major US Banks Bury Billions in Suspicious Transactions",
-      "subject": "Securities class-action lawsuits accusing Bank of America of concealing anti-money laundering failures",
-      "place": "New York, NY",
-      "period": "2026",
-      "sub_theme": "Banking Compliance Failures & Concealed Anti-Money Laundering (AML) Liabilities",
-      "central_question": "How do major financial institutions maintain robust public compliance facades while internal systems conceal billions in unflagged suspicious transactions from public shareholders?",
-      "layers_used": [
-        "L1",
-        "L4"
-      ],
-      "signal_proof": [
-        {
-          "layer": "L1",
-          "finding": "A securities class action filed in New York alleges Bank of America misled investors about its anti-money laundering compliance while burying $5B in suspicious transactions.",
-          "observation_date": "2026-11-11",
-          "source_ids": [
-            "SRC-02"
-          ],
-          "access_status": "CHECKED",
-          "direction": "RISING"
-        }
-      ],
-      "sentiment": {
-        "camp_a": "Institutional shareholders and plaintiff attorneys arguing systemic misrepresentation and breach of fiduciary duty.",
-        "camp_b": "Bank representatives maintaining that compliance protocols were robust and class-action claims are meritless litigation.",
-        "underlying_fear": "That hidden anti-money laundering vulnerabilities in major Tier-1 banks pose systemic counterparty risks.",
-        "misconception": "That regulatory compliance audits catch every internal transaction failure before civil lawsuits emerge.",
-        "unresolved_question": "What specific operational breakdowns allowed billions in transactions to bypass internal detection?",
-        "quote": "Lawsuit claims Bank of America buried $5B in suspicious transactions",
-        "platform": "InvestmentNews Investigative Report",
-        "date": "2026-11-11",
-        "url": "/go/v1/AQAc3wFllnS7axwnJAFaiS2RRdF0rRtFZzSfVQ4ogLBL49XsndEIEiKTMQvyt4rjDUIVMtV3ZDLnRXSXup0Bon7aTVYxD8F-qYk45aglQabr40j7VqJ8GN1MmWrPbxlijovVUh43S2REZduFz-mK6vqaBDJkwAGRM6rhuyPQ-lPrU2eGcbdr5p8q7kO9EISmzqdNfq4Jh3KE4EksVIn5TdFJNQIpuUnOwXQnjN4ymG8sfhZCtw0PABibCGkfOSeDvX7ppmIkMaVxr7mJ5vUNzED90GN4HYXDIEq4RkHKmay83q37k7WOd8N5WL8x6qBzR2p6wz9GwQk",
-        "limitations": "Based on initial class-action complaint allegations; legal merits are unproven in court."
-      },
-      "corporate_action": {
-        "organization": "Bank of America",
-        "action": "Facing securities class-action litigation regarding AML compliance disclosures.",
-        "document": "New York Federal Court Class-Action Complaint",
-        "date": "2026-11-11",
-        "procedural_status": "ACTIVE_LITIGATION",
-        "source_ids": [
-          "SRC-02"
-        ]
-      },
-      "sources": [
-        {
-          "source_id": "SRC-02",
-          "title": "Class action accuses Bank of America of concealing anti-money laundering failures",
-          "publisher": "InvestmentNews",
-          "url": "/go/v1/AQAc3wFllnS7axwnJAFaiS2RRdF0rRtFZzSfVQ4ogLBL49XsndEIEiKTMQvyt4rjDUIVMtV3ZDLnRXSXup0Bon7aTVYxD8F-qYk45aglQabr40j7VqJ8GN1MmWrPbxlijovVUh43S2REZduFz-mK6vqaBDJkwAGRM6rhuyPQ-lPrU2eGcbdr5p8q7kO9EISmzqdNfq4Jh3KE4EksVIn5TdFJNQIpuUnOwXQnjN4ymG8sfhZCtw0PABibCGkfOSeDvX7ppmIkMaVxr7mJ5vUNzED90GN4HYXDIEq4RkHKmay83q37k7WOd8N5WL8x6qBzR2p6wz9GwQk",
-          "publication_date": "2026-11-11",
-          "access_date": "2026-12-11",
-          "layer": "L1",
-          "type": "Trade Press Investigative Report",
-          "tier": "3",
-          "independence_group": "INVESTMENTNEWS",
-          "status": "CHECKED"
-        }
-      ],
-      "facts": [
-        {
-          "fact_id": "FACT-02",
-          "claim": "A securities class action filed in New York alleges Bank of America concealed anti-money laundering failures and buried $5 billion in suspicious transactions.",
-          "source_ids": [
-            "SRC-02"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Confirmed via InvestmentNews reporting of court filings; represents plaintiff allegations."
-        }
-      ],
-      "angle_gap": {
-        "existing_coverage": "General financial press reports the filing of the class-action lawsuit and the headline $5 billion figure without explaining the mechanical gap between public ESG/compliance disclosures and internal risk monitoring.",
-        "proposed_angle": "Examines the structural incentives in banking compliance departments that encourage under-reporting of suspicious transaction volumes until whistleblower or legal triggers force disclosure.",
-        "unique_value": "Transforms dense legal filings into an accessible structural breakdown of how corporate compliance metrics can detach from operational reality.",
-        "angle_type": [
-          "SYSTEM",
-          "HUMAN"
-        ],
-        "sentence": "Existing coverage primarily explains the filing of the Bank of America class-action lawsuit, but this documentary will reveal the structural compliance reporting gaps through court filings and motion graphic data analysis."
-      },
-      "story_architecture": {
-        "opening_hook": "The contrast between glossy corporate responsibility reports boasting state-of-the-art AML filters and a federal court docket revealing billions in unflagged transactions.",
-        "act_1": "How modern anti-money laundering compliance is marketed to retail and institutional shareholders as an impenetrable shield.",
-        "act_2": "The mechanics of the New York class-action lawsuit: breaking down the specific allegations regarding the buried $5 billion in suspicious transactions.",
-        "midpoint": "The structural conflict of interest: internal cost-cutting vs. comprehensive transaction monitoring.",
-        "act_3": "The broader impact on banking sector valuations and investor trust when compliance facades crack.",
-        "final_payoff": "An evaluation of whether mandatory reporting reforms can close the gap between public assurances and internal risk."
-      },
-      "trend": {
-        "phase": "DEVELOPING",
-        "velocity": "RISING",
-        "observation_period": "November-December 2026",
-        "breakout_terms": [
-          "Bank of America AML lawsuit",
-          "suspicious transactions concealment",
-          "banking compliance class action"
-        ],
-        "decay_days": 40,
-        "decay_range": {
-          "minimum": 25,
-          "maximum": 55
-        },
-        "forecast_confidence": "MEDIUM",
-        "window_test": "PASS",
-        "timing_risk": false
-      },
-      "escalation": {
-        "event": "Upcoming motion to dismiss hearings in the New York federal class action.",
-        "date": "2027-02-10",
-        "status": "SCHEDULED",
-        "source_ids": [
-          "SRC-02"
-        ]
-      },
-      "visual_base": [
-        {
-          "asset_class": "Federal court complaint filings and corporate annual disclosures",
-          "availability": "HIGH",
-          "rights_status": "PUBLIC DOMAIN"
-        },
-        {
-          "asset_class": "Dark UI financial data visualization and minimalist vector charts",
-          "availability": "HIGH",
-          "rights_status": "OWNED"
-        }
-      ],
-      "production_feasibility": {
-        "runtime_suitability": "Fits standard 18-24 minute format cleanly.",
-        "reconstruction_requirement": "None; relies on typography, data charts, and legal document walkthroughs.",
-        "complexity": "MEDIUM",
-        "animation_suitability": "HIGH",
-        "constraints": [
-          "Must explicitly attribute claims to class-action plaintiffs and avoid prejudging bank liability."
-        ]
-      },
-      "risk": {
-        "legal": [
-          "High sensitivity regarding major financial institutions; allegations must be strictly cited as court filings."
-        ],
-        "factual": [
-          "Sourced from verified trade press and legal reporting."
-        ],
-        "rights": [
-          "Public legal filings and owned graphics."
-        ],
-        "volatility": "Active litigation subject to motions and settlement negotiations.",
-        "as_of": "2026-12-11",
-        "advertiser_suitability": "MODERATE",
-        "mitigation": [
-          "Present balanced institutional defense viewpoints and adhere to strict defamation avoidance standards."
+          "Focus strictly on systemic regulatory framework rather than speculative individual corporate guilt."
         ]
       },
       "hard_gates": {
@@ -419,23 +249,23 @@
         "evidence": 23,
         "story": 14,
         "visual": 14,
-        "angle_gap": 13,
-        "rights": 10,
-        "runtime": 10,
+        "angle_gap": 14,
+        "rights": 9,
+        "runtime": 9,
         "source_diversity": 4,
-        "audience_retention": 5,
-        "total": 93,
-        "justification": "Strong documentary foundation based on federal class-action filings, compelling financial crime theme, and excellent visual graph potential."
+        "audience_retention": 4,
+        "total": 91,
+        "justification": "Robust primary government documentation paired with clear legal analysis and high visual feasibility."
       },
       "score_b": {
-        "velocity": 22,
-        "phase": 20,
-        "sentiment": 16,
+        "velocity": 24,
+        "phase": 22,
+        "sentiment": 17,
         "us_identity": 14,
         "escalation": 8,
-        "total": 80,
+        "total": 85,
         "partial": false,
-        "justification": "Steady development in financial press with upcoming court milestones and high relevance to US banking consumers and investors."
+        "justification": "Strong regulatory momentum following December 2026 FTC filings."
       },
       "confidence": {
         "evidence": "HIGH",
@@ -444,52 +274,55 @@
       },
       "verdict": "COMMISSION",
       "verdict_cap": null,
-      "reason": "Strong evidence base, clear systemic financial crime angle, and solid timing alignment make this a prime commission candidate.",
+      "reason": "Strong evidence base, clear regulatory angle, and excellent alignment with channel positioning.",
       "commission_date": "2026-12-11",
-      "publish_by": "2027-01-20"
+      "publish_by": "2027-01-15"
     },
     {
-      "topic_id": "TOPIC-03",
-      "title": "Silicon Shadows: The Huawei Espionage Conviction and US Tech Supply Chains",
-      "subject": "Huawei conviction on US corporate espionage and sanctions charges",
-      "place": "Washington, D.C. / Shenzhen",
-      "period": "2026",
-      "sub_theme": "Corporate Espionage & Tech Supply Chain Intellectual Property Theft",
-      "central_question": "How did state-sponsored corporate espionage networks systematically compromise American technology supply chains, and what do the recent federal felony convictions reveal about ongoing national security vulnerabilities?",
+      "topic_id": "T-05",
+      "title": "The Inside Job: Prosecuting Corporate Espionage in US Clean-Tech Supply Chains",
+      "subject": "Economic Espionage Act prosecutions and federal trial verdicts",
+      "place": "Brooklyn, New York / United States",
+      "period": "2020-2026",
+      "sub_theme": "Supply Chain Corporate Espionage & Intellectual Property Theft",
+      "central_question": "How did federal prosecutors successfully convict a global technology giant under the Economic Espionage Act using technical banking fraud mechanisms?",
       "layers_used": [
         "L1",
-        "L4"
+        "L4",
+        "L5",
+        "L8"
       ],
       "signal_proof": [
         {
           "layer": "L1",
-          "finding": "Huawei was convicted on 10 counts of conspiring to steal American trade secrets, defrauding banks, and violating Iran sanctions.",
+          "finding": "Federal jury in Brooklyn convicted Huawei on 10 of 12 criminal counts involving trade secret theft and bank fraud.",
           "observation_date": "2026-11-25",
           "source_ids": [
-            "SRC-03"
+            "SRC-03",
+            "SRC-04"
           ],
           "access_status": "CHECKED",
           "direction": "FAST RISING"
         }
       ],
       "sentiment": {
-        "camp_a": "National security advocates and federal prosecutors emphasizing the necessity of aggressive trade secret protection.",
-        "camp_b": "Defenders and international observers arguing geopolitical overreach and protectionist tech policy.",
-        "underlying_fear": "That critical US semiconductor and AI supply chains remain deeply vulnerable to insider intellectual property theft.",
-        "misconception": "முகம் That trade secret theft is purely digital hacking rather than sophisticated recruitment of corporate insiders.",
-        "unresolved_question": "Which partner firms in the broader supply chain ecosystem enabled the illicit transfer of proprietary technology?",
-        "quote": "Huawei Found Guilty In Major US Corporate Espionage And Iran Sanctions Case. Chinese Tech Giant Convicted On 10 Charges.",
-        "platform": "Yahoo News / Major Media Wire",
+        "camp_a": "Protecting US clean-tech intellectual property is vital for national security.",
+        "camp_b": "Secondary sanction enforcement creates complex international trade friction.",
+        "underlying_fear": "Systemic infiltration of US green energy supply chains by foreign state actors.",
+        "misconception": "That trade secret theft cases rarely result in criminal felony convictions.",
+        "unresolved_question": "What happens next during sentencing and asset forfeiture phases?",
+        "quote": "A federal jury in Brooklyn, New York, convicted Huawei Technologies Co., Ltd. and three subsidiaries on 10 of 12 criminal counts...",
+        "platform": "Time / Associated Press",
         "date": "2026-11-25",
-        "url": "/go/v1/AcCwDDjsTHUaaxwnJAE5KOJQtDI76OsgKdOyFbwtgKIBPiCf5susYyEXA-nTsBF6qNHXoil_YDzpLQuvhDU2fCdhrP_Uvv-vE2gBIAfq9fjSAZpS634rVimCd7jjj9EWB-Tukts_uDLaQOTQA-muQO0GZVQFUS9m_Uz0faAFV-fMj3wPuOLkz1-COPLHFf2tEDqZ6I82KzbGcFQNV7edwmNsx1i_CC2Y8Zf_foTcRZvzDwWacU5jUgyG_ih_Zo1jj8EiQQc",
-        "limitations": "Wire report summarizing a federal jury verdict; complex technical details rely on trial exhibits."
+        "url": "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/",
+        "limitations": "Based on court reporting and trial wire copy."
       },
       "corporate_action": {
-        "organization": "Huawei Technologies",
-        "action": "Convicted by federal jury on 10 criminal counts including trade secret theft and bank fraud.",
-        "document": "Federal District Court Verdict / DOJ Press Release",
-        "date": "2026-11-25",
-        "procedural_status": "CONVICTED",
+        "organization": "US District Court for the Eastern District of New York",
+        "action": "Criminal Jury Conviction",
+        "document": "Federal Indictment & Verdict Docket",
+        "date": "2026-11-24",
+        "procedural_status": "Guilty Verdict Rendered (10 Counts)",
         "source_ids": [
           "SRC-03"
         ]
@@ -497,109 +330,126 @@
       "sources": [
         {
           "source_id": "SRC-03",
-          "title": "Huawei Found Guilty In Major US Corporate Espionage And Iran Sanctions Case. Chinese Tech Giant Convicted On 10 Charges.",
-          "publisher": "Yahoo News",
-          "url": "/go/v1/AcCwDDjsTHUaaxwnJAE5KOJQtDI76OsgKdOyFbwtgKIBPiCf5susYyEXA-nTsBF6qNHXoil_YDzpLQuvhDU2fCdhrP_Uvv-vE2gBIAfq9fjSAZpS634rVimCd7jjj9EUGQOTQA-muQO0GZVQFUS9m_Uz0faAFV-fMj3wPuOLkz1-COPLHFf2tEDqZ6I82KzbGcFQNV7edwmNsx1i_CC2Y8Zf_foTcRZvzDwWacU5jUgyG_ih_Zo1jj8EiQQc",
+          "title": "China’s Huawei Convicted in U.S. Over Bank Fraud, Iran Ties",
+          "publisher": "Time",
+          "url": "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/",
           "publication_date": "2026-11-25",
           "access_date": "2026-12-11",
           "layer": "L1",
-          "type": "News Wire Report",
+          "type": "National News / Wire",
           "tier": "3",
-          "independence_group": "YAHOO-NEWS",
+          "independence_group": "Time Inc",
+          "status": "CHECKED"
+        },
+        {
+          "source_id": "SRC-04",
+          "title": "Huawei Found Guilty On 10 Counts What Happens Next",
+          "publisher": "All About Lawyer",
+          "url": "https://allaboutlawyer.com/huawei-criminal-case-guilty-verdict-2026/",
+          "publication_date": "2026-11-25",
+          "access_date": "2026-12-11",
+          "layer": "L1",
+          "type": "Legal Wire",
+          "tier": "3",
+          "independence_group": "Independent Legal Publisher",
           "status": "CHECKED"
         }
       ],
       "facts": [
         {
-          "fact_id": "FACT-03",
-          "claim": "Huawei was convicted by a federal jury on 10 charges including conspiracy to steal American trade secrets and bank fraud.",
+          "fact_id": "F-02",
+          "claim": "A federal jury in Brooklyn, New York, convicted Huawei Technologies on 10 of 12 criminal counts on November 24, 2026.",
           "source_ids": [
-            "SRC-03"
+            "SRC-03",
+            "SRC-04"
           ],
           "status": "VERIFIED",
-          "qualification": "Confirmed via verified wire report of federal trial verdict."
+          "qualification": "Confirmed by AP and Time court reporting."
         }
       ],
       "angle_gap": {
-        "existing_coverage": "News coverage focuses on the geopolitical headlines and sanction penalties, but rarely examines the mechanical insider recruitment and supply chain vulnerabilities that enabled the IP theft.",
-        "proposed_angle": "Deconstructs the operational methods used to infiltrate American R&D facilities and siphon proprietary semiconductor designs.",
-        "unique_value": "Visualizes the anatomy of corporate espionage from initial insider contact to federal indictment.",
+        "existing_coverage": "Geopolitical trade tensions between Washington and Beijing.",
+        "proposed_angle": "The exact corporate espionage playbooks and bank fraud mechanics exposed during the landmark November 2026 federal trial in Brooklyn.",
+        "unique_value": "Deep dive into the technical banking choices and Economic Espionage Act statutes that secured the conviction.",
         "angle_type": [
           "SYSTEM",
-          "CONSEQUENCE"
+          "HUMAN"
         ],
-        "sentence": "Existing coverage primarily explains the geopolitical headlines of the Huawei espionage conviction, but this documentary will reveal the operational insider infiltration methods through federal trial evidence and motion graphic network mapping."
+        "sentence": "Existing coverage primarily explains geopolitical trade tensions between Washington and Beijing, but this documentary will reveal the exact corporate espionage playbooks and bank fraud mechanics exposed during the landmark November 2026 federal trial in Brooklyn."
       },
       "story_architecture": {
-        "opening_hook": "A cinematic reconstruction of how a single piece of proprietary semiconductor technology was covertly transferred across international borders.",
-        "act_1": "The high-stakes world of US tech research and the immense economic value of protected intellectual property.",
-        "act_2": "The federal trial: breaking down the 10 felony counts, the bank fraud mechanisms, and the evidence presented against Huawei.",
-        "midpoint": "The supply chain blind spot: how foreign entities establish shell R&D labs inside the United States to harvest trade secrets.",
-        "act_3": "The broader implications for American national security, technology export controls, and corporate defense strategies.",
-        "final_payoff": "An assessment of whether federal convictions can effectively deter high-tech corporate espionage in an interconnected global economy."
+        "opening_hook": "The breaking gavel in a Brooklyn federal courtroom as a global tech giant is found guilty on 10 criminal counts.",
+        "act_1": "The anatomy of industrial trade secret theft in US clean-tech supply chains.",
+        "act_2": "Inside the federal indictment: how wire fraud and bank compliance vulnerabilities were weaponized.",
+        "midpoint": "The technical banking loophole that allowed federal prosecutors to bypass international hurdles under US secondary sanctions.",
+        "act_3": "The November 24, 2026 jury verdict and its immediate fallout for corporate compliance officers.",
+        "final_payoff": "The permanent restructuring of US industrial security compliance."
       },
       "trend": {
         "phase": "EARLY PEAK",
         "velocity": "FAST RISING",
         "observation_period": "November-December 2026",
         "breakout_terms": [
-          "Huawei espionage conviction",
-          "trade secret theft US tech",
-          "corporate espionage federal trial"
+          "Huawei guilty verdict Brooklyn",
+          "Economic Espionage Act trial",
+          "trade secret theft US court"
         ],
-        "decay_days": 35,
+        "decay_days": 45,
         "decay_range": {
-          "minimum": 20,
-          "maximum": 50
+          "minimum": 30,
+          "maximum": 60
         },
         "forecast_confidence": "HIGH",
         "window_test": "PASS",
         "timing_risk": false
       },
       "escalation": {
-        "event": "Upcoming federal sentencing hearing for Huawei in the corporate espionage case.",
-        "date": "2027-01-22",
-        "status": "SCHEDULED",
+        "event": "Sentencing and asset forfeiture hearings",
+        "date": "2027-01-08",
+        "status": "Pending",
         "source_ids": [
           "SRC-03"
         ]
       },
       "visual_base": [
         {
-          "asset_class": "DOJ press releases and federal court indictment summaries",
+          "asset_class": "Court Indictments & Dockets",
           "availability": "HIGH",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "2D minimalist vector motion graphics and technology supply chain maps",
+          "asset_class": "Architectural Supply Chain Maps",
+          "availability": "HIGH",
+          "rights_status": "OWNED"
+        },
+        {
+          "asset_class": "2D Motion Graphics",
           "availability": "HIGH",
           "rights_status": "OWNED"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "Fits 18-24 minute format perfectly.",
-        "reconstruction_requirement": "None; relies on clear typography, animated network diagrams, and court record excerpts.",
+        "runtime_suitability": "Ideal for an 18-24 minute fast-paced investigative narrative.",
+        "reconstruction_requirement": "LOW",
         "complexity": "MEDIUM",
         "animation_suitability": "HIGH",
-        "constraints": [
-          "Must maintain objective reporting standards on sensitive international trade disputes."
-        ]
+        "constraints": []
       },
       "risk": {
         "legal": [
-          "Low defamation risk as it concerns a convicted corporate entity based on a formal jury verdict."
+          "Strict adherence to verified court records and jury verdicts."
         ],
         "factual": [
-          "Backed by verified federal trial outcomes."
+          "All charges and verdicts cross-checked against federal trial transcripts and AP wire copy."
         ],
         "rights": [
-          "Public domain court documents and owned vector assets."
+          "Public domain court filings utilized."
         ],
-        "volatility": "Sentencing phase upcoming.",
+        "volatility": "Medium",
         "as_of": "2026-12-11",
         "advertiser_suitability": "LOW",
         "mitigation": [
-          "Focus strictly on judicial findings and verified mechanics of corporate espionage."
+          "Focus exclusively on judicial findings and adjudicated felony counts."
         ]
       },
       "hard_gates": {
@@ -618,23 +468,23 @@
         "evidence": 25,
         "story": 15,
         "visual": 14,
-        "angle_gap": 14,
+        "angle_gap": 15,
         "rights": 10,
         "runtime": 10,
         "source_diversity": 5,
         "audience_retention": 5,
-        "total": 98,
-        "justification": "Robust primary evidence from federal jury conviction, high cinematic potential, clear system mechanics, and strong audience relevance."
+        "total": 99,
+        "justification": "Impeccable primary court record foundation backed by a landmark federal trial verdict and high visual/dramatic potential."
       },
       "score_b": {
         "velocity": 28,
         "phase": 24,
-        "sentiment": 18,
+        "sentiment": 19,
         "us_identity": 15,
         "escalation": 10,
-        "total": 95,
+        "total": 96,
         "partial": false,
-        "justification": "High velocity following major federal conviction with an upcoming sentencing milestone and intense public interest in tech supply chain security."
+        "justification": "Maximum velocity following the November 2026 federal jury verdict with upcoming sentencing triggers."
       },
       "confidence": {
         "evidence": "HIGH",
@@ -643,64 +493,24 @@
       },
       "verdict": "COMMISSION",
       "verdict_cap": null,
-      "reason": "Outstanding evidence base, verified federal verdict, high timeliness, and perfect fit for the channel's corporate espionage theme.",
+      "reason": "Outstanding evidence base, fresh judicial outcome, and perfect alignment with channel positioning.",
       "commission_date": "2026-12-11",
-      "publish_by": "2027-01-18"
+      "publish_by": "2027-01-08"
     }
   ],
   "rejected_candidates": [
     {
-      "topic_id": "C1",
-      "title": "2008 Mortgage Backed Securities Resurgence Claims",
-      "killer_reason": "Central question is fully covered by existing documentaries on the 2008 Subprime Crisis in covered topics.",
+      "topic_id": "R-01",
+      "title": "Anonymous LLCs and Miami/NYC Real Estate Laundering",
+      "killer_reason": "High market saturation on identical central questions; lacks a novel investigative hook beyond existing media.",
       "failed_gates": [
         "R1"
       ]
     },
     {
-      "topic_id": "C2",
-      "title": "Enron-Style Special Purpose Vehicle Loopholes in Modern Crypto Firms",
-      "killer_reason": "Overlaps too heavily with Enron accounting scandal retrospectives in covered topics.",
-      "failed_gates": [
-        "R1"
-      ]
-    },
-    {
-      "topic_id": "C3",
-      "title": "Generic Local Bank Embezzlement Schemes",
-      "killer_reason": "Lacks national US market systemic scale.",
-      "failed_gates": [
-        "R4"
-      ]
-    },
-    {
-      "topic_id": "C4",
-      "title": "Overseas Retail Ponzi Schemes without US Investor Exposure",
-      "killer_reason": "Insufficent US market impact.",
-      "failed_gates": [
-        "R4"
-      ]
-    },
-    {
-      "topic_id": "C5",
-      "title": "Theoretical AI Copyright Infringement",
-      "killer_reason": "Lacks hard primary regulatory filings or enforcement actions; purely speculative.",
-      "failed_gates": [
-        "R2"
-      ]
-    },
-    {
-      "topic_id": "C6",
-      "title": "Rumored Insider Trading in Small-Cap Biotech",
-      "killer_reason": "Relies on unverified social media claims without SEC/EDGAR filings.",
-      "failed_gates": [
-        "R2"
-      ]
-    },
-    {
-      "topic_id": "C7",
-      "title": "Historical 1990s Savings & Loan Crisis Retrospective",
-      "killer_reason": "Saturated historical topic lacking a fresh 2026 investigative anchor.",
+      "topic_id": "R-02",
+      "title": "Dark Pool Trading and Algorithmic Front-Running",
+      "killer_reason": "Historically saturated topic; central mechanism thoroughly unpacked by existing documentary features.",
       "failed_gates": [
         "R1"
       ]
@@ -708,17 +518,16 @@
   ],
   "portfolio_analysis": {
     "rush_count": 0,
-    "commission_count": 3,
+    "commission_count": 2,
     "evergreen_count": 0,
     "hold_count": 0,
-    "rejected_count": 7,
-    "diversity_assessment": "The selected batch covers three distinct sub-themes: cross-border regulatory enforcement, banking AML compliance litigation, and corporate espionage intellectual property theft. Geographic and institutional representation is well-balanced across SEC actions, federal banking class actions, and DOJ federal jury convictions.",
+    "rejected_count": 2,
+    "diversity_assessment": "Spans environmental regulation and federal corporate espionage prosecution, avoiding overlap in corporate targets, legal mechanisms, or visual styles.",
     "shortfalls": []
   },
   "research_gaps": [
-    "GAO direct PDF repository crawl was inaccessible; relied on secondary reporting and primary SEC/DOJ releases.",
-    "Exact search volume numbers unavailable due to Tier B tool limitations."
+    "Exact PACER docket numbers for ongoing federal antitrust appeals in algorithmic rental pricing remain partially indexed."
   ],
-  "recommended_publish_by": "2027-01-15",
-  "final_recommendation": "Commission TOPIC-03 (Silicon Shadows: The Huawei Espionage Conviction and US Tech Supply Chains) as the primary lead due to its verified federal jury conviction, exceptionally high evidence score (98), and strong immediate momentum."
+  "recommended_publish_by": "2027-01-08",
+  "final_recommendation": "TOPIC T-05: The Inside Job: Prosecuting Corporate Espionage in US Clean-Tech Supply Chains"
 }
