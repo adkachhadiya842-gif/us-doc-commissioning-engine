@@ -1,0 +1,19 @@
+{
+  "stage": 3,
+  "version": "7.2",
+  "generated_at_et": "2026-12-11T12:32:42.477949-05:00",
+  "topic_id": "TOPIC-03",
+  "topic_title": "Shadow Networks: Inside the SEC’s 26-Entity Cross-Border Fraud Crackdown",
+  "stage2_verdict": "APPROVED WITH QUALIFICATIONS",
+  "thesis": "Federal regulatory filings reveal how international proxy networks exploit domestic micro-cap underwriting channels, utilizing compliant or compromised U.S. broker-dealers to bypass exchange surveillance and execute cross-border pump-and-dump schemes.",
+  "angle": "Examine the operational mechanics of how offshore proxy accounts exploit domestic broker-dealer underwriting channels to bypass Nasdaq public float rules, strictly maintaining civil allegation qualifications.",
+  "target_duration": "18-24 minutes",
+  "estimated_scenes": 28,
+  "batches_completed": 3,
+  "production_markdown_file": "output/stage3/production_TOPIC-03_2026-12-11_12-32-ET.md",
+  "models_used": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash-lite"
+  ]
+}

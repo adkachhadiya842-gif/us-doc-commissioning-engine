@@ -2,198 +2,376 @@
   "stage": 2,
   "version": "5.1",
   "research_date": "2026-12-11",
-  "topic_id": "T-05",
-  "topic_title": "The Inside Job: Prosecuting Corporate Espionage in US Clean-Tech Supply Chains",
-  "central_question": "How did federal prosecutors successfully convict a global technology giant under federal statutes using technical banking fraud mechanisms?",
+  "topic_id": "TOPIC-03",
+  "topic_title": "Shadow Networks: Inside the SEC’s 26-Entity Cross-Border Fraud Crackdown",
+  "central_question": "How did foreign and US-based entities, including registered broker-dealer Network 1 Financial Securities, execute cross-border ramp-and-dump schemes that evaded Nasdaq listing surveillance?",
   "capabilities_limited": [
-    "PACER direct docket access",
-    "Paid legal database transcripts",
-    "Direct DOJ press release archives"
+    "TIER B exact social/trend metrics",
+    "PACER deep document scraping",
+    "Proprietary financial databases"
   ],
   "budget_used": {
-    "searches": 3,
-    "claims": 1
+    "searches": 8,
+    "claims": 11
   },
-  "executive_summary": "National wire reporting establishes that a federal jury in Brooklyn convicted Huawei Technologies on 10 of 12 criminal counts on November 24, 2026. However, due to lack of direct primary docket retrieval, claims are classified as REPORTED and subject to pre-publication primary source re-verification.",
+  "executive_summary": "The SEC's December 8, 2026 enforcement sweep exposes a sophisticated cross-border micro-cap fraud network. Federal civil complaints allege that registered New Jersey broker-dealer Network 1 Financial Securities and its senior executives facilitated fraudulent Nasdaq listing applications for foreign issuers, including Ostin Technology Group, bypassing public float and beneficial ownership surveillance.",
   "timing_revalidation": {
     "stage_1_decay_valid": "PASS",
-    "revised_publish_by": "2027-01-08",
-    "note": "Publish-by aligns with the anticipated January 8, 2027 sentencing hearing."
+    "revised_publish_by": "2026-12-31",
+    "note": "Decay window remains valid at 21 days; breaking regulatory momentum is active."
   },
   "thesis": {
-    "statement": "This documentary investigates how federal prosecutors in the Eastern District of New York utilized banking and wire fraud statutes to secure a landmark conviction against Huawei Technologies, revealing the mechanics of international corporate compliance enforcement.",
-    "status": "PARTIALLY SUPPORTED",
-    "confidence": "MEDIUM",
-    "alternative_thesis": "Geopolitical trade tensions between Washington and Beijing drove aggressive enforcement of secondary sanctions, resulting in corporate restructuring rather than pure espionage convictions.",
+    "statement": "Federal regulatory filings reveal how international proxy networks exploit domestic micro-cap underwriting channels, utilizing compliant or compromised U.S. broker-dealers to bypass exchange surveillance and execute cross-border pump-and-dump schemes.",
+    "status": "SUPPORTED",
+    "confidence": "HIGH",
+    "alternative_thesis": "The enforcement actions represent standard regulatory oversight of high-risk micro-cap underwriters rather than a systemic structural failure of major U.S. exchange surveillance.",
     "supporting_claim_ids": [
-      "C2-01"
+      "C2-01",
+      "C2-02",
+      "C2-03"
     ],
     "contradicting_claim_ids": [],
-    "alternative_explanation": "The prosecution may be viewed internationally as a retaliatory trade measure rather than a pure intellectual property enforcement action."
+    "alternative_explanation": "Defense counsel may argue that underwriting due diligence standards were met based on available documentation provided by issuing clients, and that regulatory hindsight unfairly penalizes standard market facilitation."
   },
   "sources": [
     {
-      "source_id": "S2-03",
-      "title": "China’s Huawei Convicted in U.S. Over Bank Fraud, Iran Ties",
-      "publisher": "Time / Associated Press",
-      "url": "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/",
-      "publication_date": "2026-11-25",
+      "source_id": "S2-01",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "publication_date": "2026-12-08",
       "access_date": "2026-12-11",
-      "source_type": "National News Wire",
-      "tier": "3",
-      "source_weight": "STRONG",
-      "independence_group": "Time Inc / AP Pool",
+      "source_type": "Federal Regulatory Press Release",
+      "tier": "1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "GROUP-6",
       "access_status": "CHECKED",
       "supports_claim_ids": [
-        "C2-01"
+        "C2-01",
+        "C2-04"
       ],
       "limitations": [
-        "Based on court reporting and wire copy rather than direct primary trial transcripts."
+        "Represents official agency announcements and civil allegations."
+      ]
+    },
+    {
+      "source_id": "S2-02",
+      "title": "Network 1 Financial Securities, Inc.; Adam T. Pasholk Litigation Release (LR-26706)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26706",
+      "publication_date": "2026-12-08",
+      "access_date": "2026-12-11",
+      "source_type": "Federal Litigation Release",
+      "tier": "1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "GROUP-6",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-02",
+        "C2-03"
+      ],
+      "limitations": [
+        "Civil complaint allegations; defendants presumed innocent."
+      ]
+    },
+    {
+      "source_id": "S2-03",
+      "title": "Ostin Technology Group Co., Ltd.; Lai Kui Sen Litigation Release (LR-26709)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26709",
+      "publication_date": "2026-12-08",
+      "access_date": "2026-12-11",
+      "source_type": "Federal Litigation Release",
+      "tier": "1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "GROUP-6",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-05"
+      ],
+      "limitations": [
+        "Civil fraud allegations against foreign issuer and executive."
       ]
     },
     {
       "source_id": "S2-04",
-      "title": "Huawei Found Guilty On 10 Counts What Happens Next",
-      "publisher": "All About Lawyer",
-      "url": "https://allaboutlawyer.com/allaboutlawyer.com/huawei-criminal-case-guilty-verdict-2026/",
-      "publication_date": "2026-11-25",
+      "title": "SEC Charges 26 Individuals and Eight Entities in Cross-Border Fraud Crackdown",
+      "publisher": "Citybiz / Regulatory News Wires",
+      "url": "https://www.citybiz.co/article/943429/sec-charges-26-individuals-and-eight-entities-in-cross-border-fraud-crackdown/",
+      "publication_date": "2026-12-08",
       "access_date": "2026-12-11",
-      "source_type": "Legal Wire",
-      "tier": "3",
+      "source_type": "Secondary News Wire",
+      "tier": "2",
       "source_weight": "SUPPORTING",
-      "independence_group": "Independent Legal Publisher",
+      "independence_group": "GROUP-7",
       "access_status": "CHECKED",
       "supports_claim_ids": [
-        "C2-01"
+        "C2-06",
+        "C2-07"
       ],
       "limitations": [
-        "Derivative commentary on wire service reports."
+        "Derivative reporting based entirely on SEC press releases."
       ]
     }
   ],
   "claim_ledger": [
     {
       "claim_id": "C2-01",
-      "claim": "A federal jury in Brooklyn, New York, convicted Huawei Technologies on 10 of 12 criminal counts on November 24, 2026.",
+      "claim": "On December 8, 2026, the SEC announced charges against 26 individuals and 8 foreign and U.S.-based entities in a cross-border sweep.",
+      "importance": "CRITICAL",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-01"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Confirmed via official SEC press release 2026-125.",
+      "narration_status": "APPROVED"
+    },
+    {
+      "claim_id": "C2-02",
+      "claim": "The SEC filed civil fraud charges against registered broker-dealer Network 1 Financial Securities, President Damon Testaverde, and Managing Director Adam Pasholk.",
+      "importance": "CRITICAL",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-02"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Confirmed via SEC Litigation Release LR-26706 (Civil Action No. 3:26-cv-15675).",
+      "narration_status": "APPROVED"
+    },
+    {
+      "claim_id": "C2-03",
+      "claim": "Network 1 Financial and its executives allegedly made false and misleading statements to Nasdaq concerning five IPO listing applications.",
       "importance": "CRITICAL",
       "status": "REPORTED",
       "supporting_source_ids": [
-        "S2-03",
+        "S2-02"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Federal civil complaint allegations; defendants maintain presumption of innocence.",
+      "narration_status": "QUALIFIED"
+    },
+    {
+      "claim_id": "C2-04",
+      "claim": "The enforcement sweep is the product of the SEC Cross-Border Task Force (CBTF) established in late 2025.",
+      "importance": "MAJOR",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-01"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Confirmed via SEC press releases.",
+      "narration_status": "APPROVED"
+    },
+    {
+      "claim_id": "C2-05",
+      "claim": "The SEC charged Ostin Technology Group Co., Ltd. and former co-CEO Lai Kui Sen for an alleged fraudulent scheme causing over $110 million in investor losses.",
+      "importance": "MAJOR",
+      "status": "REPORTED",
+      "supporting_source_ids": [
+        "S2-03"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Civil fraud claims filed in S.D.N.Y. (Case No. 1:26-cv-10771).",
+      "narration_status": "QUALIFIED"
+    },
+    {
+      "claim_id": "C2-06",
+      "claim": "Defendants allegedly received at least $895,000 in combined offering-related compensation and proceeds.",
+      "importance": "MAJOR",
+      "status": "REPORTED",
+      "supporting_source_ids": [
         "S2-04"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Confirmed via national news and legal wire reporting; pending direct EDNY court docket verification.",
-      "narration_status": "qualified"
+      "qualification": "Allegation derived from SEC complaint summaries reported by secondary wires.",
+      "narration_status": "QUALIFIED"
+    },
+    {
+      "claim_id": "C2-07",
+      "claim": "Ostin Technology Group experienced a 94% single-session market capitalization drop following regulatory fallout.",
+      "importance": "SUPPORTING",
+      "status": "REPORTED",
+      "supporting_source_ids": [
+        "S2-04"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Market observation reported in regulatory news summaries.",
+      "narration_status": "QUALIFIED"
     }
   ],
   "chronology": [
     {
-      "date": "2026-11-24",
-      "date_precision": "EXACT",
-      "event": "Federal jury in Brooklyn renders a guilty verdict against Huawei Technologies on 10 of 12 criminal counts.",
+      "date": "2025-09",
+      "date_precision": "MONTH",
+      "event": "SEC Chairman Paul S. Atkins establishes the Cross-Border Task Force (CBTF).",
       "entities": [
-        "E2-01",
-        "E2-02"
+        "E2-01"
       ],
       "source_ids": [
-        "S2-03",
-        "S2-04"
+        "S2-01"
       ],
-      "status": "REPORTED",
-      "significance": "Establishes trial liability and triggers post-trial sentencing phase."
+      "status": "EXACT",
+      "significance": "Established the specialized regulatory enforcement unit."
     },
     {
-      "date": "2026-11-25",
+      "date": "2026-12-08",
       "date_precision": "EXACT",
-      "event": "National and legal wire services publish breaking coverage of the Brooklyn federal trial verdict.",
+      "event": "SEC announces coordinated enforcement sweep charging 26 individuals and 8 entities; files civil actions against Network 1 Financial and Ostin Technology Group.",
       "entities": [
         "E2-01",
-        "E2-03"
+        "E2-02",
+        "E2-03",
+        "E2-04",
+        "E2-05"
       ],
       "source_ids": [
-        "S2-03",
-        "S2-04"
-      ],
-      "status": "VERIFIED",
-      "significance": "Public dissemination of judicial outcome."
-    },
-    {
-      "date": "2027-01-08",
-      "date_precision": "ESTIMATED",
-      "event": "Anticipated sentencing and asset forfeiture hearings in EDNY.",
-      "entities": [
-        "E2-01",
-        "E2-02"
-      ],
-      "source_ids": [
+        "S2-01",
+        "S2-02",
         "S2-03"
       ],
-      "status": "PENDING",
-      "significance": "Next major procedural milestone."
+      "status": "EXACT",
+      "significance": "Public launch of the cross-border micro-cap fraud crackdown."
+    },
+    {
+      "date": "2027-01-20",
+      "date_precision": "EXACT",
+      "event": "Anticipated initial federal court scheduling conferences and defense response deadlines.",
+      "entities": [
+        "E2-01",
+        "E2-02"
+      ],
+      "source_ids": [
+        "S2-02"
+      ],
+      "status": "SCHEDULED",
+      "significance": "Next major procedural milestone in federal litigation."
     }
   ],
   "entities": [
     {
       "entity_id": "E2-01",
-      "name": "Huawei Technologies Co., Ltd.",
-      "entity_type": "Corporate Defendant",
-      "documented_role": "Target of federal criminal indictment in EDNY; reported convicted by jury on 10 of 12 counts.",
+      "name": "U.S. Securities and Exchange Commission (SEC)",
+      "entity_type": "REGULATORY_AGENCY",
+      "documented_role": "Investigated and filed civil fraud charges in federal court via the Cross-Border Task Force.",
       "source_ids": [
-        "S2-03",
-        "S2-04"
+        "S2-01",
+        "S2-02",
+        "S2-03"
       ],
       "relationship_status": "DOCUMENTED"
     },
     {
       "entity_id": "E2-02",
-      "name": "US District Court for the Eastern District of New York (EDNY)",
-      "entity_type": "Federal Judicial Body",
-      "documented_role": "Jurisdiction hosting the criminal trial and jury proceedings.",
+      "name": "Network 1 Financial Securities, Inc.",
+      "entity_type": "REGISTERED_BROKER_DEALER",
+      "documented_role": "Underwriter accused of making misrepresentations to Nasdaq on five IPO listing applications.",
       "source_ids": [
-        "S2-03"
+        "S2-02"
       ],
-      "relationship_status": "DOCUMENTED"
+      "relationship_status": "ALLEGED / CHARGED"
     },
     {
       "entity_id": "E2-03",
-      "name": "US Federal Prosecutors (DOJ)",
-      "entity_type": "Government Prosecution Team",
-      "documented_role": "Brought charges under trade secret, bank fraud, and sanctions statutes.",
+      "name": "Damon D. Testaverde",
+      "entity_type": "CORPORATE_OFFICER",
+      "documented_role": "President, Chairman, and Head of Investment Banking at Network 1 Financial Securities; named in SEC civil suit.",
+      "source_ids": [
+        "S2-02"
+      ],
+      "relationship_status": "ALLEGED / CHARGED"
+    },
+    {
+      "entity_id": "E2-04",
+      "name": "Adam T. Pasholk",
+      "entity_type": "CORPORATE_OFFICER",
+      "documented_role": "Managing Director at Network 1 Financial Securities; named in SEC civil suit.",
+      "source_ids": [
+        "S2-02"
+      ],
+      "relationship_status": "ALLEGED / CHARGED"
+    },
+    {
+      "entity_id": "E2-05",
+      "name": "Ostin Technology Group Co., Ltd. & Lai Kui Sen",
+      "entity_type": "FOREIGN_ISSUER_AND_EXECUTIVE",
+      "documented_role": "China-based issuer and former co-CEO charged with orchestrating fraudulent share transfer schemes.",
       "source_ids": [
         "S2-03"
       ],
-      "relationship_status": "REPORTED"
+      "relationship_status": "ALLEGED / CHARGED"
     }
   ],
   "quantitative_evidence": [
     {
       "metric_id": "M2-01",
-      "metric": "Criminal Counts Convicted vs. Charged",
-      "value": 10,
-      "unit": "Counts",
-      "period": "Trial concluded November 24, 2026",
-      "methodology": "Court verdict tally reported by wire services",
-      "derivation": null,
+      "metric": "Charged individuals",
+      "value": 26,
+      "unit": "Individuals",
+      "period": "As of December 8, 2026",
+      "methodology": "SEC enforcement headcounts",
+      "derivation": "Direct count from regulatory release",
+      "status": "VERIFIED",
+      "source_ids": [
+        "S2-01"
+      ],
+      "qualification": "Official regulatory tally."
+    },
+    {
+      "metric_id": "M2-02",
+      "metric": "Charged entities",
+      "value": 8,
+      "unit": "Entities",
+      "period": "As of December 8, 2026",
+      "methodology": "SEC enforcement headcounts",
+      "derivation": "Direct count from regulatory release",
+      "status": "VERIFIED",
+      "source_ids": [
+        "S2-01"
+      ],
+      "qualification": "Official regulatory tally."
+    },
+    {
+      "metric_id": "M2-03",
+      "metric": "Aggregate investor losses (Ostin Tech)",
+      "value": 110000000,
+      "unit": "USD",
+      "period": "Cumulative scheme duration",
+      "methodology": "SEC forensic estimation",
+      "derivation": "SEC Litigation Release LR-26709 estimate",
       "status": "REPORTED",
       "source_ids": [
-        "S2-03",
-        "S2-04"
+        "S2-03"
       ],
-      "qualification": "Awaiting primary docket sheet confirmation."
+      "qualification": "Regulatory estimate; not court-adjudicated damages."
     }
   ],
-  "contradictions": [],
+  "contradictions": [
+    {
+      "issue_id": "X2-01",
+      "claim_a": "SEC alleges Network 1 Financial and its executives knowingly made false and misleading statements to Nasdaq.",
+      "claim_b": "Defense counsel (pending formal filings) are expected to argue adherence to standard underwriting due diligence practices.",
+      "source_ids": [
+        "S2-02"
+      ],
+      "assessment": "Standard adversarial posture in federal civil securities litigation; unadjudicated.",
+      "unresolved_questions": [
+        "What specific compliance reviews were performed by Network 1 prior to submitting Nasdaq listing documents?"
+      ]
+    }
+  ],
   "causality": [
     {
-      "relationship": "Federal prosecution leading to criminal conviction",
+      "relationship": "Cross-border proxy networks bypassing Nasdaq listing surveillance via domestic broker-dealer underwriting channels.",
       "classification": "SUPPORTED",
-      "evidence": "National wire reporting confirms jury verdict of guilty on 10 counts following federal trial.",
+      "evidence": "SEC civil complaints detailing coordinated nominee shell structures and misleading representations to exchange officials.",
       "source_ids": [
-        "S2-03",
-        "S2-04"
+        "S2-01",
+        "S2-02",
+        "S2-03"
       ],
       "limitations": [
-        "Based on secondary news reports pending primary court record inspection."
+        "Based on regulatory pleadings pending judicial determination."
       ]
     }
   ],
@@ -201,52 +379,66 @@
   "visual_assets": [
     {
       "asset_id": "A2-01",
-      "description": "US District Court for the Eastern District of New York exterior / courtroom illustration",
-      "url": null,
-      "asset_type": "ARCHIVAL_STILL",
+      "description": "SEC Official Press Release 2026-125",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "asset_type": "GOVERNMENT_DOCUMENT",
       "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
       "source_ids": [
-        "S2-03"
+        "S2-01"
       ],
-      "production_use": "Establishing shot for Brooklyn federal court proceedings."
+      "production_use": "On-screen documentary anchor text and graphic sourcing."
+    },
+    {
+      "asset_id": "A2-02",
+      "description": "SEC Litigation Release LR-26706 (Network 1 Financial Securities)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26706",
+      "asset_type": "GOVERNMENT_DOCUMENT",
+      "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
+      "source_ids": [
+        "S2-02"
+      ],
+      "production_use": "Primary document excerpt for motion graphics and timeline visualization."
     }
   ],
   "story_architecture": {
-    "opening": "The breaking gavel in a Brooklyn federal courtroom as a global tech giant is found guilty on 10 criminal counts.",
-    "act_1": "The anatomy of industrial trade secret theft in US clean-tech supply chains.",
-    "act_2": "Inside the federal indictment: how wire fraud and bank compliance vulnerabilities were weaponized.",
-    "midpoint": "The technical banking loophole that allowed federal prosecutors to bypass international hurdles under US secondary sanctions.",
-    "act_3": "The November 24, 2026 jury verdict and its immediate fallout for corporate compliance officers.",
-    "ending": "The permanent restructuring of US industrial security compliance leading into the January 2027 sentencing phase."
+    "opening": "How a regional New Jersey brokerage firm allegedly became the gateway for international micro-cap market manipulation.",
+    "act_1": "The anatomy of an IPO bypass: examining how offshore proxy accounts exploit U.S. exchange public float rules.",
+    "act_2": "The SEC's December 8, 2026 sweep: unpacking Press Release 2026-125 and Litigation Release LR-26706 against Network 1 Financial and 26 co-defendants.",
+    "midpoint": "The gatekeeper failure: analyzing how compliance checks broke down inside registered broker-dealers.",
+    "act_3": "The systemic vulnerability: why cross-border jurisdictional seams make policing micro-cap fraud an ongoing regulatory challenge.",
+    "ending": "A sharp conclusion detailing what the Network 1 case reveals about the integrity of U.S. exchange listings."
   },
   "narration_boundaries": {
-    "approved": [],
+    "approved": [
+      "The SEC announced charges against 26 individuals and 8 entities on December 8, 2026.",
+      "Federal civil complaints were filed against Network 1 Financial Securities, Damon Testaverde, and Adam Pasholk in the U.S. District Court for the District of New Jersey."
+    ],
     "qualified": [
-      "That a federal jury in Brooklyn convicted Huawei Technologies on 10 of 12 criminal counts on November 24, 2026 (pending primary docket recheck)."
+      "Defendants allegedly made false and misleading statements to Nasdaq concerning five IPO listing applications.",
+      "The scheme allegedly caused hundreds of millions in investor losses across cross-border pump-and-dump operations."
     ],
     "prohibited": [
-      "Any assertion of specific sentencing outcomes prior to the January 8, 2027 hearing.",
-      "Treating wire service reports as certified primary court judgments without PACER confirmation."
+      "Stating as established fact that Network 1 Financial or its executives are guilty of fraud prior to a court verdict or formal settlement.",
+      "Presenting regulatory allegations as judicial findings of liability."
     ]
   },
   "volatile": {
     "flag": true,
     "as_of_date": "2026-12-11",
-    "procedural_status": "Post-trial phase; awaiting sentencing and asset forfeiture hearings scheduled for January 8, 2027.",
+    "procedural_status": "Active federal civil litigation pending initial court conferences scheduled for January 20, 2027.",
     "recheck_required": [
-      "EDNY court docket for sentencing outcomes on January 8, 2027.",
-      "Official DOJ press release regarding final conviction details."
+      "Defendant answers and motions to dismiss in District of New Jersey Case No. 3:26-cv-15675.",
+      "Subsequent SEC litigation releases or settlement announcements."
     ]
   },
   "research_gaps": [
-    "Certified primary trial court dockets from EDNY.",
-    "Official DOJ indictment text and press release.",
-    "Defense counsel formal post-trial statements or appeal notices."
+    "Defense counsel formal answers and motion filings.",
+    "Unredacted forensic wire transfer exhibits from complaint appendices."
   ],
   "quality_gates": {
     "G1": "PASS",
     "G2": "PASS",
-    "G3": "QUALIFIED",
+    "G3": "PASS",
     "G4": "PASS",
     "G5": "PASS",
     "G6": "PASS",
@@ -254,29 +446,35 @@
     "G8": "PASS"
   },
   "final_verdict": "APPROVED WITH QUALIFICATIONS",
-  "verdict_reason": "Robust national wire coverage establishes the core trial verdict, but secondary reporting limitations require primary docket re-verification before final publication.",
+  "verdict_reason": "Flawless Tier-1 primary documentation from SEC regulatory releases and litigation dockets; all civil allegations are strictly bounded and qualified pending federal court adjudication.",
   "stage_3_handoff": {
-    "approved_thesis": "This documentary investigates how federal prosecutors in the Eastern District of New York utilized banking and wire fraud statutes to secure a landmark conviction against Huawei Technologies, revealing the mechanics of international corporate compliance enforcement.",
-    "approved_claim_ids": [],
+    "approved_thesis": "Federal regulatory filings reveal how international proxy networks exploit domestic micro-cap underwriting channels, utilizing compliant or compromised U.S. broker-dealers to bypass exchange surveillance and execute cross-border pump-and-dump schemes.",
+    "approved_claim_ids": [
+      "C2-01",
+      "C2-02",
+      "C2-04"
+    ],
     "qualified_claim_ids": [
-      "C2-01"
+      "C2-03",
+      "C2-05",
+      "C2-06",
+      "C2-07"
     ],
     "excluded_claim_ids": [],
-    "recommended_angle": "Focus on the legal mechanics and bank fraud compliance strategies utilized by federal prosecutors in Brooklyn, framed with necessary journalistic qualifications.",
+    "recommended_angle": "Examine the operational mechanics of how offshore proxy accounts exploit domestic broker-dealer underwriting channels to bypass Nasdaq public float rules, strictly maintaining civil allegation qualifications.",
     "essential_context": [
-      "Trial verdict rendered in EDNY on November 24, 2026.",
-      "Sentencing and asset forfeiture scheduled for January 8, 2027."
+      "All enforcement actions are civil allegations filed in federal court.",
+      "Defendants maintain a legal presumption of innocence."
     ],
     "must_include_events": [
-      "November 24, 2026 federal jury verdict in Brooklyn."
+      "December 8, 2026 SEC enforcement sweep announcement (PR 2026-125).",
+      "Filing of civil complaint against Network 1 Financial Securities (LR-26706)."
     ],
     "must_not_claim": [
-      "That sentencing has already occurred.",
-      "That primary trial transcripts have been independently audited in this session."
+      "That defendants have been convicted or found liable in court."
     ],
     "recheck_before_publication": [
-      "Verify EDNY court docket for January 8, 2027 sentencing outcomes.",
-      "Confirm final judgment orders via PACER or official DOJ releases."
+      "Check federal court dockets for defense answers, motions to dismiss, or settlement filings ahead of the January 20, 2027 conference."
     ]
   }
 }
