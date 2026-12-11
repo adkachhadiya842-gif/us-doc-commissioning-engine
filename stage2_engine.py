@@ -12,8 +12,8 @@ from ddgs import DDGS
 
 CANDIDATE_MODELS = [
     "gemini-3.5-flash-lite",
-    "gemini-2.5-flash-lite",
-    "gemini-3-flash",
+    "gemini-3.5-flash",
+    "gemini-3-flash-preview",
 ]
 
 def load_config():
@@ -71,13 +71,29 @@ def free_deep_search(queries, max_results=5):
                 evidence_bundle.append(f"### SEARCH FAILED ({q}): {e}")
     return "\n".join(evidence_bundle), search_count
 
+def discover_available_models(client):
+    """API Key के लिए वास्तव में उपलब्ध Gemini Flash मॉडल्स की सूची निकालता है"""
+    models = list(CANDIDATE_MODELS)
+    try:
+        for m in client.models.list():
+            name = getattr(m, "name", "").replace("models/", "")
+            methods = getattr(m, "supported_generation_methods", []) or []
+            if "flash" in name and "generateContent" in methods and name not in models:
+                models.append(name)
+    except Exception:
+        pass
+    return models
+
 def generate_with_fallback(client, prompt_text, temperature=0.2):
-    """429 कोटा, 404 मॉडल, या 503 सर्वर ओवरलोड आने पर अपने आप अगले फ्री मॉडल पर स्विच करता है"""
+    """503 सर्वर ओवरलोड या 429 कोटा आने पर बढ़ते इंतज़ार (Backoff) के साथ रीट्राय और फ़ॉलबैक करता है"""
+    models_to_try = discover_available_models(client)
     last_error = None
-    for model_name in CANDIDATE_MODELS:
-        for attempt in range(2):
+    wait_schedule = [15, 30, 45, 60]
+
+    for model_name in models_to_try:
+        for attempt in range(4):
             try:
-                print(f"  -> Calling {model_name} (attempt {attempt + 1})...")
+                print(f"  -> Calling {model_name} (attempt {attempt + 1}/4)...")
                 response = client.models.generate_content(
                     model=model_name,
                     contents=prompt_text,
@@ -86,17 +102,19 @@ def generate_with_fallback(client, prompt_text, temperature=0.2):
                 return response.text, model_name
             except ServerError as e:
                 last_error = e
-                print(f"  -> Server busy/503 on {model_name}. Waiting 15s before retry/fallback...")
-                time.sleep(15)
+                wait_sec = wait_schedule[min(attempt, len(wait_schedule) - 1)]
+                print(f"  -> Server busy (503) on {model_name}. Waiting {wait_sec}s before retry...")
+                time.sleep(wait_sec)
             except ClientError as e:
                 last_error = e
                 err_str = str(e)
                 if "404" in err_str:
-                    print(f"  -> {model_name} unavailable (404), switching...")
+                    print(f"  -> {model_name} not enabled (404), trying next model...")
                     break
                 if "429" in err_str:
-                    print(f"  -> Quota limit (429) on {model_name}. Waiting 25s...")
-                    time.sleep(25)
+                    wait_sec = wait_schedule[min(attempt, len(wait_schedule) - 1)] + 10
+                    print(f"  -> Quota limit (429) on {model_name}. Waiting {wait_sec}s...")
+                    time.sleep(wait_sec)
                 else:
                     raise
     raise RuntimeError(f"All models failed in Stage 2. Last error: {last_error}")
@@ -139,9 +157,6 @@ def run_stage2():
 
     print(f"[{timestamp_str}] Stage 2 Selected Topic: [{topic_id}] {topic_title}")
 
-    # ---------------------------------------------------------
-    # STEP 1: प्रारंभिक डीप रिसर्च सर्च (D1 - D6: Primary, Legal, Quantitative)
-    # ---------------------------------------------------------
     initial_queries = [
         f'"{topic_title}" SEC DOJ FTC court filing complaint',
         f'"{topic_title}" official report investigation findings PDF',
@@ -172,9 +187,6 @@ RESEARCH_DEPTH: INVESTIGATIVE
 EXTRA_QUESTIONS: null
 """
 
-    # ---------------------------------------------------------
-    # PASS A: P0 to P6 (Reconstruction, Primary Sweep, Entities, Chronology, Metrics)
-    # ---------------------------------------------------------
     print(f"[{timestamp_str}] Running Stage 2 Pass A (Phases P0-P6)...")
     pass_a_prompt = f"""
 {stage2_prompt}
@@ -193,7 +205,6 @@ Execute ONLY Phases P0, P1, P2, P3, P4, P5, and P6 right now.
 """
     pass_a_output, model_a = generate_with_fallback(client, pass_a_prompt, temperature=0.2)
 
-    # Pass A से Contradiction & Testimony क्वेरीज़ निकालना
     followup_queries = [
         line.replace("CONTRADICTION_QUERY:", "").strip()
         for line in pass_a_output.splitlines()
@@ -210,12 +221,8 @@ Execute ONLY Phases P0, P1, P2, P3, P4, P5, and P6 right now.
     evidence_pass_2, searches_2 = free_deep_search(followup_queries, max_results=5)
     total_searches = searches_1 + searches_2
 
-    # Free Tier RPM सेफ्टी वेट
     time.sleep(15)
 
-    # ---------------------------------------------------------
-    # PASS B: P7 to P12 (Contradictions, Thesis Test, Gates G1-G8 & Final JSON)
-    # ---------------------------------------------------------
     print(f"[{timestamp_str}] Running Stage 2 Pass B (Phases P7-P12 & Final JSON)...")
     pass_b_prompt = f"""
 {stage2_prompt}
@@ -238,7 +245,6 @@ Now execute Phases P7, P8, P9, P10, P11, and P12 to complete the Stage 2 investi
 """
     pass_b_output, model_b = generate_with_fallback(client, pass_b_prompt, temperature=0.15)
 
-    # आउटपुट सेव करना
     os.makedirs("output/stage2", exist_ok=True)
     safe_id = re.sub(r'[^a-zA-Z0-9_-]', '_', topic_id)
     dossier_md_path = f"output/stage2/dossier_{safe_id}_{timestamp_str}.md"
