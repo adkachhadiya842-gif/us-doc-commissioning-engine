@@ -7,7 +7,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from google import genai
 from google.genai import types
-from google.genai.errors import ClientError
+from google.genai.errors import ClientError, ServerError
 from ddgs import DDGS
 
 # फ्री टियर के लिए प्राथमिकता के क्रम में मॉडल्स
@@ -67,7 +67,7 @@ def free_web_search(queries, max_results=6):
     return "\n".join(evidence_bundle)
 
 def generate_with_fallback(client, prompt_text, temperature=0.25):
-    """429 कोटा या 404 मॉडल एरर आने पर अपने आप अगले फ्री मॉडल पर स्विच करता है"""
+    """429 कोटा, 404 मॉडल, या 503 सर्वर ओवरलोड आने पर अपने आप अगले फ्री मॉडल पर स्विच करता है"""
     last_error = None
     for model_name in CANDIDATE_MODELS:
         for attempt in range(2):
@@ -79,6 +79,10 @@ def generate_with_fallback(client, prompt_text, temperature=0.25):
                     config=types.GenerateContentConfig(temperature=temperature),
                 )
                 return response.text, model_name
+            except ServerError as e:
+                last_error = e
+                print(f"  -> Server busy/503 on {model_name}. Waiting 15s before retry/fallback...")
+                time.sleep(15)
             except ClientError as e:
                 last_error = e
                 err_str = str(e)
