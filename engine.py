@@ -103,6 +103,34 @@ def extract_json_and_report(text):
             print(f"[WARNING] JSON parse error: {e}")
     return parsed_json, text
 
+def update_covered_topics(parsed_json):
+    """पास हुए टॉपिक्स को अपने आप config.yaml के COVERED_TOPICS में जोड़ता है ताकि अगले दिन रिपीट न हों"""
+    if not parsed_json:
+        return
+    new_titles = [
+        t.get("title").strip()
+        for t in parsed_json.get("topics", [])
+        if str(t.get("verdict", "")).upper() in {"COMMISSION", "RUSH", "EVERGREEN"} and t.get("title")
+    ]
+    if not new_titles:
+        return
+
+    with open("config.yaml", "r", encoding="utf-8") as f:
+        cfg = yaml.safe_load(f)
+
+    covered = cfg.get("COVERED_TOPICS") or []
+    added = False
+    for title in new_titles:
+        if title not in covered:
+            covered.append(title)
+            added = True
+
+    if added:
+        cfg["COVERED_TOPICS"] = covered
+        with open("config.yaml", "w", encoding="utf-8") as f:
+            yaml.safe_dump(cfg, f, sort_keys=False, allow_unicode=True)
+        print(f"[INFO] Auto-added {len(new_titles)} topic(s) to COVERED_TOPICS in config.yaml")
+
 def run_pipeline():
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
@@ -121,7 +149,7 @@ def run_pipeline():
     theme = cfg.get("THEME", "US corporate and financial investigation")
 
     # ---------------------------------------------------------
-    # STEP 0: लाइव US सिग्नल गैदरिंग (100% Free Web Search)
+    # STEP 0: लाइव US सिग्नल गैदरिंग (Free Web Search)
     # ---------------------------------------------------------
     print(f"[{timestamp_str}] Step 0: Gathering live US signals via free web search...")
     broad_queries = [
@@ -221,6 +249,7 @@ Now execute PHASE 3, PHASE 4, PHASE 5, PHASE 6, and PHASE 7 for the shortlisted 
             json.dump(parsed_json, f, indent=2, ensure_ascii=False)
         with open(latest_json_path, "w", encoding="utf-8") as f:
             json.dump(parsed_json, f, indent=2, ensure_ascii=False)
+        update_covered_topics(parsed_json)
         print(f"[SUCCESS] Valid JSON saved to {json_path} and {latest_json_path}")
     else:
         print("[WARNING] Could not auto-extract strict JSON; check Markdown report.")
