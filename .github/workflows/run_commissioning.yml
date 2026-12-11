@@ -1,0 +1,40 @@
+name: US Documentary Commissioning Engine v5.0
+
+on:
+  workflow_dispatch:       # मोबाइल से कभी भी मैन्युअल चलाने के लिए
+  push:
+    paths:
+      - 'config.yaml'      # जब भी आप config.yaml में थीम बदलें, अपने आप रन हो
+  schedule:
+    - cron: '0 13 * * 1'   # हर सोमवार सुबह 8:00 AM US Eastern (13:00 UTC) पर ऑटो-रन
+
+permissions:
+  contents: write          # आउटपुट JSON और Markdown को रिपॉजिटरी में सेव करने के लिए
+
+jobs:
+  discover-topics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Commissioning Engine v5.0
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python engine.py
+
+      - name: Commit & Push Commissioned Slate
+        run: |
+          git config --global user.name "Commissioning-Bot"
+          git config --global user.email "bot@users.noreply.github.com"
+          git add output/
+          git commit -m "Commissioned Slate: $(date -u +'%Y-%m-%d %H:%M UTC')" || echo "No new changes"
+          git push
