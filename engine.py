@@ -7,6 +7,8 @@ from zoneinfo import ZoneInfo
 from google import genai
 from google.genai import types
 
+MODEL_NAME = "gemini-3.5-flash-lite"
+
 def load_config():
     with open("config.yaml", "r", encoding="utf-8") as f:
         return yaml.safe_load(f)
@@ -40,7 +42,6 @@ PREFERRED_STORY_TYPES: {json.dumps(cfg.get('PREFERRED_STORY_TYPES', []))}
 """
 
 def extract_json_and_report(text):
-    # JSON ब्लॉक निकालना (Section 18 के strict JSON schema के अनुसार)
     json_match = re.search(r'(\{\s*"version"\s*:\s*"5\.0".*\})', text, re.DOTALL)
     parsed_json = None
     if json_match:
@@ -60,21 +61,18 @@ def run_pipeline():
     cfg = load_config()
     base_prompt = load_prompt()
 
-    # US Eastern Time सेट करना (Resolution Rule के अनुसार)
     et_now = datetime.now(ZoneInfo("America/New_York"))
     utc_now = datetime.now(ZoneInfo("UTC"))
     signal_date_et = et_now.strftime("%Y-%m-%d")
     timestamp_str = et_now.strftime("%Y-%m-%d_%H-%M-ET")
 
     config_block = build_config_block(cfg, signal_date_et)
-
-    # Google Search Grounding Enable करना (Tier A Live Research के लिए)
     search_tool = types.Tool(google_search=types.GoogleSearch())
 
     # ---------------------------------------------------------
     # STEP 1: PHASE 0, PHASE 1 (Decomposition) & PHASE 2 (Cheap Screen)
     # ---------------------------------------------------------
-    print(f"[{timestamp_str}] Running Step 1: Phase 0-2 (Cheap Screen)...")
+    print(f"[{timestamp_str}] Running Step 1: Phase 0-2 (Cheap Screen) using {MODEL_NAME}...")
     step1_instruction = f"""
 {base_prompt}
 
@@ -89,7 +87,7 @@ Execute ONLY PHASE 0, PHASE 1, and PHASE 2 right now.
 - Output a clean structured markdown summary of Phase 0, Phase 1, the Rejected Cheap-Screen candidates (with 1-line killer reasons), and the 5 Shortlisted candidates ready for Phase 3 Deep Research.
 """
     step1_response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model=MODEL_NAME,
         contents=step1_instruction,
         config=types.GenerateContentConfig(
             tools=[search_tool],
@@ -101,7 +99,7 @@ Execute ONLY PHASE 0, PHASE 1, and PHASE 2 right now.
     # ---------------------------------------------------------
     # STEP 2: PHASE 3 to PHASE 7 (Deep Research, Scoring, Verdicts & Final JSON)
     # ---------------------------------------------------------
-    print(f"[{timestamp_str}] Running Step 2: Phase 3-7 (Deep Research & Commissioning)...")
+    print(f"[{timestamp_str}] Running Step 2: Phase 3-7 (Deep Research & Commissioning) using {MODEL_NAME}...")
     step2_instruction = f"""
 {base_prompt}
 
@@ -118,7 +116,7 @@ Now execute PHASE 3, PHASE 4, PHASE 5, PHASE 6, and PHASE 7 for the shortlisted 
 - Output the complete Section 18 REPORT BODY, the exact valid Section 18 JSON object, and the Section 20 CLOSING BLOCK.
 """
     step2_response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model=MODEL_NAME,
         contents=step2_instruction,
         config=types.GenerateContentConfig(
             tools=[search_tool],
