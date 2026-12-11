@@ -1,12 +1,12 @@
-name: US Documentary Pipeline (Stage 1 -> Stage 2)
+name: US Documentary Pipeline (Stage 1 -> Stage 2 -> Stage 3)
 
 on:
   workflow_dispatch:       # मोबाइल से मैन्युअल चलाने के लिए
   push:
     paths:
-      - 'config.yaml'      # config.yaml मैन्युअल एडिट करने पर तुरंत रन होगा
+      - 'config.yaml'      # config.yaml में नई थीम डालते ही पूरा 3-Stage पाइपलाइन रन होगा
   schedule:
-    - cron: '0 13 * * *'   # हर रोज़ (Daily) सुबह 8:00 AM US Eastern (6:30 PM IST) पर ऑटो-रन
+    - cron: '23 13 * * *'  # हर रोज़ (Daily) 8:23 AM US Eastern (6:53 PM IST) पर ऑफ-पीक ऑटो-रन
 
 permissions:
   contents: write
@@ -31,7 +31,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python engine.py
 
-      - name: Cooldown for Free-Tier API Limits
+      - name: Cooldown Before Stage 2
         run: sleep 20
 
       - name: Run Stage 2 (Deep Investigation & Evidence Dossier)
@@ -39,10 +39,18 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python stage2_engine.py
 
-      - name: Commit & Push Stage 1 + Stage 2 Outputs
+      - name: Cooldown Before Stage 3
+        run: sleep 20
+
+      - name: Run Stage 3 (Cinematic Documentary Generation)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python stage3_engine.py
+
+      - name: Commit & Push All Stage Outputs
         run: |
           git config --global user.name "Documentary-Pipeline-Bot"
           git config --global user.email "bot@users.noreply.github.com"
           git add output/ config.yaml
-          git commit -m "Daily Pipeline Run (Stage 1 + Stage 2): $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]" || echo "No new changes"
+          git commit -m "Daily 3-Stage Pipeline Run: $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]" || echo "No new changes"
           git push
