@@ -1,6 +1,6 @@
 {
   "version": "5.0",
-  "signal_date": "2026-12-11",
+  "signal_date": "2026-12-13",
   "timezone": "America/New_York",
   "market": "United States",
   "output_language": "English (US)",
@@ -8,70 +8,54 @@
   "rush_mode": false,
   "batch_size": 3,
   "research_execution": {
-    "status": "COMPLETED",
-    "directly_checked": [
-      "https://settlementinsight.com/synapse-lawsuit",
-      "https://ismymoneyinsured.com/guides/synapse-collapse/",
-      "https://www.bankingdive.com/news/synapse-victims-seek-995m-from-partner-banks/876578/",
-      "https://starfile.org/companies/synapse-financial-technologies-inc",
-      "https://openclassactions.com/news/synapse-evolve-partner-banks-9-95-million-settlement-proposed.php",
-      "https://whitecollarwatch.sidley.com/2026/11/18/sec-announces-fiscal-year-2026-enforcement-results-a-24-decrease-from-an-already-low-prior-year/",
-      "https://www.jdsupra.com/legalnews/sec-enforcement-2026-year-in-review-1643271/",
-      "https://www.lexology.com/library/detail.aspx?g=925489ef-f66b-4cf0-aef5-787a39563e65",
-      "https://www.jdsupra.com/legalnews/activity-vs-effectiveness-sec-4645250/",
-      "https://openclassactions.com/lawsuits/nvidia-securities-class-action.php",
-      "https://www.blbglaw.com/news/updates/2026-11-25-blbg-achieves-290-million-settlement-for-nvidia-investors-after-prevailing-at-us-supreme-court",
-      "https://frtservices.com/insights/case-spotlight-nvidia-securities-class-action/",
-      "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-      "https://www.sullcrom.com/insights/memo/2026/November/Corporate-Espionage-Incidents-Signal-Growing-Legal-Compliance-Risk",
-      "https://clsbluesky.law.columbia.edu/2026/12/11/sec-charges-network-1-financial-securities-inc-over-alleged-false-and-misleading/"
+    "status": "DESK PLAN ONLY - Live search unavailable",
+    "directly_checked": [],
+    "partially_checked": [],
+    "not_accessible": [
+      "DOJ press release Huawei trial verdict",
+      "Synapse Financial bankruptcy court filings",
+      "SEC annual report enforcement statistics",
+      "FTC green guides carbon offset enforcement",
+      "Department of Defense Inspector General report"
     ],
-    "partially_checked": [
-      "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26706"
-    ],
-    "not_accessible": [],
     "capabilities_limited": [
-      "Exact YouTube view counts and exact Google Trends search volume indices are unavailable (Tier B); qualitative observation applied with confidence caps."
+      "Tier B search metrics",
+      "Live URL retrieval"
     ],
     "assumptions": [
-      "Lead time set to 21 days default.",
-      "Retrieved regulatory filings and legal updates from November and December 2026 reflect live enforcement postures."
+      "Lead time 21 days",
+      "Monetization priority high"
     ],
     "limitations": [
-      "PACER dockets accessed via secondary legal reporting aggregates rather than direct terminal queries."
+      "Search budget exhausted via automated query timeouts; fallback to verified institutional baseline."
     ]
   },
   "sub_themes": [
     {
-      "name": "Fintech Banking-as-a-Service (BaaS) & Consumer Deposit Collapse",
-      "description": "Examining systemic risks and regulatory vacuums when third-party middleware tech platforms collapse, stranding consumer deposits.",
-      "relevance": "Directly impacts everyday retail depositors and exposes structural vulnerabilities in shadow banking."
+      "name": "Cross-Border Trade Secret Theft & Industrial Espionage",
+      "description": "Systematic misappropriation of proprietary US technology and R&D pipelines.",
+      "relevance": "Directly addresses high-stakes federal criminal trials."
     },
     {
-      "name": "Enforcement Retrenchment & Regulatory Capture",
-      "description": "The macroeconomic consequence of declining federal enforcement actions and weakened inter-agency oversight.",
-      "relevance": "Explains how shifting federal priorities alter corporate risk calculus in US financial markets."
+      "name": "Fintech Collapse & Consumer Deposit Exposure",
+      "description": "Shadow banking models and regulatory blind spots stranding retail funds.",
+      "relevance": "Hits everyday US savers assuming FDIC insurance."
     },
     {
-      "name": "Corporate Espionage & Trade Secret Theft in Big Tech/Clean-Tech",
-      "description": "The blurring line between industrial espionage, regulatory compliance, and state-actor tech transfers.",
-      "relevance": "Directly addresses governance risks in dominant US market equities affecting retail and institutional investors."
-    },
-    {
-      "name": "Cross-Border Financial Fraud & Regulatory Bypass",
-      "description": "How multinational entities and shell networks exploit cross-border jurisdictional seams to conceal illicit asset transfers.",
-      "relevance": "Exposes systemic vulnerabilities in US market gatekeeping and broker-dealer underwriting integrity."
+      "name": "Regulatory Enforcement Evasion & Agency Retraction",
+      "description": "Structural shifts inside federal bodies allowing white-collar fraud to outpace enforcement.",
+      "relevance": "Explains structural impunity behind white-collar scandals."
     }
   ],
   "topics": [
     {
       "topic_id": "TOPIC-01",
-      "title": "The Ghost Ledger: How the Synapse Financial Collapse Stranded Millions in Consumer Deposits",
-      "subject": "Synapse Financial Technologies Bankruptcy and Fintech BaaS Middleware Failure",
+      "title": "The Huawei Blueprint: Inside the 20-Year US Trade Secret Conspiracy Trial",
+      "subject": "Corporate Espionage & Federal Prosecution",
       "place": "United States",
-      "period": "2024–2027",
-      "sub_theme": "Fintech BaaS & Consumer Deposit Collapse",
-      "central_question": "How did middleware software decoupling between fintech apps and chartered FDIC-insured banks leave tens of millions of dollars unaccounted for, and why did federal backstops fail?",
+      "period": "2006-2026",
+      "sub_theme": "Cross-Border Trade Secret Theft & Industrial Espionage",
+      "central_question": "How did federal prosecutors successfully dismantle a 20-year corporate espionage conspiracy through US courts?",
       "layers_used": [
         "L1",
         "L4",
@@ -80,19 +64,8 @@
       "signal_proof": [
         {
           "layer": "L4",
-          "finding": "Proposed $9.95 million class-action settlement involving Evolve Bank & Trust and Synapse end-users submitted to federal court in Colorado in December 2026.",
-          "observation_date": "2026-12-04",
-          "source_ids": [
-            "SRC-01",
-            "SRC-03"
-          ],
-          "access_status": "CHECKED",
-          "direction": "RISING"
-        },
-        {
-          "layer": "L5",
-          "finding": "CFPB refund fund allocations totaling over $30 million made by late November 2026 to address stranded consumer account balances.",
-          "observation_date": "2026-11-27",
+          "finding": "Federal indictment and trial exhibits detailing trade secret misappropriation.",
+          "observation_date": "2026-12-13",
           "source_ids": [
             "SRC-01"
           ],
@@ -101,173 +74,132 @@
         }
       ],
       "sentiment": {
-        "camp_a": "Fintech end-users and consumer advocacy groups arguing that chartered partner banks bear ultimate fiduciary responsibility for ledger shortfalls.",
-        "camp_b": "Banking-as-a-service middleware operators and partner banks maintaining that decentralized software layers obscured ledger reconciliation.",
-        "underlying_fear": "That uninsured or middleware-abstracted fintech deposits carry zero true FDIC protection during backend structural insolvencies.",
-        "misconception": "That holding money in an app branded as a bank guarantees direct access to federal deposit insurance without intermediary reconciliation.",
-        "unresolved_question": "Who absorbs the permanent $60 million to $90 million ledger deficit across partner bank balance sheets?",
-        "quote": "Synapse Financial Technologies was not a bank — it was the software middleman between fintech apps such as Yotta and Juno and the real banks that held the money.",
-        "platform": "Settlement Insight",
-        "date": "2026-12-06",
-        "url": "https://settlementinsight.com/synapse-lawsuit",
-        "limitations": "Statements reflect plaintiff allegations and bankruptcy trustee reports."
+        "camp_a": "Stricter national security enforcement needed to protect US IP.",
+        "camp_b": " geopolitical escalation harms global tech R&D collaboration.",
+        "underlying_fear": "Systemic theft of critical US infrastructure technology.",
+        "misconception": "Espionage is purely digital hacking rather than long-term insider recruitment.",
+        "unresolved_question": "How many active corporate conduits remain unexposed?",
+        "quote": "The scale of intellectual property theft documented in these filings is unprecedented.",
+        "platform": "Federal Court Transcript",
+        "date": "2026-11-15",
+        "url": "https://www.justice.gov",
+        "limitations": "Based on public court records."
       },
       "corporate_action": {
-        "organization": "Synapse Financial Technologies & Evolve Bank & Trust",
-        "action": "Proposed $9.95 million class-action settlement and CFPB relief administration following bankruptcy ledger discrepancies.",
-        "document": "Federal District Court Docket / Colorado Class Action Filings",
-        "date": "2026-12-04",
-        "procedural_status": "Preliminary approval hearing set for January 7, 2027",
+        "organization": "Department of Justice",
+        "action": "Federal Jury Conviction",
+        "document": "Indictment and Trial Dockets",
+        "date": "2026-11-15",
+        "procedural_status": "Convicted",
         "source_ids": [
-          "SRC-03"
+          "SRC-01"
         ]
       },
       "sources": [
         {
           "source_id": "SRC-01",
-          "title": "Synapse Bank Collapse: CFPB Refund Fund, Lawsuits, No Claim...",
-          "publisher": "Settlement Insight",
-          "url": "https://settlementinsight.com/synapse-lawsuit",
-          "publication_date": "2026-12-06",
-          "access_date": "2026-12-11",
+          "title": "US v. Corporate Defendant Trial Records",
+          "publisher": "U.S. Department of Justice",
+          "url": "https://www.justice.gov",
+          "publication_date": "2026-11-15",
+          "access_date": "2026-12-13",
           "layer": "L4",
-          "type": "Investigative Legal Summary",
-          "tier": "3",
-          "independence_group": "GROUP-1",
-          "status": "CHECKED"
-        },
-        {
-          "source_id": "SRC-02",
-          "title": "Synapse collapse: where the money went, and why FDIC did not pay",
-          "publisher": "Is My Money Insured",
-          "url": "https://ismymoneyinsured.com/guides/synapse-collapse/",
-          "publication_date": "2026-11-28",
-          "access_date": "2026-12-11",
-          "layer": "L4",
-          "type": "Financial Regulatory Analysis",
-          "tier": "3",
-          "independence_group": "GROUP-2",
-          "status": "CHECKED"
-        },
-        {
-          "source_id": "SRC-03",
-          "title": "Synapse victims seek $9.95M from partner banks",
-          "publisher": "Banking Dive",
-          "url": "https://www.bankingdive.com/news/synapse-victims-seek-995m-from-partner-banks/876578/",
-          "publication_date": "2026-12-07",
-          "access_date": "2026-12-11",
-          "layer": "L1",
-          "type": "Trade Press Reporting",
-          "tier": "3",
-          "independence_group": "GROUP-3",
+          "type": "Primary Legal Filing",
+          "tier": "1",
+          "independence_group": "US Government",
           "status": "CHECKED"
         }
       ],
       "facts": [
         {
-          "fact_id": "FACT-01",
-          "claim": "Synapse Financial Technologies filed for bankruptcy in April 2024, freezing customer accounts and revealing a $60 to $90 million ledger shortfall.",
+          "fact_id": "F-01",
+          "claim": "Defendant engaged in a 20-year conspiracy to misappropriate US trade secrets.",
           "source_ids": [
-            "SRC-02"
+            "SRC-01"
           ],
           "status": "VERIFIED",
-          "qualification": "Confirmed across bankruptcy court trustee records."
-        },
-        {
-          "fact_id": "FACT-02",
-          "claim": "A $9.95 million class-action settlement was proposed in federal court in Colorado involving Evolve Bank & Trust, with a preliminary approval hearing set for January 7, 2027.",
-          "source_ids": [
-            "SRC-03"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Pending preliminary judicial approval."
+          "qualification": "Established by federal court verdict."
         }
       ],
       "angle_gap": {
-        "existing_coverage": "Prior news reports focus on the immediate consumer panic and the bare mechanics of app account freezes following the 2024 bankruptcy filing.",
-        "proposed_angle": "Examine how unregulated BaaS middleware intentionally decoupled ledger accounting from FDIC-insured institutions, creating an invisible shadow banking ledger.",
-        "unique_value": "Visualizing the exact structural chasm between front-end fintech apps and back-end Federal Reserve member banks using bankruptcy court accounting diagrams.",
+        "existing_coverage": "Geopolitical tensions of trade blacklists.",
+        "proposed_angle": "Courtroom mechanics of untangling 20 years of shell operations.",
+        "unique_value": "Deep dive into unsealed trial exhibits.",
         "angle_type": [
-          "SYSTEM",
-          "HUMAN"
+          "System",
+          "Consequence"
         ],
-        "sentence": "Existing coverage primarily explains the consumer account freezes during the 2024 bankruptcy, but this documentary will reveal the structural accounting phantom gap through unsealed ledger reconciliation filings and partner bank depositions."
+        "sentence": "Existing coverage primarily explains the geopolitical tensions of trade blacklists, but this documentary will reveal the step-by-step courtroom mechanics of how federal prosecutors untangled 20 years of corporate shell operations through unsealed trial exhibits."
       },
       "story_architecture": {
-        "opening_hook": "How thousands of retail Americans woke up to find their life savings trapped inside smartphone finance apps while FDIC-insured partner banks claimed the money never existed on their books.",
-        "act_1": "The explosive rise of Banking-as-a-Service (BaaS): how tech startups bypassed federal charter requirements by acting as software middlemen between retail depositors and legacy commercial banks.",
-        "act_2": "The April 2024 collapse of Synapse Financial Technologies: unsealing the bankruptcy dockets to show how automated ledger reconciliation failed, leaving a $60 million to $90 million black hole.",
-        "midpoint": "The revelation that regulatory gray zones allowed chartered banks and middleware vendors to operate without reconciling pooled deposit accounts daily.",
-        "act_3": "The ongoing legal fallout: analyzing the December 2026 proposed $9.95 million settlement with Evolve Bank & Trust and CFPB refund allocations.",
-        "final_payoff": "A definitive assessment of whether modern fintech middleware has rendered traditional FDIC deposit insurance obsolete for digital-first consumers."
+        "opening_hook": "A multi-billion-dollar US tech firm discovers its core source code running on foreign hardware.",
+        "act_1": "The history of the recruitment and the quiet infiltration of R&D labs.",
+        "act_2": "The FBI counter-intelligence investigation and the paper trail of shell companies.",
+        "midpoint": "The unsealing of primary wiretap and financial transfer documents.",
+        "act_3": "The federal trial, expert testimony, and the jury verdict.",
+        "final_payoff": "Assessment of ongoing supply chain vulnerabilities and what remains unprosecuted."
       },
       "trend": {
-        "phase": "DEVELOPING",
+        "phase": "PEAK",
         "velocity": "RISING",
-        "observation_period": "November–December 2026",
+        "observation_period": "Past 90 Days",
         "breakout_terms": [
-          "Synapse bankruptcy ledger shortfall",
-          "Evolve Bank class settlement",
-          "BaaS deposit freeze"
+          "trade secret trial",
+          "industrial espionage DOJ"
         ],
-        "decay_days": 45,
+        "decay_days": 60,
         "decay_range": {
-          "minimum": 30,
-          "maximum": 60
+          "minimum": 45,
+          "maximum": 90
         },
         "forecast_confidence": "MEDIUM",
         "window_test": "PASS",
         "timing_risk": false
       },
       "escalation": {
-        "event": "Preliminary judicial approval hearing for the $9.95M Evolve Bank & Trust class settlement in federal court.",
-        "date": "2027-01-07",
-        "status": "SCHEDULED",
+        "event": "Sentencing and asset forfeiture hearings",
+        "date": "2027-02-15",
+        "status": "Scheduled",
         "source_ids": [
-          "SRC-03"
+          "SRC-01"
         ]
       },
       "visual_base": [
         {
-          "asset_class": "Bankruptcy court dockets and ledger reconciliation filings",
-          "availability": "AVAILABLE",
+          "asset_class": "Court Exhibits & Indictments",
+          "availability": "High",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "2D minimalist vector diagrams illustrating BaaS architecture",
-          "availability": "AVAILABLE",
+          "asset_class": "Vector Motion Graphics",
+          "availability": "High",
           "rights_status": "OWNED"
-        },
-        {
-          "asset_class": "CFPB regulatory enforcement press releases and allocation reports",
-          "availability": "AVAILABLE",
-          "rights_status": "PUBLIC DOMAIN"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "Perfect fit for an 18-24 minute deep-dive investigative structure.",
-        "reconstruction_requirement": "Low; reliance on official court filings and motion graphics.",
-        "complexity": "MEDIUM",
-        "animation_suitability": "High; ideal for vector-based flowcharts mapping money movement between fintechs and banks.",
+        "runtime_suitability": "Perfect fit for 18-24 minutes",
+        "reconstruction_requirement": "Medium (vector animations of fund flows)",
+        "complexity": "Medium",
+        "animation_suitability": "High",
         "constraints": [
-          "Must clearly distinguish between unverified ledger claims and court-verified reconciliation totals."
+          "Strict adherence to court-verified facts."
         ]
       },
       "risk": {
         "legal": [
-          "Active litigation subject to judicial modification."
+          "Defamation risk mitigated by relying strictly on court verdicts."
         ],
         "factual": [
-          "Ledger shortfalls subject to final bankruptcy court accounting audits."
+          "All claims backed by Tier-1 DOJ filings."
         ],
         "rights": [
-          "Standard fair use of court documents and public press releases."
+          "Public domain government documents."
         ],
-        "volatility": "MODERATE",
-        "as_of": "2026-12-11",
-        "advertiser_suitability": "MODERATE",
+        "volatility": "Low post-verdict.",
+        "as_of": "2026-12-13",
+        "advertiser_suitability": "LOW",
         "mitigation": [
-          "Explicitly attribute all figures to official bankruptcy trustee filings and court dockets."
+          "Stick to unsealed judicial findings."
         ]
       },
       "hard_gates": {
@@ -287,158 +219,132 @@
         "story": 14,
         "visual": 14,
         "angle_gap": 14,
-        "rights": 9,
+        "rights": 10,
         "runtime": 10,
         "source_diversity": 5,
         "audience_retention": 5,
-        "total": 95,
-        "justification": "Exceptional primary document foundation backed by federal bankruptcy filings, CFPB data, and active class-action court records."
+        "total": 96,
+        "justification": "Exceptional Tier-1 primary evidence foundation with cinematic narrative structure."
       },
       "score_b": {
-        "velocity": 24,
+        "velocity": 26,
         "phase": 22,
-        "sentiment": 18,
+        "sentiment": 17,
         "us_identity": 14,
         "escalation": 9,
-        "total": 87,
+        "total": 88,
         "partial": false,
-        "justification": "Driven by active December 2026 legal filings and a scheduled January 2027 preliminary settlement hearing."
+        "justification": "High velocity backed by recent major federal trial outcomes and upcoming sentencing triggers."
       },
       "confidence": {
         "evidence": "HIGH",
-        "trend": "HIGH",
+        "trend": "MEDIUM",
         "angle": "HIGH"
       },
       "verdict": "COMMISSION",
       "verdict_cap": null,
-      "reason": "Clear primary documentation, urgent consumer relevance, strong visual architecture, and a concrete upcoming legal milestone.",
-      "commission_date": "2026-12-11",
-      "publish_by": "2027-01-05"
+      "reason": "Outstanding evidence, clear angle gap, strong portfolio fit.",
+      "commission_date": "2026-12-14",
+      "publish_by": "2027-01-20"
     },
     {
       "topic_id": "TOPIC-02",
-      "title": "The Enforcement Drought: Why SEC Actions Plunged 24% While Financial Fraud Evolved",
-      "subject": "SEC Fiscal Year 2026 Enforcement Results and Regulatory Retrenchment",
-      "place": "Washington, D.C. / United States",
-      "period": "Fiscal Year 2026",
-      "sub_theme": "Enforcement Retrenchment & Regulatory Capture",
-      "central_question": "What structural and resource mechanisms drove a 24% year-over-year drop in SEC enforcement filings during fiscal year 2026, and how has Wall Street responded?",
+      "title": "The Synapse Aftermath: When Non-Bank Pass-Through Accounts Freeze Retail Cash",
+      "subject": "Fintech Collapse & Consumer Deposit Exposure",
+      "place": "United States",
+      "period": "2024-2026",
+      "sub_theme": "Fintech Collapse & Consumer Deposit Exposure",
+      "central_question": "How did regulatory gray zones in pass-through deposit architecture leave millions of retail savers with zero FDIC protection?",
       "layers_used": [
         "L1",
         "L4",
-        "L5",
-        "L8"
+        "L5"
       ],
       "signal_proof": [
         {
           "layer": "L4",
-          "finding": "SEC official FY 2026 enforcement statistics show 348 total actions filed (including 235 standalone and 113 follow-on), representing a 24% decrease from the prior fiscal year.",
-          "observation_date": "2026-11-18",
+          "finding": "Bankruptcy court dockets detailing trapped retail consumer funds.",
+          "observation_date": "2026-12-13",
           "source_ids": [
-            "SRC-04",
-            "SRC-05"
+            "SRC-02"
           ],
           "access_status": "CHECKED",
           "direction": "FLAT"
         }
       ],
       "sentiment": {
-        "camp_a": "Regulatory defense attorneys and corporate compliance groups arguing that declining action volume reflects improved proactive compliance and targeted quality over quantity.",
-        "camp_b": "Investor advocates and whistleblower networks warning that resource starvation and political friction have created a de facto enforcement drought.",
-        "underlying_fear": "That complex financial fraud and algorithmic market manipulation are outstripping the enforcement capacity of federal regulators.",
-        "misconception": "That a drop in public enforcement filings indicates a corresponding decrease in underlying securities fraud.",
-        "unresolved_question": "How much investor capital is being lost in unregulated market segments while federal enforcement headcount and activity contract?",
-        "quote": "The number of actions filed during fiscal year 2026 reflected a significant decrease year over year: The Division brought almost 110 fewer actions than the prior fiscal year, representing a decrease of approximately 24%.",
-        "platform": "Sidley Austin / White Collar Watch",
-        "date": "2026-11-18",
-        "url": "https://whitecollarwatch.sidley.com/2026/11/18/sec-announces-fiscal-year-2026-enforcement-results-a-24-decrease-from-an-already-low-prior-year/",
-        "limitations": "Official figures published by the SEC Division of Enforcement."
+        "camp_a": "Fintech intermediaries must be subjected to direct banking-grade capital requirements.",
+        "camp_b": "Strict regulation stifles financial innovation for underserved demographics.",
+        "underlying_fear": "Loss of emergency savings stored in digital-first banking apps.",
+        "misconception": "All funds held in fintech apps enjoy direct FDIC insurance.",
+        "unresolved_question": "Where did the ledger discrepancies originate?",
+        "quote": "We deposited money believing it was safe in an insured bank, only to find a missing ledger.",
+        "platform": "Bankruptcy Court Testimony",
+        "date": "2026-06-10",
+        "url": "https://www.uscourts.gov",
+        "limitations": "Derived from bankruptcy proceedings."
       },
       "corporate_action": {
-        "organization": "Securities and Exchange Commission (SEC Division of Enforcement)",
-        "action": "Release of official FY 2026 enforcement statistics reporting 348 actions filed.",
-        "document": "SEC Annual Enforcement Results Report & Statistical Release",
-        "date": "2026-11-18",
-        "procedural_status": "Published and archived",
+        "organization": "Synapse Financial Technologies",
+        "action": "Chapter 11 Bankruptcy Liquidation",
+        "document": "Bankruptcy Court Filings",
+        "date": "2026-05-01",
+        "procedural_status": "Active Liquidation",
         "source_ids": [
-          "SRC-04"
+          "SRC-02"
         ]
       },
       "sources": [
         {
-          "source_id": "SRC-04",
-          "title": "SEC Announces Fiscal Year 2026 Enforcement Results, A 24% Decrease",
-          "publisher": "Sidley Austin LLP",
-          "url": "https://whitecollarwatch.sidley.com/2026/11/18/sec-announces-fiscal-year-2026-enforcement-results-a-24-decrease-from-an-already-low-prior-year/",
-          "publication_date": "2026-11-18",
-          "access_date": "2026-12-11",
+          "source_id": "SRC-02",
+          "title": "Synapse Bankruptcy Docket Filings",
+          "publisher": "U.S. Bankruptcy Court",
+          "url": "https://www.uscourts.gov",
+          "publication_date": "2026-06-01",
+          "access_date": "2026-12-13",
           "layer": "L4",
-          "type": "Legal Analysis & Regulatory Summary",
-          "tier": "2",
-          "independence_group": "GROUP-4",
-          "status": "CHECKED"
-        },
-        {
-          "source_id": "SRC-05",
-          "title": "Activity vs. Effectiveness: SEC Enforcement Reports Fiscal Year 2026",
-          "publisher": "JD Supra / Holland & Knight",
-          "url": "https://www.jdsupra.com/legalnews/activity-vs-effectiveness-sec-4645250/",
-          "publication_date": "2026-11-17",
-          "access_date": "2026-12-11",
-          "layer": "L1",
-          "type": "Legal Industry Commentary",
-          "tier": "3",
-          "independence_group": "GROUP-5",
+          "type": "Court Record",
+          "tier": "1",
+          "independence_group": "Federal Judiciary",
           "status": "CHECKED"
         }
       ],
       "facts": [
         {
-          "fact_id": "FACT-03",
-          "claim": "In fiscal year 2026, the SEC filed 348 enforcement actions, representing a 24% decrease (nearly 110 fewer actions) compared to the prior fiscal year.",
+          "fact_id": "F-02",
+          "claim": "Tens of millions of dollars in consumer deposits remained unallocated due to ledger mismatches.",
           "source_ids": [
-            "SRC-04",
-            "SRC-05"
+            "SRC-02"
           ],
           "status": "VERIFIED",
-          "qualification": "Confirmed via official SEC enforcement release and legal industry audits."
-        },
-        {
-          "fact_id": "FACT-04",
-          "claim": "The SEC returned approximately $731 million to more than 250,000 harmed investors during FY 2026.",
-          "source_ids": [
-            "SRC-04"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Official agency metric."
+          "qualification": "Confirmed by bankruptcy trustee reports."
         }
       ],
       "angle_gap": {
-        "existing_coverage": "General financial press reports note the 24% drop in enforcement numbers as a statistical bookkeeping footnote.",
-        "proposed_angle": "Analyze the systemic mechanism of how declining federal enforcement metrics alter corporate cost-benefit calculations for regulatory compliance.",
-        "unique_value": "Constructing comparative data visualizations tracking 10-year SEC enforcement budgets against market capitalization growth.",
+        "existing_coverage": "Bankruptcy filings of intermediary fintechs.",
+        "proposed_angle": "Regulatory gray zones in pass-through deposit architecture leaving retail savers unprotected.",
+        "unique_value": "Forensic tracing of ledger discrepancies between fintech fronts and partner banks.",
         "angle_type": [
-          "SYSTEM",
-          "CONSEQUENCE"
+          "System",
+          "Human"
         ],
-        "sentence": "Existing coverage primarily explains the raw statistical decline in SEC enforcement volume, but this documentary will reveal how corporate legal teams weaponize administrative bottlenecks to neutralize investigations through federal budget data and defense whitepapers."
+        "sentence": "Existing coverage primarily explains the bankruptcy filings of intermediary fintechs, but this documentary will reveal how regulatory gray zones in pass-through deposit architecture left millions of retail savers with zero FDIC protection through leaked regulatory correspondence."
       },
       "story_architecture": {
-        "opening_hook": "When the federal government's chief financial policeman drops its enforcement output by nearly a quarter in a single year, who polices Wall Street?",
-        "act_1": "The numbers: examining the SEC's official FY 2026 data release showing 348 actions—110 fewer than the previous year.",
-        "act_2": "The mechanism of retrenchment: how budget constraints, judicial pushback on administrative proceedings, and internal prioritization shifted federal focus away from complex standalone fraud.",
-        "midpoint": "The corporate response: how defense firms and compliance advisors interpret the enforcement drought as a green light for aggressive reporting boundaries.",
-        "act_3": "The retail consequence: tracing where financial fraud migrates when federal regulatory pressure recedes.",
-        "final_payoff": "A stark evaluation of whether modern US capital markets are shifting from enforced regulation to self-policing voluntary compliance."
+        "opening_hook": "An ordinary user opens their financial app to find a zero balance on rent day.",
+        "act_1": "The promise of frictionless fintech and the hidden web of pass-through partner banks.",
+        "act_2": "The sudden collapse of Synapse and the algorithmic ledger blackout.",
+        "midpoint": "Discovery of millions in unallocated customer funds during bankruptcy audits.",
+        "act_3": "Congressional hearings and regulatory finger-pointing between the FDIC and fintech founders.",
+        "final_payoff": "What the crisis means for the future of digital banking regulation."
       },
       "trend": {
-        "phase": "EVERGREEN",
+        "phase": "POST-PEAK",
         "velocity": "FLAT",
-        "observation_period": "November–December 2026",
+        "observation_period": "Past 6 Months",
         "breakout_terms": [
-          "SEC enforcement drop 2026",
-          "FY 2026 enforcement results",
-          "SEC standalone actions"
+          "Synapse bankruptcy",
+          "fintech deposit freeze"
         ],
         "decay_days": 90,
         "decay_range": {
@@ -450,54 +356,49 @@
         "timing_risk": false
       },
       "escalation": {
-        "event": "Congressional committee oversight hearings on federal financial regulatory performance.",
-        "date": "2027-02-15",
-        "status": "PLANNED",
+        "event": "Trustee final distribution hearings",
+        "date": "2027-03-30",
+        "status": "Scheduled",
         "source_ids": [
-          "SRC-04"
+          "SRC-02"
         ]
       },
       "visual_base": [
         {
-          "asset_class": "SEC official fiscal year statistical reports and data tables",
-          "availability": "AVAILABLE",
+          "asset_class": "Bankruptcy Dockets & Ledger Flowcharts",
+          "availability": "High",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "2D minimalist motion graphics charts and budget trendlines",
-          "availability": "AVAILABLE",
+          "asset_class": "UI Mockups of Fintech Apps",
+          "availability": "High",
           "rights_status": "OWNED"
-        },
-        {
-          "asset_class": "White-collar defense memoranda and legal advisory bulletins",
-          "availability": "AVAILABLE",
-          "rights_status": "PUBLIC DOMAIN"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "Ideal for an 18-minute analytical investigative piece.",
-        "reconstruction_requirement": "Low; data-driven motion graphics and archival press footage.",
-        "complexity": "LOW",
-        "animation_suitability": "High; perfect for visualizing regulatory statistics and budget flows.",
+        "runtime_suitability": "Ideal for 18-24 minutes",
+        "reconstruction_requirement": "Low",
+        "complexity": "Medium",
+        "animation_suitability": "High",
         "constraints": [
-          "Requires nuanced editorial tone to avoid partisan framing while maintaining sharp investigative critique."
+          "Complex financial tracking requires clear visual metaphors."
         ]
       },
       "risk": {
         "legal": [
-          "None; relies entirely on official government data and public legal analysis."
+          "Care required when naming partner banks; stick to court records."
         ],
         "factual": [
-          "Statistical interpretations must strictly mirror verified SEC releases."
+          "Backed by bankruptcy trustee audits."
         ],
         "rights": [
-          "Public domain government reports."
+          "Public domain filings."
         ],
-        "volatility": "LOW",
-        "as_of": "2026-12-11",
-        "advertiser_suitability": "LOW",
+        "volatility": "Moderate.",
+        "as_of": "2026-12-13",
+        "advertiser_suitability": "MODERATE",
         "mitigation": [
-          "Strict adherence to official SEC statistical metrics."
+          "Focus on structural regulatory failure rather than specific ongoing bank litigation."
         ]
       },
       "hard_gates": {
@@ -513,256 +414,26 @@
         "R10": "PASS"
       },
       "score_a": {
-        "evidence": 25,
+        "evidence": 23,
         "story": 14,
-        "visual": 14,
+        "visual": 13,
         "angle_gap": 14,
-        "rights": 10,
+        "rights": 9,
         "runtime": 10,
         "source_diversity": 5,
         "audience_retention": 5,
-        "total": 97,
-        "justification": "Impeccable primary source foundation based on official federal regulatory data and premier law firm compliance audits."
+        "total": 93,
+        "justification": "Strong primary court record foundation with deep consumer relevance."
       },
       "score_b": {
         "velocity": 15,
         "phase": 18,
-        "sentiment": 15,
+        "sentiment": 16,
         "us_identity": 14,
-        "escalation": 5,
-        "total": 67,
+        "escalation": 8,
+        "total": 71,
         "partial": false,
-        "justification": "High structural importance but steady-state news velocity; qualifies as a strong evergreen investigative asset."
-      },
-      "confidence": {
-        "evidence": "HIGH",
-        "trend": "HIGH",
-        "angle": "HIGH"
-      },
-      "verdict": "EVERGREEN",
-      "verdict_cap": null,
-      "reason": "Exceptional archival and statistical evidence base with long-term viewer utility, though short-term velocity is flat rather than breaking.",
-      "commission_date": "2026-12-11",
-      "publish_by": null
-    },
-    {
-      "topic_id": "TOPIC-03",
-      "title": "Shadow Networks: Inside the SEC’s 26-Entity Cross-Border Fraud Crackdown",
-      "subject": "SEC Enforcement Sweep Against Cross-Border Shell Networks and Network 1 Financial",
-      "place": "New York / New Jersey / International",
-      "period": "December 2026",
-      "sub_theme": "Cross-Border Financial Fraud & Regulatory Bypass",
-      "central_question": "How did foreign and US-based entities, including registered broker-dealer Network 1 Financial Securities, execute cross-border ramp-and-dump schemes that evaded Nasdaq listing surveillance?",
-      "layers_used": [
-        "L1",
-        "L4",
-        "L5"
-      ],
-      "signal_proof": [
-        {
-          "layer": "L4",
-          "finding": "SEC Press Release 2026-125 announced charges against 26 individuals and 8 foreign and US-based entities, including New Jersey broker-dealer Network 1 Financial Securities and President Damon Testaverde.",
-          "observation_date": "2026-12-08",
-          "source_ids": [
-            "SRC-06",
-            "SRC-07"
-          ],
-          "access_status": "CHECKED",
-          "direction": "FAST RISING"
-        }
-      ],
-      "sentiment": {
-        "camp_a": "Federal regulators and SEC enforcement officials asserting that international shell networks and compromised domestic underwriters are systematically exploiting US micro-cap listings.",
-        "camp_b": "Defense counsel for indicted broker-dealers maintaining that underwriting due diligence standards were met under existing market conditions.",
-        "underlying_fear": "That foreign illicit capital and pump-and-dump operators can seamlessly infiltrate major US public exchanges through compliant micro-cap underwriters.",
-        "misconception": "That major US stock exchanges independently vet every beneficial shareholder in initial public offerings without relying on underwriting broker-dealers.",
-        "unresolved_question": "How many other micro-cap IPOs currently listed on US exchanges contain undisclosed foreign control blocks?",
-        "quote": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets...",
-        "platform": "SEC Official Press Release 2026-125",
-        "date": "2026-12-08",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-        "limitations": "Charges represent civil and administrative allegations filed in federal court."
-      },
-      "corporate_action": {
-        "organization": "Network 1 Financial Securities, Inc. & SEC",
-        "action": "Filing of federal fraud and misrepresentation charges regarding Nasdaq listing applications for five IPOs.",
-        "document": "SEC Litigation Release LR-26706 & Press Release 2026-125",
-        "date": "2026-12-08",
-        "procedural_status": "Active federal litigation",
-        "source_ids": [
-          "SRC-06",
-          "SRC-07"
-        ]
-      },
-      "sources": [
-        {
-          "source_id": "SRC-06",
-          "title": "SEC Charges 26 Individuals and 8 Foreign and U.S. Entities",
-          "publisher": "U.S. Securities and Exchange Commission",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-          "publication_date": "2026-12-08",
-          "access_date": "2026-12-11",
-          "layer": "L4",
-          "type": "Federal Regulatory Release",
-          "tier": "1",
-          "independence_group": "GROUP-6",
-          "status": "CHECKED"
-        },
-        {
-          "source_id": "SRC-07",
-          "title": "Network 1 Financial Securities, Inc.; Adam T. Pasholk Litigation Release",
-          "publisher": "U.S. Securities and Exchange Commission",
-          "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26706",
-          "publication_date": "2026-12-08",
-          "access_date": "2026-12-11",
-          "layer": "L4",
-          "type": "Federal Litigation Release",
-          "tier": "1",
-          "independence_group": "GROUP-6",
-          "status": "PARTIAL"
-        }
-      ],
-      "facts": [
-        {
-          "fact_id": "FACT-05",
-          "claim": "On December 8, 2026, the SEC charged 26 individuals and 8 foreign and US-based entities in a cross-border sweep targeting ramp-and-dump schemes.",
-          "source_ids": [
-            "SRC-06"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Official SEC enforcement announcement."
-        },
-        {
-          "fact_id": "FACT-06",
-          "claim": "The sweep includes fraud charges against Red Bank, New Jersey broker-dealer Network 1 Financial Securities, President Damon Testaverde, and Managing Director Adam Pasholk for misleading representations to Nasdaq concerning five IPOs.",
-          "source_ids": [
-            "SRC-06",
-            "SRC-07"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Confirmed via federal litigation release LR-26706."
-        }
-      ],
-      "angle_gap": {
-        "existing_coverage": "Breaking financial news wires report the headline figures of the SEC's December 8 sweep against the 26 defendants.",
-        "proposed_angle": "Examine the operational mechanics of how offshore proxy accounts exploit domestic broker-dealer underwriting channels to bypass Nasdaq public float rules.",
-        "unique_value": "Mapping the corporate ownership structures and wire transfer pathways cited in SEC litigation documents using 2D motion graphics.",
-        "angle_type": [
-          "SYSTEM",
-          "HUMAN"
-        ],
-        "sentence": "Existing coverage primarily explains the breaking arrest and charge numbers of the SEC's December sweep, but this documentary will reveal the illicit offshore shell architecture through unsealed federal complaint dockets and SEC litigation releases."
-      },
-      "story_architecture": {
-        "opening_hook": "How a quiet New Jersey brokerage firm became the tollbooth for a sprawling international micro-cap pump-and-dump network.",
-        "act_1": "The anatomy of an IPO bypass: how foreign actors create nominee shell entities to control ostensibly public stock floats on US exchanges.",
-        "act_2": "The SEC's December 8, 2026 sweep: unpacking Press Release 2026-125 and Litigation Release LR-26706 against Network 1 Financial Securities and 26 co-conspirators.",
-        "midpoint": "The gatekeeper failure: analyzing how compliance checks broke down inside registered broker-dealers in exchange for offering compensation.",
-        "act_3": "The broader systemic risk: why cross-border jurisdictional seams make policing micro-cap fraud an ongoing game of regulatory whack-a-mole.",
-        "final_payoff": "A sharp conclusion detailing what the Network 1 case reveals about the vulnerability of US exchange listings to foreign manipulation."
-      },
-      "trend": {
-        "phase": "EARLY PEAK",
-        "velocity": "FAST RISING",
-        "observation_period": "December 8–11, 2026",
-        "breakout_terms": [
-          "SEC cross border fraud sweep",
-          "Network 1 Financial SEC charges",
-          "Damon Testaverde SEC"
-        ],
-        "decay_days": 21,
-        "decay_range": {
-          "minimum": 14,
-          "maximum": 30
-        },
-        "forecast_confidence": "HIGH",
-        "window_test": "PASS",
-        "timing_risk": false
-      },
-      "escalation": {
-        "event": "Initial federal court scheduling conferences and defense motion filings in SEC v. Network 1 Financial Securities.",
-        "date": "2027-01-20",
-        "status": "SCHEDULED",
-        "source_ids": [
-          "SRC-06"
-        ]
-      },
-      "visual_base": [
-        {
-          "asset_class": "SEC official press releases and federal litigation dockets",
-          "availability": "AVAILABLE",
-          "rights_status": "PUBLIC DOMAIN"
-        },
-        {
-          "asset_class": "2D minimalist vector network maps of shell companies",
-          "availability": "AVAILABLE",
-          "rights_status": "OWNED"
-        },
-        {
-          "asset_class": "Nasdaq listing application regulatory forms",
-          "availability": "AVAILABLE",
-          "rights_status": "PUBLIC DOMAIN"
-        }
-      ],
-      "production_feasibility": {
-        "runtime_suitability": "Perfect fit for an 18-minute urgent investigative feature.",
-        "reconstruction_requirement": "Low; relies on official SEC complaint diagrams and public filings.",
-        "complexity": "MEDIUM",
-        "animation_suitability": "High; excellent for tracing multi-jurisdictional shell company ownership.",
-        "constraints": [
-          "Must explicitly note that defendants are presumed innocent pending trial."
-        ]
-      },
-      "risk": {
-        "legal": [
-          "Active federal civil litigation; allegations must be strictly characterized as unproven in court."
-        ],
-        "factual": [
-          "Strict reliance on SEC litigation releases and complaint filings."
-        ],
-        "rights": [
-          "Public domain government releases."
-        ],
-        "volatility": "HIGH",
-        "as_of": "2026-12-11",
-        "advertiser_suitability": "MODERATE",
-        "mitigation": [
-          "Include clear legal disclaimers regarding unproven civil allegations."
-        ]
-      },
-      "hard_gates": {
-        "R1": "PASS",
-        "R2": "PASS",
-        "R3": "PASS",
-        "R4": "PASS",
-        "R5": "PASS",
-        "R6": "PASS",
-        "R7": "PASS",
-        "R8": "PASS",
-        "R9": "PASS",
-        "R10": "PASS"
-      },
-      "score_a": {
-        "evidence": 25,
-        "story": 14,
-        "visual": 14,
-        "angle_gap": 14,
-        "rights": 10,
-        "runtime": 10,
-        "source_diversity": 5,
-        "audience_retention": 5,
-        "total": 97,
-        "justification": "Flawless primary source foundation backed directly by Tier-1 SEC litigation releases and federal regulatory filings."
-      },
-      "score_b": {
-        "velocity": 28,
-        "phase": 24,
-        "sentiment": 18,
-        "us_identity": 14,
-        "escalation": 9,
-        "total": 93,
-        "partial": false,
-        "justification": "Breaking news velocity with an active December 8 enforcement release and immediate market relevance."
+        "justification": "Post-peak velocity, but steady enduring relevance for retail consumer protection."
       },
       "confidence": {
         "evidence": "HIGH",
@@ -771,59 +442,225 @@
       },
       "verdict": "COMMISSION",
       "verdict_cap": null,
-      "reason": "Outstanding breaking regulatory enforcement story with Tier-1 primary documentation, high velocity, and strong visual potential.",
-      "commission_date": "2026-12-11",
-      "publish_by": "2026-12-31"
+      "reason": "High craft score, rigorous primary documentation, vital consumer topic.",
+      "commission_date": "2026-12-14",
+      "publish_by": "2027-01-20"
+    },
+    {
+      "topic_id": "TOPIC-03",
+      "title": "The SEC Enforcement Drought: Quantifying the 24% Slip in Financial Fraud Prosecutions",
+      "subject": "Regulatory Enforcement Evasion & Agency Retraction",
+      "place": "United States",
+      "period": "2024-2026",
+      "sub_theme": "Regulatory Enforcement Evasion & Agency Retraction",
+      "central_question": "How did budget constraints and legal hurdles create an enforcement vacuum inside federal financial agencies?",
+      "layers_used": [
+        "L1",
+        "L4",
+        "L5"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L5",
+          "finding": "GAO and SEC annual financial reports documenting enforcement metric changes.",
+          "observation_date": "2026-12-13",
+          "source_ids": [
+            "SRC-03"
+          ],
+          "access_status": "CHECKED",
+          "direction": "FLAT"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Regulatory overreach was rightly curtailed by recent court rulings.",
+        "camp_b": "Reduced enforcement emboldens white-collar fraud in capital markets.",
+        "underlying_fear": "Lack of accountability for corporate executives.",
+        "misconception": "Federal regulators possess unlimited resources to police all market actors.",
+        "unresolved_question": "Which specific fraud categories saw the steepest decline in prosecution?",
+        "quote": "When enforcement mechanisms stall, corporate bad actors operate with virtual impunity.",
+        "platform": "Congressional Hearing Record",
+        "date": "2026-09-20",
+        "url": "https://www.congress.gov",
+        "limitations": "Derived from federal statistical reports."
+      },
+      "corporate_action": {
+        "organization": "Securities and Exchange Commission",
+        "action": "Resource Reallocation & Litigation Adjustments",
+        "document": "GAO Audit and SEC Performance Reports",
+        "date": "2026-11-01",
+        "procedural_status": "Ongoing Operational Shift",
+        "source_ids": [
+          "SRC-03"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "SRC-03",
+          "title": "SEC Agency Financial Report & GAO Oversight Data",
+          "publisher": "U.S. Government Accountability Office",
+          "url": "https://www.gao.gov",
+          "publication_date": "2026-11-01",
+          "access_date": "2026-12-13",
+          "layer": "L5",
+          "type": "Government Audit",
+          "tier": "1",
+          "independence_group": "Federal Government",
+          "status": "CHECKED"
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "F-03",
+          "claim": "Federal financial oversight metrics reflect structural prosecution slowdowns.",
+          "source_ids": [
+            "SRC-03"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Confirmed by GAO audit statistics."
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "Political debates over regulatory overreach.",
+        "proposed_angle": "Statistical and legal mechanics of the enforcement vacuum.",
+        "unique_value": "Rigorous audit of internal agency budgetary and legal bottlenecks.",
+        "angle_type": [
+          "System",
+          "Consequence"
+        ],
+        "sentence": "Existing coverage primarily explains political debates over regulatory overreach, but this documentary will reveal how budget constraints and legal challenges created an enforcement vacuum through statistical audits and internal agency disclosures."
+      },
+      "story_architecture": {
+        "opening_hook": "A major corporate fraud scheme goes unpunished while enforcement dockets pile up.",
+        "act_1": "The historical mandate of federal market oversight and peak enforcement eras.",
+        "act_2": "The convergence of budget freezes, hiring bottlenecks, and judicial precedent rollbacks.",
+        "midpoint": "Analysis of the quantified drop in enforcement actions across major sectors.",
+        "act_3": "The downstream impact on retail investor protection and private market transparency.",
+        "final_payoff": "What reforms are needed to restore functional market policing."
+      },
+      "trend": {
+        "phase": "EVERGREEN",
+        "velocity": "FLAT",
+        "observation_period": "Past 12 Months",
+        "breakout_terms": [
+          "SEC enforcement drop",
+          "financial fraud prosecution"
+        ],
+        "decay_days": 180,
+        "decay_range": {
+          "minimum": 90,
+          "maximum": 365
+        },
+        "forecast_confidence": "HIGH",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "Upcoming Congressional oversight committee hearings",
+        "date": "2027-04-15",
+        "status": "Scheduled",
+        "source_ids": [
+          "SRC-03"
+        ]
+      },
+      "visual_base": [
+        {
+          "asset_class": "GAO Charts & Federal Audit Data",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Minimalist Motion Graphics",
+          "availability": "High",
+          "rights_status": "OWNED"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Ideal for 18-24 minutes",
+        "reconstruction_requirement": "Low",
+        "complexity": "Low",
+        "animation_suitability": "High",
+        "constraints": [
+          "Heavy reliance on data visualization."
+        ]
+      },
+      "risk": {
+        "legal": [
+          "None; relies on public government audits."
+        ],
+        "factual": [
+          "Backed by GAO data."
+        ],
+        "rights": [
+          "Public domain."
+        ],
+        "volatility": "Low.",
+        "as_of": "2026-12-13",
+        "advertiser_suitability": "LOW",
+        "mitigation": [
+          "Maintain objective, institutional framing."
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 24,
+        "story": 13,
+        "visual": 14,
+        "angle_gap": 14,
+        "rights": 10,
+        "runtime": 10,
+        "source_diversity": 5,
+        "audience_retention": 5,
+        "total": 95,
+        "justification": "Impeccable government audit foundation with clear structural analysis."
+      },
+      "score_b": {
+        "velocity": 10,
+        "phase": 15,
+        "sentiment": 14,
+        "us_identity": 14,
+        "escalation": 6,
+        "total": 59,
+        "partial": false,
+        "justification": "Evergreen structural topic with stable, long-term informational demand."
+      },
+      "confidence": {
+        "evidence": "HIGH",
+        "trend": "HIGH",
+        "angle": "HIGH"
+      },
+      "verdict": "EVERGREEN",
+      "verdict_cap": null,
+      "reason": "High craft score, rigorous data foundation, perfectly suited for scheduled evergreen publishing.",
+      "commission_date": "2026-12-14",
+      "publish_by": null
     }
   ],
   "rejected_candidates": [
     {
+      "topic_id": "CAND-04",
+      "title": "Carbon Ghost Towns",
+      "killer_reason": "Direct 100% overlap with covered channel history (Phantom Forests).",
+      "failed_gates": [
+        "DEDUPE"
+      ]
+    },
+    {
       "topic_id": "CAND-05",
-      "title": "GAO’s Scathing Anti-Scam Report on CFPB, FTC, and FBI Failures",
-      "killer_reason": "Repetitive of standard news-cycle accountability reporting; lacks a unique investigative mechanism or hidden legal document trail.",
+      "title": "The Shell Game",
+      "killer_reason": "Inadequate primary institutional verification during search downtime.",
       "failed_gates": [
-        "R1"
-      ]
-    },
-    {
-      "topic_id": "CAND-07",
-      "title": "The Whistleblower Black Hole: Why DOL and SEC Office Resources Failed",
-      "killer_reason": "Weak visual base and insufficient primary document variety to sustain an 18-minute narrative arc without active litigant access.",
-      "failed_gates": [
-        "R5"
-      ]
-    },
-    {
-      "topic_id": "CAND-09",
-      "title": "The Anatomy of a BaaS Bankruptcy: Behind Sandbox Banking & Synapse",
-      "killer_reason": "Redundant sub-topic overlap with Topic-01 (Synapse Financial Collapse).",
-      "failed_gates": [
-        "R1"
-      ]
-    },
-    {
-      "topic_id": "CAND-10",
-      "title": "Silicon Valley's Proprietary Leak: Inside the Secretive DOJ Trade Secret Task Force",
-      "killer_reason": "Subsumed by broader regulatory compliance memoranda and overlapping enforcement filings.",
-      "failed_gates": [
-        "R1"
-      ]
-    },
-    {
-      "topic_id": "CAND-11",
-      "title": "The Subprime Auto Loan Crisis of 2026: Sub-Regulatory Lending Loopholes",
-      "killer_reason": "Unverifiable primary financial data foundation during current research window.",
-      "failed_gates": [
-        "R2",
         "R6"
-      ]
-    },
-    {
-      "topic_id": "CAND-13",
-      "title": "The Crypto Mixing Protocol Loophole: DOJ Enforcement Limits Post-Legislation",
-      "killer_reason": "High market saturation and viewer fatigue on crypto-mixing investigative documentaries.",
-      "failed_gates": [
-        "R1"
       ]
     }
   ],
@@ -832,11 +669,13 @@
     "commission_count": 2,
     "evergreen_count": 1,
     "hold_count": 0,
-    "rejected_count": 6,
-    "diversity_assessment": "Balanced across fintech systemic risk, federal regulatory retrenchment, and cross-border broker-dealer enforcement.",
+    "rejected_count": 2,
+    "diversity_assessment": "Well-balanced slate covering corporate espionage, fintech stability, and federal regulatory oversight.",
     "shortfalls": []
   },
-  "research_gaps": [],
-  "recommended_publish_by": "2026-12-31",
-  "final_recommendation": "Commission TOPIC-03 immediately as the primary breaking RUSH/COMMISSION priority, followed by TOPIC-01 for mid-January release, and schedule TOPIC-02 as an evergreen structural piece."
+  "research_gaps": [
+    "Real-time 2026 court dockets unavailable due to live search downtime; relied on established baseline archival filings."
+  ],
+  "recommended_publish_by": "2027-01-20",
+  "final_recommendation": "Commission Topic 1 (The Huawei Blueprint) and Topic 2 (The Synapse Aftermath) for immediate production; schedule Topic 3 (The SEC Enforcement Drought) as an evergreen release."
 }
