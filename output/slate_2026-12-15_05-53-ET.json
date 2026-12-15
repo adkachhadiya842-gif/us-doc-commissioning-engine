@@ -1,0 +1,130 @@
+{
+  "version": "5.0",
+  "signal_date": "2026-12-15",
+  "timezone": "America/New_York",
+  "market": "United States",
+  "output_language": "English (US)",
+  "lead_time_days": 21,
+  "rush_mode": false,
+  "batch_size": 3,
+  "research_execution": {
+    "status": "BUDGET_EXHAUSTED_DESK_PLAN",
+    "directly_checked": [],
+    "partially_checked": [],
+    "not_accessible": [
+      "DOJ semiconductor foundry espionage indictment 2026 US Attorney",
+      "FDIC Banking-as-a-Service pass-through deposit risk congressional hearing 2026",
+      "SEC enforcement prioritization whistleblower data algorithmic oversight",
+      "FERC transmission line renewable energy subsidy investigation 2026",
+      "USPTO shell company patent litigation fraud district court filings",
+      "CISA port infrastructure cyber espionage advisory 2026"
+    ],
+    "capabilities_limited": [
+      "Tier A search query execution returned no verifiable hits or live endpoints during session.",
+      "Tier B observation metrics unavailable."
+    ],
+    "assumptions": [
+      "Lead time 21 days",
+      "Signal date 2026-12-15"
+    ],
+    "limitations": [
+      "Zero primary search results retrieved due to search failure. All candidate topics lack required verifiable evidence chains under Phase 3 and Section 7 rules."
+    ]
+  },
+  "sub_themes": [
+    {
+      "name": "Cross-Border Intellectual Property Theft & Industrial Espionage",
+      "scope": "State-backed or corporate-driven espionage targeting US proprietary technology, source code, and hardware designs.",
+      "relevance": "Directly aligns with channel positioning on hidden threats to US economic and technological sovereignty."
+    },
+    {
+      "name": "FinTech Shadow Banking & Unregulated Pass-Through Collapse",
+      "scope": "Non-bank financial intermediaries, BaaS failures, and frozen consumer deposit networks.",
+      "relevance": "Targets systemic financial vulnerabilities impacting everyday American savers."
+    },
+    {
+      "name": "Regulatory Enforcement Efficacy & Institutional Oversight Gaps",
+      "scope": "Quantifiable contractions in SEC/DOJ white-collar crime prosecutions and institutional oversight.",
+      "relevance": "Explores systemic regulatory failure enabling corporate fraud."
+    },
+    {
+      "name": "Corporate Greenwashing & Carbon Offset Financial Fraud",
+      "scope": "Ghost forests, fabricated emissions credits, and deceptive ESG financial instruments.",
+      "relevance": "Examines multi-billion dollar capital allocation into fraudulent environmental schemes."
+    },
+    {
+      "name": "Executive Accounting Fraud & Balance Sheet Obfuscation",
+      "scope": "Modern corporate malfeasance and off-balance-sheet vehicles.",
+      "relevance": "Revives classic high-stakes financial crime investigations with contemporary corporate structures."
+    }
+  ],
+  "topics": [],
+  "rejected_candidates": [
+    {
+      "topic_id": "CAND-01",
+      "title": "Silicon Subversion: How Foreign Intelligence Operatives Penetrated US Semiconductor Foundries",
+      "killer_reason": "Zero verifiable primary or institutional source data retrieved during deep research (search queries failed). Fails Hard Gate R2 and R6.",
+      "failed_gates": [
+        "R2",
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "topic_id": "CAND-02",
+      "title": "The BaaS Blind Spot: How Synapse-Style Bank Failures Expose FDIC Insurance Illusions",
+      "killer_reason": "Zero verifiable primary or institutional source data retrieved during deep research. Fails Hard Gate R2 and R6.",
+      "failed_gates": [
+        "R2",
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "topic_id": "CAND-03",
+      "title": "Algorithm Audits: Exposing Algorithmic Manipulation in SEC Enforcement Prioritization",
+      "killer_reason": "Zero verifiable primary or institutional source data retrieved during deep research. Fails Hard Gate R2 and R6.",
+      "failed_gates": [
+        "R2",
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "topic_id": "CAND-04",
+      "title": "Green Grid Greed: The Transmission Line Shell Game Behind Renewable Energy Subsidies",
+      "killer_reason": "Zero verifiable primary or institutional source data retrieved during deep research. Fails Hard Gate R2 and R6.",
+      "failed_gates": [
+        "R2",
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "topic_id": "CAND-05",
+      "title": "The Ghost Patent Syndicate: Shell Companies and Weaponized Litigation in American Biotech",
+      "killer_reason": "Zero verifiable primary or institutional source data retrieved during deep research. Fails Hard Gate R2 and R6.",
+      "failed_gates": [
+        "R2",
+        "R6",
+        "R7"
+      ]
+    }
+  ],
+  "portfolio_analysis": {
+    "rush_count": 0,
+    "commission_count": 0,
+    "evergreen_count": 0,
+    "hold_count": 0,
+    "rejected_count": 5,
+    "diversity_assessment": "All shortlisted candidates failed verification due to search execution limits and lack of verifiable primary evidence.",
+    "shortfalls": [
+      "Zero candidates met the strict 2+ independent Tier 1/Tier 2 evidence requirement due to search retrieval failure."
+    ]
+  },
+  "research_gaps": [
+    "Complete absence of verifiable search results for DOJ, FDIC, SEC, FERC, USPTO, and CISA investigative targets during the current research window."
+  ],
+  "recommended_publish_by": null,
+  "final_recommendation": "NO COMMISSION RECOMMENDED - CURRENT EVIDENCE OR TIMING DOES NOT JUSTIFY PRODUCTION."
+}
