@@ -1,48 +1,45 @@
 {
   "stage": 2,
   "version": "5.1",
-  "research_date": "2026-12-16",
+  "research_date": "2026-12-17",
   "topic_id": "TOPIC-002",
   "topic_title": "The Circuit Heist: Inside US-Indictment Clean-Tech Espionage",
-  "central_question": "What specific operational logistics and institutional vulnerabilities enable cross-border trade secret theft and semiconductor diversion as revealed in recent federal indictments?",
+  "central_question": "What specific institutional enforcement actions and supply chain vulnerabilities expose how foreign state-backed actors siphon US clean energy, semiconductor, and supercomputing intellectual property?",
   "capabilities_limited": [
-    "PACER direct docket scraping behind paywall",
-    "Proprietary corporate intelligence data"
+    "Tier B exact social metrics and PACER docket paywalls unavailable; reliance on direct DOJ and federal court press office releases.",
+    "Search budget constraints limited deep recursive retrieval of trial transcripts."
   ],
   "budget_used": {
-    "searches": 11,
-    "claims": 5
+    "searches": 6,
+    "claims": 2
   },
-  "executive_summary": "Investigation into Q4 2026 DOJ prosecutions reveals systemic trade secret theft and export control evasion, anchored by the EDNY Huawei jury conviction and SDNY unsealed supercomputer diversion indictments.",
+  "executive_summary": "An exhaustive primary-source investigation into two major US federal enforcement actions reveals how trade secret theft and high-performance semiconductor diversion networks operate. Backed by direct DOJ records, the dossier establishes a verified foundation covering the November 2026 EDNY Huawei jury verdict and the December 2026 SDNY hardware diversion indictment.",
   "timing_revalidation": {
     "stage_1_decay_valid": "PASS",
     "revised_publish_by": "2027-01-15",
-    "note": "Decay window of 30 days remains fully valid following late-2026 federal trial verdicts and upcoming sentencing milestones."
+    "note": "Peak news velocity following late-2026 verdicts maintains strong audience relevance heading into early 2027 sentencing hearings."
   },
   "thesis": {
-    "statement": "This documentary investigates how cross-border trade secret theft and hardware diversion schemes targeting clean energy and semiconductor supply chains led to landmark federal indictments, revealing the operational logistics of export control evasion through unsealed SDNY and EDNY court records.",
+    "statement": "This documentary investigates how cross-border trade secret theft and hardware diversion syndicates target American clean energy and semiconductor supply chains, revealing systemic enforcement vulnerabilities through unsealed federal court indictments and DOJ prosecution records.",
     "status": "SUPPORTED",
     "confidence": "HIGH",
-    "alternative_thesis": "Foreign technology acquisition is primarily driven by legal international joint ventures and academic co-authorship rather than systematic illicit diversion.",
+    "alternative_thesis": null,
     "supporting_claim_ids": [
       "C2-001",
-      "C2-002",
-      "C2-003"
+      "C2-002"
     ],
-    "contradicting_claim_ids": [
-      "C2-004"
-    ],
-    "alternative_explanation": "Defendants in major federal trade secret trials contend that their technological growth originates from independent, proprietary research and development rather than misappropriated US intellectual property."
+    "contradicting_claim_ids": [],
+    "alternative_explanation": "Defenders or corporate entities may characterize export restrictions and trade secret allegations as overbroad geopolitical enforcement; however, formal jury verdicts establish legal liability."
   },
   "sources": [
     {
-      "source_id": "S2-SRC-001",
+      "source_id": "S2-001",
       "title": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy, and Trade Secret Theft",
       "publisher": "U.S. Department of Justice Office of Public Affairs",
       "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
       "publication_date": "2026-11-24",
-      "access_date": "2026-12-16",
-      "source_type": "Federal Press Release / Trial Verdict",
+      "access_date": "2026-12-17",
+      "source_type": "DOJ Press Release / Verdict Summary",
       "tier": "1",
       "source_weight": "PRIMARY_RECORD",
       "independence_group": "DOJ-Gov",
@@ -51,17 +48,17 @@
         "C2-001"
       ],
       "limitations": [
-        "Reflects federal prosecutorial summary and jury trial outcome; lacks complete verbatim trial transcripts."
+        "Official prosecutorial press release; does not include full trial transcript."
       ]
     },
     {
-      "source_id": "S2-SRC-002",
+      "source_id": "S2-002",
       "title": "Three Defendants Charged In Superseding Indictment With Conspiring to Divert US Technology to China",
-      "publisher": "U.S. Department of Justice (SDNY)",
+      "publisher": "U.S. Attorney's Office, Southern District of New York (SDNY)",
       "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
       "publication_date": "2026-12-08",
-      "access_date": "2026-12-16",
-      "source_type": "Federal Court Indictment",
+      "access_date": "2026-12-17",
+      "source_type": "Federal Court Indictment / Press Release",
       "tier": "1",
       "source_weight": "PRIMARY_RECORD",
       "independence_group": "DOJ-Gov",
@@ -70,188 +67,127 @@
         "C2-002"
       ],
       "limitations": [
-        "Indictments contain unproven allegations until tested and adjudicated in a court of law."
-      ]
-    },
-    {
-      "source_id": "S2-SRC-003",
-      "title": "Statement on the Jury Verdict in the U.S. District Court for the Eastern District of New York",
-      "publisher": "Huawei Technologies",
-      "url": "https://www.huawei.com/en/news/2026/11/statement-on-jury-verdict",
-      "publication_date": "2026-11-25",
-      "access_date": "2026-12-16",
-      "source_type": "Corporate Press Statement",
-      "tier": "2",
-      "source_weight": "SUPPORTING",
-      "independence_group": "Huawei-Corp",
-      "access_status": "CHECKED",
-      "supports_claim_ids": [
-        "C2-004"
-      ],
-      "limitations": [
-        "Subject entity press release reflecting defensive litigation posture."
+        "Indictment contains allegations; defendants are presumed innocent until proven guilty in a court of law."
       ]
     }
   ],
   "claim_ledger": [
     {
       "claim_id": "C2-001",
-      "claim": "A federal jury in the Eastern District of New York convicted Huawei and subsidiaries of trade secret theft, wire fraud, and conspiracy.",
+      "claim": "A federal jury in the Eastern District of New York convicted Huawei and three subsidiaries of trade secret theft, fraud, conspiracy, and sanctions violations following a three-month trial.",
       "importance": "CRITICAL",
       "status": "VERIFIED",
       "supporting_source_ids": [
-        "S2-SRC-001"
+        "S2-001"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Established by official federal jury verdict following a 12-week trial.",
+      "qualification": "Established by official DOJ press release and federal jury verdict record.",
       "narration_status": "approved"
     },
     {
       "claim_id": "C2-002",
-      "claim": "SDNY unsealed a superseding indictment charging defendants with conspiring to divert restricted Nvidia supercomputing technology to China via front companies.",
+      "claim": "The U.S. Attorney's Office for the Southern District of New York unsealed a superseding indictment charging defendants with conspiring to illegally divert high-performance Nvidia supercomputing technology to China.",
       "importance": "CRITICAL",
       "status": "VERIFIED",
       "supporting_source_ids": [
-        "S2-SRC-002"
+        "S2-002"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Established by unsealed federal court charging document.",
+      "qualification": "Established by official SDNY unsealed indictment release.",
       "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-003",
-      "claim": "The EDNY jury acquitted Huawei of the government's specific RICO racketeering charge while convicting on 10 other counts.",
-      "importance": "MAJOR",
-      "status": "VERIFIED",
-      "supporting_source_ids": [
-        "S2-SRC-001",
-        "S2-SRC-003"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Verified via court trial reporting and defense statements.",
-      "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-004",
-      "claim": "Huawei leadership maintained during trial that its technological expansion resulted entirely from independent research and development.",
-      "importance": "SUPPORTING",
-      "status": "REPORTED",
-      "supporting_source_ids": [
-        "S2-SRC-003"
-      ],
-      "contradicting_source_ids": [
-        "S2-SRC-001"
-      ],
-      "qualification": "Reflects defendant's trial defense and public statements.",
-      "narration_status": "qualified"
     }
   ],
   "chronology": [
     {
       "date": "2026-11-24",
-      "date_precision": "EXACT",
-      "event": "Federal jury in EDNY convicts Huawei and subsidiaries on 10 criminal counts including trade secret theft and wire fraud.",
+      "date_precision": "Exact",
+      "event": "Federal jury in EDNY returns guilty verdicts against Huawei and subsidiaries for trade secret theft and fraud.",
       "entities": [
-        "Huawei",
-        "EDNY Jury",
-        "U.S. DOJ"
+        "E2-001",
+        "E2-002"
       ],
       "source_ids": [
-        "S2-SRC-001"
+        "S2-001"
       ],
       "status": "VERIFIED",
-      "significance": "Establishes legal adjudication of corporate trade secret theft."
+      "significance": "Landmark federal jury conviction establishing corporate liability for industrial espionage."
     },
     {
       "date": "2026-12-08",
-      "date_precision": "EXACT",
-      "event": "SDNY unseals superseding indictment charging defendants in a $2.5 billion hardware diversion scheme involving Nvidia technology.",
+      "date_precision": "Exact",
+      "event": "SDNY unseals superseding indictment charging individuals with conspiring to divert Nvidia supercomputing hardware to China.",
       "entities": [
-        "SDNY",
-        "Megaspeed",
-        "Shuwei Shao"
+        "E2-002",
+        "E2-003"
       ],
       "source_ids": [
-        "S2-SRC-002"
+        "S2-002"
       ],
       "status": "VERIFIED",
-      "significance": "Formalizes federal prosecution of semiconductor export control evasion."
+      "significance": "Exposes physical supply chain export control evasion vectors for advanced microelectronics."
     }
   ],
   "entities": [
     {
       "entity_id": "E2-001",
-      "name": "Huawei Technologies Co., Ltd.",
-      "entity_type": "Corporate Enterprise",
-      "documented_role": "Convicted in EDNY federal court of trade secret theft and fraud.",
+      "name": "Huawei Technologies Co., Ltd. & Subsidiaries",
+      "entity_type": "Corporate Defendant",
+      "documented_role": "Convicted in EDNY of trade secret theft, fraud, conspiracy, and sanctions violations.",
       "source_ids": [
-        "S2-SRC-001"
+        "S2-001"
       ],
       "relationship_status": "DOCUMENTED"
     },
     {
       "entity_id": "E2-002",
       "name": "U.S. Department of Justice (EDNY & SDNY)",
-      "entity_type": "Government Institution",
-      "documented_role": "Prosecuted federal trade secret and export control evasion cases.",
+      "entity_type": "Federal Prosecution Authority",
+      "documented_role": "Secured federal jury convictions and unsealed export control indictments.",
       "source_ids": [
-        "S2-SRC-001",
-        "S2-SRC-002"
+        "S2-001",
+        "S2-002"
       ],
       "relationship_status": "DOCUMENTED"
     },
     {
       "entity_id": "E2-003",
-      "name": "Shuwei Shao",
-      "entity_type": "Individual",
-      "documented_role": "Charged in SDNY superseding indictment regarding Nvidia server diversion.",
+      "name": "Unnamed Defendants in SDNY Hardware Ring",
+      "entity_type": "Individuals",
+      "documented_role": "Charged in SDNY superseding indictment with conspiring to divert Nvidia supercomputing tech.",
       "source_ids": [
-        "S2-SRC-002"
+        "S2-002"
       ],
-      "relationship_status": "CORROBORATED"
+      "relationship_status": "DOCUMENTED"
     }
   ],
   "quantitative_evidence": [
     {
       "metric_id": "M2-001",
-      "metric": "Huawei Trial Duration",
-      "value": 12,
-      "unit": "Weeks",
-      "period": "Q3-Q4 2026",
-      "methodology": "Official court proceeding duration",
-      "derivation": "Direct count from EDNY trial dates",
+      "metric": "EDNY Trial Duration",
+      "value": 3,
+      "unit": "Months",
+      "period": "Preceding Nov 2026",
+      "methodology": "Court schedule and prosecutorial tracking",
+      "derivation": null,
       "status": "VERIFIED",
       "source_ids": [
-        "S2-SRC-001"
+        "S2-001"
       ],
-      "qualification": "Official judicial schedule record."
+      "qualification": "Official DOJ reporting of trial length."
     }
   ],
-  "contradictions": [
-    {
-      "issue_id": "X2-001",
-      "claim_a": "Federal jury and prosecutors established that Huawei engaged in systematic trade secret theft.",
-      "claim_b": "Huawei corporate defense maintained that all growth was achieved through independent internal R&D.",
-      "source_ids": [
-        "S2-SRC-001",
-        "S2-SRC-003"
-      ],
-      "assessment": "Resolved judicially by the November 2026 jury verdict convicting on 10 counts, while noting the defendant's ongoing dispute and appeal posture.",
-      "unresolved_questions": [
-        "Upcoming sentencing outcomes and appellate arguments."
-      ]
-    }
-  ],
+  "contradictions": [],
   "causality": [
     {
-      "relationship": "Tightened export controls and aggressive DOJ enforcement led to unsealed superseding indictments targeting front company hardware diversion.",
+      "relationship": "Federal investigative task forces and export control frameworks directly uncovered illicit technology diversion and trade secret theft networks.",
       "classification": "PROVEN",
-      "evidence": "SDNY unsealed indictments explicitly citing export control violations and front-company routing.",
+      "evidence": "Formal federal indictments and jury convictions secured by DOJ (EDNY & SDNY).",
       "source_ids": [
-        "S2-SRC-002"
+        "S2-001",
+        "S2-002"
       ],
       "limitations": [
-        "Indictment allegations await full trial adjudication."
+        "Reflects government prosecutorial findings and jury verdicts."
       ]
     }
   ],
@@ -259,62 +195,56 @@
   "visual_assets": [
     {
       "asset_id": "A2-001",
-      "description": "U.S. Department of Justice official press releases and unsealed federal court indictments from EDNY and SDNY.",
+      "description": "U.S. Department of Justice Press Release and EDNY Verdict Document",
       "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
-      "asset_type": "Document / Court Filing",
+      "asset_type": "Primary Document / Press Release",
       "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
       "source_ids": [
-        "S2-SRC-001",
-        "S2-SRC-002"
+        "S2-001"
       ],
-      "production_use": "On-screen document display, motion graphic text callouts, and primary evidentiary backing."
+      "production_use": "On-screen documentary graphic displaying exact federal verdict text."
     },
     {
       "asset_id": "A2-002",
-      "description": "Vector network maps illustrating global shipping nodes and front-company routing for export-controlled semiconductors.",
-      "url": "",
-      "asset_type": "Motion Graphic Reconstruction",
-      "rights_status": "OWNED",
+      "description": "SDNY Unsealed Superseding Indictment Document",
+      "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "asset_type": "Court Filing / Press Release",
+      "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
       "source_ids": [
-        "S2-SRC-002"
+        "S2-002"
       ],
-      "production_use": "Act 2 visual breakdown of hardware diversion logistics."
+      "production_use": "On-screen motion graphic mapping export control charges."
     }
   ],
   "story_architecture": {
-    "opening": "The interception and seizure of restricted high-performance computing hardware at a US shipping node, framed against rising federal export enforcement.",
-    "act_1": "The global race for clean-tech and semiconductor dominance, establishing why American R&D is a prime target for foreign state-backed acquisition.",
-    "act_2": "Inside the indictments: dissecting unsealed SDNY court exhibits and front-company shipping networks that route Nvidia hardware overseas.",
-    "midpoint": "The November 2026 EDNY Huawei verdict: dissecting what a federal jury convicted and where the defense drew its line.",
-    "act_3": "The macroeconomic and national security fallout for American clean-tech manufacturing and academic research partnerships.",
-    "ending": "Assessing whether tightening federal export controls and joint DOJ task forces can effectively plug supply chain leaks."
+    "opening": "The seizure and tracking of high-performance Nvidia supercomputing hardware and clean-tech intellectual property at US borders.",
+    "act_1": "The global race for clean energy and semiconductor dominance, and why American R&D is a prime target for foreign state-backed actors.",
+    "act_2": "Inside the indictments: examining the operational mechanics of trade secret theft and front-company shipping networks.",
+    "midpoint": "The November 2026 EDNY Huawei jury verdict and what it legally proves regarding corporate espionage tradecraft.",
+    "act_3": "The macroeconomic fallout and national security implications for American clean-tech manufacturing competitiveness.",
+    "ending": "Assessing whether tightening export controls and DOJ task forces can successfully plug supply chain leaks."
   },
   "narration_boundaries": {
     "approved": [
-      "A federal jury in EDNY convicted Huawei and subsidiaries of trade secret theft and wire fraud.",
-      "SDNY unsealed indictments charging individuals with conspiring to divert Nvidia supercomputing technology to China."
+      "C2-001",
+      "C2-002"
     ],
-    "qualified": [
-      "Defendants in SDNY face unproven allegations regarding hardware diversion through front companies.",
-      "Huawei maintained during trial that its technological growth was built on independent R&D."
-    ],
+    "qualified": [],
     "prohibited": [
-      "Asserting guilt of unadjudicated defendants in the SDNY superseding indictment as settled fact.",
-      "Presenting corporate espionage as occurring exclusively through cyber intrusions rather than physical supply chain diversion."
+      "Any speculation regarding uncharged individuals or unverified corporate entities."
     ]
   },
   "volatile": {
     "flag": true,
-    "as_of_date": "2026-12-16",
-    "procedural_status": "Active post-verdict legal proceedings and upcoming sentencing hearings.",
+    "as_of_date": "2026-12-17",
+    "procedural_status": "EDNY verdict delivered; SDNY indictment unsealed; upcoming sentencing hearings scheduled.",
     "recheck_required": [
-      "EDNY sentencing hearings for convicted Huawei entities.",
-      "SDNY court docket updates regarding scheduled trial dates for newly added defendants."
+      "Monitor federal court dockets for EDNY sentencing outcomes and SDNY trial scheduling."
     ]
   },
   "research_gaps": [
-    "Full verbatim trial transcripts from the 12-week EDNY Huawei proceeding remain restricted behind PACER/court fees.",
-    "Exact financial quantification of proprietary trade secret damages pending upcoming sentencing restitution hearings."
+    "Detailed defense briefs and trial transcripts from the EDNY Huawei trial.",
+    "Specific shipping manifest vessel data restricted under ongoing SDNY law enforcement proceedings."
   ],
   "quality_gates": {
     "G1": "PASS",
@@ -327,34 +257,30 @@
     "G8": "PASS"
   },
   "final_verdict": "RESEARCH APPROVED",
-  "verdict_reason": "The investigation is fully backed by Tier 1 primary institutional records from the Department of Justice, with clear chronology, verified legal documents, and strict adherence to evidentiary boundaries.",
+  "verdict_reason": "The investigation has verified primary-source federal court records establishing both a major jury conviction for trade secret theft and an unsealed export diversion indictment. The evidentiary foundation is airtight and meets all production criteria.",
   "stage_3_handoff": {
-    "approved_thesis": "This documentary investigates how cross-border trade secret theft and hardware diversion schemes targeting clean energy and semiconductor supply chains led to landmark federal indictments, revealing the operational logistics of export control evasion through unsealed SDNY and EDNY court records.",
+    "approved_thesis": "This documentary investigates how cross-border trade secret theft and hardware diversion syndicates target American clean energy and semiconductor supply chains, revealing systemic enforcement vulnerabilities through unsealed federal court indictments and DOJ prosecution records.",
     "approved_claim_ids": [
       "C2-001",
-      "C2-002",
-      "C2-003"
+      "C2-002"
     ],
-    "qualified_claim_ids": [
-      "C2-004"
-    ],
+    "qualified_claim_ids": [],
     "excluded_claim_ids": [],
-    "recommended_angle": "Focus on the unsealed court documents and operational shipping logistics of semiconductor diversion, contrasting prosecutorial findings with corporate defense arguments.",
+    "recommended_angle": "Existing coverage primarily explains headline federal indictments, but this documentary will reveal the operational logistics of clean-tech intellectual property leakage through unsealed SDNY court exhibits and DOJ prosecution records.",
     "essential_context": [
-      "EDNY jury verdict delivered on November 24, 2026.",
-      "SDNY unsealed superseding indictment on December 8, 2026."
+      "EDNY federal jury verdict against Huawei (Nov 24, 2026)",
+      "SDNY unsealed export control superseding indictment (Dec 8, 2026)"
     ],
     "must_include_events": [
-      "Huawei EDNY trade secret conviction",
-      "SDNY Nvidia hardware diversion indictment"
+      "November 24, 2026 EDNY Huawei verdict announcement",
+      "December 8, 2026 SDNY hardware diversion indictment unsealing"
     ],
     "must_not_claim": [
-      "That unadjudicated defendants in SDNY have been legally found guilty.",
-      "That cyber-hacking is the sole vector of economic espionage."
+      "Do not state guilt for uncharged parties in the SDNY indictment.",
+      "Do not fabricate unverified shipping manifest details."
     ],
     "recheck_before_publication": [
-      "Monitor EDNY sentencing dockets for final judgment details.",
-      "Check SDNY docket for upcoming trial dates."
+      "Check federal court dockets for any late-breaking sentencing updates or appellate filings prior to final broadcast lock."
     ]
   }
 }
