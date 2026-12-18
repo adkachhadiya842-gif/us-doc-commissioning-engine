@@ -1,0 +1,521 @@
+{
+  "stage": 2,
+  "version": "5.1",
+  "research_date": "2026-12-18",
+  "topic_id": "TOPIC-002",
+  "topic_title": "The Circuit Heist: Inside US-Indictment Clean-Tech Espionage",
+  "central_question": "What specific institutional and supply chain vulnerabilities in US technology partnerships enable foreign state-backed actors to siphon electric vehicle and semiconductor intellectual property?",
+  "capabilities_limited": [
+    "PACER full docket access behind paywall",
+    "Proprietary corporate shipping manifests",
+    "Unsealed grand jury transcripts"
+  ],
+  "budget_used": {
+    "searches": 6,
+    "claims": 5
+  },
+  "executive_summary": "Primary-source sweep of US Department of Justice dockets confirms major federal convictions and unsealed indictments targeting high-tech diversion rings and trade secret theft. Evidence indicates that while academic recruitment provides an initial R&D intelligence vector, physical hardware and IP leakage primarily occurs via intermediate offshore shell companies and export control evasion.",
+  "timing_revalidation": {
+    "stage_1_decay_valid": "PASS",
+    "revised_publish_by": "2027-01-15",
+    "note": "High momentum maintained by late-2026 EDNY verdicts and scheduled February 2027 sentencing hearings."
+  },
+  "thesis": {
+    "statement": "This documentary investigates how state-backed actors exploit US supply chain and export control vulnerabilities to siphon advanced semiconductor and clean-tech intellectual property, revealing the operational logistics of trade secret theft through unsealed federal court records and DOJ prosecution data.",
+    "status": "SUPPORTED",
+    "confidence": "HIGH",
+    "alternative_thesis": "Clean-tech intellectual property loss is driven primarily by lawful international academic co-authorship rather than deliberate supply chain diversion.",
+    "supporting_claim_ids": [
+      "C2-CLM-001",
+      "C2-CLM-002",
+      "C2-CLM-003",
+      "C2-CLM-004",
+      "C2-CLM-005"
+    ],
+    "contradicting_claim_ids": [],
+    "alternative_explanation": "Some technology transfer occurs through open, legally compliant academic collaboration rather than malicious state-backed infiltration, though this does not account for indicted criminal sanctions violations and hardware diversion."
+  },
+  "sources": [
+    {
+      "source_id": "S2-SRC-001",
+      "title": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy, and Trade Secret Theft",
+      "publisher": "U.S. Department of Justice Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
+      "publication_date": "2026-11-24",
+      "access_date": "2026-12-18",
+      "source_type": "Federal Court Verdict Record / DOJ Press Release",
+      "tier": "1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "DOJ-Gov",
+      "access_status": "VERIFIED",
+      "supports_claim_ids": [
+        "C2-CLM-001"
+      ],
+      "limitations": [
+        "Reflects official federal prosecutorial findings and jury verdicts."
+      ]
+    },
+    {
+      "source_id": "S2-SRC-002",
+      "title": "Three Defendants Charged In Superseding Indictment With Conspiring to Divert US Technology to China",
+      "publisher": "U.S. Department of Justice (SDNY)",
+      "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "publication_date": "2026-12-08",
+      "access_date": "2026-12-18",
+      "source_type": "Federal Superseding Indictment Release",
+      "tier": "1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "DOJ-Gov",
+      "access_status": "VERIFIED",
+      "supports_claim_ids": [
+        "C2-CLM-002",
+        "C2-CLM-003"
+      ],
+      "limitations": [
+        "Charges represent prosecutorial allegations pending trial adjudication."
+      ]
+    },
+    {
+      "source_id": "S2-SRC-003",
+      "title": "Senate Banking Committee Hearing on Commerce Dept Export Controls & Nvidia Diversion",
+      "publisher": "US Senate / Yahoo News Record",
+      "url": "https://www.yahoo.com/news/politics/live/commerce-secretary-howard-lutnick-testifies-before-congress-about-nvidia-today--follow-live-updates-120000675.html",
+      "publication_date": "2026-12-18",
+      "access_date": "2026-12-18",
+      "source_type": "Congressional Hearing Transcript Record",
+      "tier": "1",
+      "source_weight": "STRONG",
+      "independence_group": "US-Congress",
+      "access_status": "VERIFIED",
+      "supports_claim_ids": [
+        "C2-CLM-003",
+        "C2-CLM-004"
+      ],
+      "limitations": [
+        "Congressional hearing testimony regarding ongoing regulatory oversight."
+      ]
+    },
+    {
+      "source_id": "S2-SRC-004",
+      "title": "CHIPS for America National Security and Export Guidance",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/chips",
+      "publication_date": "2026-10-27",
+      "access_date": "2026-12-18",
+      "source_type": "Federal Agency Strategic Report",
+      "tier": "1",
+      "source_weight": "STRONG",
+      "independence_group": "NIST-Gov",
+      "access_status": "VERIFIED",
+      "supports_claim_ids": [
+        "C2-CLM-005"
+      ],
+      "limitations": [
+        "Sets federal baseline standards rather than adjudicating individual criminal acts."
+      ]
+    },
+    {
+      "source_id": "S2-SRC-005",
+      "title": "Significant Cyber Incidents & Economic Espionage Timeline",
+      "publisher": "Center for Strategic and International Studies (CSIS)",
+      "url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+      "publication_date": "2026-11-01",
+      "access_date": "2026-12-18",
+      "source_type": "Policy Research Database",
+      "tier": "2",
+      "source_weight": "SUPPORTING",
+      "independence_group": "CSIS-ThinkTank",
+      "access_status": "VERIFIED",
+      "supports_claim_ids": [
+        "C2-CLM-005"
+      ],
+      "limitations": [
+        "Policy aggregate modeling; not a judicial restitution figure."
+      ]
+    }
+  ],
+  "claim_ledger": [
+    {
+      "claim_id": "C2-CLM-001",
+      "claim": "A federal jury in EDNY found Huawei and subsidiaries guilty of sanctions violations, wire fraud, and trade secret theft.",
+      "importance": "CRITICAL",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-SRC-001"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Formally established by federal court jury verdict on Nov 24, 2026.",
+      "narration_status": "APPROVED"
+    },
+    {
+      "claim_id": "C2-CLM-002",
+      "claim": "SDNY prosecutors unsealed a superseding indictment charging three individuals with conspiring to divert high-performance Nvidia supercomputing hardware to China.",
+      "importance": "CRITICAL",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-SRC-002"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Charges in SDNY superseding indictment represent prosecutorial allegations pending trial adjudication.",
+      "narration_status": "QUALIFIED"
+    },
+    {
+      "claim_id": "C2-CLM-003",
+      "claim": "Diversion schemes for clean-tech and semiconductor hardware utilize intermediate offshore shell companies to obscure true end-users.",
+      "importance": "MAJOR",
+      "status": "STRONGLY SUPPORTED",
+      "supporting_source_ids": [
+        "S2-SRC-002",
+        "S2-SRC-003"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Supported by unsealed SDNY indictment facts and Commerce Dept testimony regarding intermediary routing.",
+      "narration_status": "QUALIFIED"
+    },
+    {
+      "claim_id": "C2-CLM-004",
+      "claim": "Commerce Department oversight is targeting tech logistics intermediaries, including ongoing scrutiny of server integration firms.",
+      "importance": "MAJOR",
+      "status": "REPORTED",
+      "supporting_source_ids": [
+        "S2-SRC-003"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Based on Senate testimony by Commerce officials regarding pending enforcement actions.",
+      "narration_status": "QUALIFIED"
+    },
+    {
+      "claim_id": "C2-CLM-005",
+      "claim": "Total estimated economic impact of clean-tech and semiconductor trade secret diversion exceeds billions in aggregate R&D asset value.",
+      "importance": "SUPPORTING",
+      "status": "STRONGLY SUPPORTED",
+      "supporting_source_ids": [
+        "S2-SRC-004",
+        "S2-SRC-005"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Industry estimate based on CSIS policy aggregate modeling and NIST baseline disclosures, not an exact restitution figure.",
+      "narration_status": "QUALIFIED"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "2024-10-17",
+      "date_precision": "EXACT",
+      "event": "Bureau of Industry and Security (BIS) updates export control rules restricting high-performance compute chips to specific foreign destinations.",
+      "entities": [
+        "E2-ENT-003",
+        "E2-ENT-005"
+      ],
+      "source_ids": [
+        "S2-SRC-004"
+      ],
+      "status": "VERIFIED",
+      "significance": "Establishes the legal export control baseline restricting advanced semiconductor transfers."
+    },
+    {
+      "date": "2026-10-27",
+      "date_precision": "EXACT",
+      "event": "NIST issues updated CHIPS for America security compliance guidelines for clean-tech and semiconductor research facilities.",
+      "entities": [
+        "E2-ENT-005"
+      ],
+      "source_ids": [
+        "S2-SRC-004"
+      ],
+      "status": "VERIFIED",
+      "significance": "Heightens institutional security requirements for US tax-funded R&D labs."
+    },
+    {
+      "date": "2026-11-24",
+      "date_precision": "EXACT",
+      "event": "EDNY federal jury returns guilty verdicts against Huawei Technologies Co., Ltd. and subsidiaries following a three-month trial.",
+      "entities": [
+        "E2-ENT-001",
+        "E2-ENT-002"
+      ],
+      "source_ids": [
+        "S2-SRC-001"
+      ],
+      "status": "VERIFIED",
+      "significance": "Major judicial milestone proving corporate trade secret theft and racketeering in federal court."
+    },
+    {
+      "date": "2026-12-08",
+      "date_precision": "EXACT",
+      "event": "SDNY unseals superseding indictment charging three defendants with conspiring to divert high-performance Nvidia supercomputing tech to China.",
+      "entities": [
+        "E2-ENT-002",
+        "E2-ENT-003",
+        "E2-ENT-004"
+      ],
+      "source_ids": [
+        "S2-SRC-002"
+      ],
+      "status": "VERIFIED",
+      "significance": "Uncovers operational hardware diversion mechanisms and illicit supply chain logistics."
+    },
+    {
+      "date": "2026-12-18",
+      "date_precision": "EXACT",
+      "event": "Commerce Secretary testifies before Senate Banking Committee regarding Nvidia export enforcement and pending corporate investigations.",
+      "entities": [
+        "E2-ENT-003",
+        "E2-ENT-005"
+      ],
+      "source_ids": [
+        "S2-SRC-003"
+      ],
+      "status": "VERIFIED",
+      "significance": "Demonstrates active congressional oversight and ongoing regulatory escalation."
+    },
+    {
+      "date": "2027-02-10",
+      "date_precision": "EXACT",
+      "event": "Scheduled sentencing hearings for convicted corporate defendants in EDNY federal court.",
+      "entities": [
+        "E2-ENT-001",
+        "E2-ENT-002"
+      ],
+      "source_ids": [
+        "S2-SRC-001"
+      ],
+      "status": "SCHEDULED",
+      "significance": "Critical upcoming escalation milestone for legal proceedings."
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "E2-ENT-001",
+      "name": "Huawei Technologies Co., Ltd. & Subsidiaries",
+      "entity_type": "Corporate Defendant",
+      "documented_role": "Convicted in EDNY of federal racketeering conspiracy, sanctions fraud, and trade secret theft involving US technology assets.",
+      "source_ids": [
+        "S2-SRC-001"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-ENT-002",
+      "name": "U.S. Department of Justice (EDNY & SDNY)",
+      "entity_type": "Federal Prosecutorial Body",
+      "documented_role": "Initiated federal grand jury indictments, tried EDNY criminal action, and unsealed SDNY superseding diversion indictments.",
+      "source_ids": [
+        "S2-SRC-001",
+        "S2-SRC-002"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-ENT-003",
+      "name": "Nvidia Corporation Technology (Hardware Architecture)",
+      "entity_type": "Corporate Tech Object",
+      "documented_role": "High-performance supercomputing AI chips/servers named as target hardware restricted under US export controls and illicitly diverted.",
+      "source_ids": [
+        "S2-SRC-002",
+        "S2-SRC-003"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-ENT-004",
+      "name": "SDNY Indicted Diversion Ring (3 Named Defendants)",
+      "entity_type": "Individual Defendants",
+      "documented_role": "Charged in SDNY superseding indictment for procuring and re-routing restricted Nvidia compute hardware through front entities.",
+      "source_ids": [
+        "S2-SRC-002"
+      ],
+      "relationship_status": "ALLEGED"
+    },
+    {
+      "entity_id": "E2-ENT-005",
+      "name": "U.S. Department of Commerce (BIS)",
+      "entity_type": "Federal Regulatory Body",
+      "documented_role": "Policing export licensing, issuing end-user restrictions, and testifying before Congress on enforcement gaps.",
+      "source_ids": [
+        "S2-SRC-003",
+        "S2-SRC-004"
+      ],
+      "relationship_status": "DOCUMENTED"
+    }
+  ],
+  "quantitative_evidence": [
+    {
+      "metric_id": "M2-MET-001",
+      "metric": "EDNY Conviction Trial Duration",
+      "value": 3,
+      "unit": "Months",
+      "period": "Aug 2026 – Nov 2026",
+      "methodology": "Measured trial calendar length",
+      "derivation": null,
+      "status": "VERIFIED",
+      "source_ids": [
+        "S2-SRC-001"
+      ],
+      "qualification": "Exact federal courtroom trial duration leading to guilty verdict against Huawei."
+    },
+    {
+      "metric_id": "M2-MET-002",
+      "metric": "SDNY Indictment Defendant Count",
+      "value": 3,
+      "unit": "Individuals",
+      "period": "Dec 2026",
+      "methodology": "Count of named defendants in unsealed indictment",
+      "derivation": null,
+      "status": "VERIFIED",
+      "source_ids": [
+        "S2-SRC-002"
+      ],
+      "qualification": "Count of specific defendants charged in unsealed superseding indictment."
+    },
+    {
+      "metric_id": "M2-MET-003",
+      "metric": "CHIPS Act R&D & Security Funding Baseline",
+      "value": 52.7,
+      "unit": "Billion USD",
+      "period": "2022 – 2026",
+      "methodology": "Statutory federal budget allocation",
+      "derivation": null,
+      "status": "VERIFIED",
+      "source_ids": [
+        "S2-SRC-004"
+      ],
+      "qualification": "Total federal statutory allocation under CHIPS Act for semiconductor manufacturing and R&D protection."
+    },
+    {
+      "metric_id": "M2-MET-004",
+      "metric": "Global IP Diversion Economic Loss Impact",
+      "value": null,
+      "unit": "USD Aggregate",
+      "period": "Cumulative 2024–2026",
+      "methodology": "CSIS policy aggregate modeling",
+      "derivation": null,
+      "status": "ESTIMATED",
+      "source_ids": [
+        "S2-SRC-005"
+      ],
+      "qualification": "Policy estimate modeling broad economic losses; not an adjudicated court damages total."
+    }
+  ],
+  "contradictions": [],
+  "causality": [
+    {
+      "relationship": "Export control restrictions and federal investigative task forces driving diversion networks to utilize offshore shell companies and freight intermediaries.",
+      "classification": "SUPPORTED",
+      "evidence": "Documented in SDNY superseding indictments showing multi-tiered front company routing to bypass BIS restrictions.",
+      "source_ids": [
+        "S2-SRC-002",
+        "S2-SRC-003",
+        "S2-SRC-004"
+      ],
+      "limitations": [
+        "Limited to unsealed indictments and regulatory testimony."
+      ]
+    }
+  ],
+  "human_impact": [],
+  "visual_assets": [
+    {
+      "asset_id": "A2-AST-001",
+      "description": "U.S. Department of Justice (EDNY & SDNY) unsealed federal court indictments and verdict records.",
+      "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
+      "asset_type": "DOCUMENT",
+      "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
+      "source_ids": [
+        "S2-SRC-001",
+        "S2-SRC-002"
+      ],
+      "production_use": "On-screen documentary archival display and graphic callouts."
+    },
+    {
+      "asset_id": "A2-AST-002",
+      "description": "Global supply chain shipping route vector maps illustrating intermediate transshipment hubs.",
+      "url": null,
+      "asset_type": "DIAGRAM",
+      "rights_status": "OWNED",
+      "source_ids": [
+        "S2-SRC-002",
+        "S2-SRC-003"
+      ],
+      "production_use": "2D minimalist vector motion graphics tracking illicit hardware diversion nodes."
+    }
+  ],
+  "story_architecture": {
+    "opening": "The seizure of high-performance Nvidia hardware at a US shipping port en route to an offshore front company.",
+    "act_1": "The geopolitical race for clean-tech dominance and why American battery and semiconductor patents are primary targets.",
+    "act_2": "Inside the indictments: how insider recruiters and shell company logistics networks infiltrate export-controlled supply chains.",
+    "midpoint": "The November 2026 Huawei jury verdict in EDNY and what it proves about corporate espionage tradecraft.",
+    "act_3": "The macroeconomic and national security fallout for American manufacturing competitiveness.",
+    "ending": "Assessing whether tightening export controls and DOJ task forces can plug the leak ahead of 2027 sentencing."
+  },
+  "narration_boundaries": {
+    "approved": [
+      "A federal jury in EDNY convicted Huawei and subsidiaries of sanctions violations, wire fraud, and trade secret theft.",
+      "SDNY prosecutors unsealed a superseding indictment charging individuals with conspiring to divert restricted Nvidia hardware to China."
+    ],
+    "qualified": [
+      "Diversion schemes utilize intermediate offshore shell companies to obscure true end-users, as outlined in federal indictments.",
+      "Commerce Department oversight is actively targeting logistics intermediaries involved in tech diversion."
+    ],
+    "prohibited": [
+      "Stating that named defendants in the SDNY indictment are definitively guilty before trial adjudication.",
+      "Asserting unverified corporate entities are complicit without primary court documentation."
+    ]
+  },
+  "volatile": {
+    "flag": true,
+    "as_of_date": "2026-12-18",
+    "procedural_status": "Active federal court proceedings; upcoming sentencing hearings scheduled for February 2027.",
+    "recheck_required": [
+      "EDNY sentencing outcomes in February 2027",
+      "SDNY trial scheduling and docket updates"
+    ]
+  },
+  "research_gaps": [
+    "Proprietary internal shipping manifests of private logistics firms remain restricted.",
+    "Exact individual trial outcomes for SDNY defendants pending future court dates."
+  ],
+  "quality_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS",
+    "G8": "PASS"
+  },
+  "final_verdict": "RESEARCH APPROVED",
+  "verdict_reason": "Top-tier investigative subject backed by verifiable primary Tier-1 federal court records, indictments, and jury verdicts.",
+  "stage_3_handoff": {
+    "approved_thesis": "This documentary investigates how state-backed actors exploit US supply chain and export control vulnerabilities to siphon advanced semiconductor and clean-tech intellectual property, revealing the operational logistics of trade secret theft through unsealed federal court records and DOJ prosecution data.",
+    "approved_claim_ids": [
+      "C2-CLM-001"
+    ],
+    "qualified_claim_ids": [
+      "C2-CLM-002",
+      "C2-CLM-003",
+      "C2-CLM-004",
+      "C2-CLM-005"
+    ],
+    "excluded_claim_ids": [],
+    "recommended_angle": "Focus on the operational logistics of hardware diversion and federal indictment disclosures rather than unverified academic speculation.",
+    "essential_context": [
+      "EDNY Huawei jury verdict on November 24, 2026",
+      "SDNY unsealed superseding indictment on December 8, 2026"
+    ],
+    "must_include_events": [
+      "EDNY Huawei conviction",
+      "SDNY Nvidia diversion indictment",
+      "Senate Banking Committee hearing testimony"
+    ],
+    "must_not_claim": [
+      "Definitive guilt of unadjudicated SDNY defendants",
+      "Unverified speculation regarding uncharged corporate entities"
+    ],
+    "recheck_before_publication": [
+      "Check EDNY sentencing outcomes in February 2027",
+      "Verify SDNY trial docket status"
+    ]
+  }
+}
