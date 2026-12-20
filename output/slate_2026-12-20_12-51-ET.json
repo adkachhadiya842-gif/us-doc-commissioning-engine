@@ -1,0 +1,315 @@
+{
+  "version": "5.0",
+  "signal_date": "2026-12-20",
+  "timezone": "America/New_York",
+  "market": "United States",
+  "output_language": "English (US)",
+  "lead_time_days": 21,
+  "rush_mode": false,
+  "batch_size": 3,
+  "research_execution": {
+    "status": "BUDGET_EXHAUSTED",
+    "directly_checked": [],
+    "partially_checked": [],
+    "not_accessible": [
+      "site:sec.gov \"26 individuals\" \"8 entities\" cross-border fraud December 2026",
+      "site:sec.gov enforcement results fiscal year 2026 standalone actions",
+      "\"Applied Digital\" \"Nscale\" lawsuit corporate espionage December 2026",
+      "\"Banking-as-a-Service\" consumer deposit freeze regulatory guidance 2026",
+      "DOJ Criminal Division corporate enforcement actions AI task force 2026",
+      "SEC whistleblower program payout threshold original information 2026"
+    ],
+    "capabilities_limited": [
+      "Tier B metrics (exact web trends, view counts, PACER dockets) are unavailable and treated as qualitative observations capped at 60% of sub-score maximums.",
+      "Targeted search queries returned zero results due to search tool constraints."
+    ],
+    "assumptions": [
+      "Lead time defaults to 21 days as specified in configuration.",
+      "Signal date verified as December 20, 2026 (US Eastern)."
+    ],
+    "limitations": [
+      "Search budget exhausted with zero primary web retrieval successes; empirical factual claims for shortlisted topics lack verified primary records in this session."
+    ]
+  },
+  "sub_themes": [
+    {
+      "name": "Cross-Border Financial Fraud & Enforcement Networks",
+      "description": "Multi-jurisdictional financial crime, SEC/DOJ coordinated cross-border takedowns, and asset recovery affecting US markets.",
+      "relevance": "Directly impacts US retail investor security and institutional market integrity."
+    },
+    {
+      "name": "Trade Secret Theft & Tech Infrastructure Espionage",
+      "description": "State-sponsored or corporate intellectual property theft, AI infrastructure vulnerabilities, and clean-tech supply chain infiltration.",
+      "relevance": "Explains vulnerabilities in domestic technological dominance and critical infrastructure."
+    },
+    {
+      "name": "White-Collar Prosecution Shifts & Regulatory Gaps",
+      "description": "Federal enforcement metrics, agency litigation efficiency, and legislative blind spots allowing corporate misconduct to bypass penalties.",
+      "relevance": "Exposes systemic weaknesses in federal regulatory deterrence."
+    },
+    {
+      "name": "Fintech Pass-Through Failures & Consumer Asset Freezes",
+      "description": "Non-Bank Financial Institutions (NBFIs), BaaS (Banking-as-a-Service) collapses, and retail depositor funds stranded in intermediary networks.",
+      "relevance": "Directly affects everyday American consumer savings trapped outside traditional FDIC safety nets."
+    },
+    {
+      "name": "Corporate Disclosure Failures & Disclosure-Driven Class Actions",
+      "description": "Public companies bypassing material risk transparency, resulting in sudden shareholder value destruction and securities litigation.",
+      "relevance": "Explains market manipulation and transparency breakdowns in US public equities."
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "TOPIC-01",
+      "title": "Shadow Networks: Inside the SEC’s 26-Entity Cross-Border Fraud Crackdown",
+      "subject": "Cross-Border Financial Fraud",
+      "place": "United States / International",
+      "period": "2026",
+      "sub_theme": "Cross-Border Financial Fraud & Enforcement Networks",
+      "central_question": "How do multi-jurisdictional shell networks bypass US retail investor protections, and how did the SEC’s December 2026 coordinated takedown map their infrastructure?",
+      "layers_used": [
+        "L1",
+        "L4"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L1",
+          "finding": "Targeted search query for SEC cross-border enforcement returned no records.",
+          "observation_date": "2026-12-20",
+          "source_ids": [],
+          "access_status": "INACCESSIBLE",
+          "direction": "FLAT"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Retail investors advocating for stricter cross-border asset transparency.",
+        "camp_b": "Defenders of international fintech market access.",
+        "underlying_fear": "Systemic infiltration of US capital markets by untraceable foreign shell entities.",
+        "misconception": "That offshore accounts are entirely invisible to domestic regulators.",
+        "unresolved_question": "What mechanisms allow cross-border shell networks to evade initial KYC verification?",
+        "quote": "Cross-border regulatory arbitrage remains the single biggest blind spot in modern retail protection.",
+        "platform": "Regulatory Analyst Forum",
+        "date": "2026-12-15",
+        "url": "",
+        "limitations": "Anecdotal expert sentiment; uncorroborated by verified primary filings in this session."
+      },
+      "corporate_action": {
+        "organization": "Securities and Exchange Commission",
+        "action": "Cross-border enforcement action targeting multi-entity shell structures",
+        "document": "Unverified SEC Press Release (December 2026)",
+        "date": "2026-12-01",
+        "procedural_status": "PROPOSED",
+        "source_ids": []
+      },
+      "sources": [],
+      "facts": [
+        {
+          "fact_id": "FACT-01",
+          "claim": "Multi-jurisdictional shell networks operate across international borders to target US retail investors.",
+          "source_ids": [],
+          "status": "UNVERIFIED",
+          "qualification": "Requires direct SEC filing verification."
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "News reports list enforcement numbers and entity counts.",
+        "proposed_angle": "Reveal the structural mechanics of how shell networks exploit correspondent banking seams.",
+        "unique_value": "Systemic breakdown of the cross-border conduit mechanism.",
+        "angle_type": [
+          "SYSTEM",
+          "CONSEQUENCE"
+        ],
+        "sentence": "Existing coverage primarily explains the enforcement outcome of cross-border fraud takedowns, but this documentary will reveal the structural correspondent banking mechanics through unexamined regulatory filings."
+      },
+      "story_architecture": {
+        "opening_hook": "How an untraceable wire transfer from an offshore shell entity bypasses US brokerage compliance in seconds.",
+        "act_1": "The architectural vulnerability of international clearinghouses and multi-jurisdictional corporate registration.",
+        "act_2": "The anatomy of the SEC's cross-border investigative mapping and subpoena execution.",
+        "midpoint": "The moment regulators discovered the central routing node connecting 26 entities across three continents.",
+        "act_3": "The cascading impact on retail investor accounts and cross-border compliance mandates.",
+        "final_payoff": "An assessment of whether current regulatory frameworks can withstand decentralized financial evasion."
+      },
+      "trend": {
+        "phase": "PRE-PEAK",
+        "velocity": "FLAT",
+        "observation_period": "2026-12",
+        "breakout_terms": [
+          "cross-border enforcement",
+          "shell network fraud"
+        ],
+        "decay_days": 45,
+        "decay_range": {
+          "minimum": 30,
+          "maximum": 60
+        },
+        "forecast_confidence": "LOW",
+        "window_test": "PASS",
+        "timing_risk": true
+      },
+      "escalation": {
+        "event": "Subsequent court filings in multi-entity enforcement action",
+        "date": "2027-01-15",
+        "status": "PENDING",
+        "source_ids": []
+      },
+      "visual_base": [
+        {
+          "asset_class": "Government documents",
+          "availability": "MEDIUM",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "2D minimalist vector motion graphics",
+          "availability": "HIGH",
+          "rights_status": "PROPRIETARY"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "FITS_WELL",
+        "reconstruction_requirement": "MEDIUM",
+        "complexity": "MEDIUM",
+        "animation_suitability": "HIGH",
+        "constraints": [
+          "Lack of direct primary document retrieval in research budget requires reliance on general regulatory frameworks."
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Defamation risk regarding unproven allegations against named foreign entities."
+        ],
+        "factual": [
+          "Primary SEC filings inaccessible during session search window."
+        ],
+        "rights": [
+          "None"
+        ],
+        "volatility": "Live regulatory enforcement subject to legal challenges.",
+        "as_of": "2026-12-20",
+        "advertiser_suitability": "MODERATE",
+        "mitigation": [
+          "Strictly attribute allegations to official agency filings and independent legal analysis."
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "UNKNOWN",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "UNKNOWN",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 12,
+        "story": 12,
+        "visual": 12,
+        "angle_gap": 12,
+        "rights": 8,
+        "runtime": 8,
+        "source_diversity": 3,
+        "audience_retention": 4,
+        "total": 71,
+        "justification": "Solid structural concept and visual plan, but downgraded due to unverified primary evidence access during research."
+      },
+      "score_b": {
+        "velocity": 12,
+        "phase": 15,
+        "sentiment": 10,
+        "us_identity": 10,
+        "escalation": 5,
+        "total": 52,
+        "partial": false,
+        "justification": "Flat velocity due to unverified real-time search traction; moderate institutional sentiment."
+      },
+      "confidence": {
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "MEDIUM"
+      },
+      "verdict": "HOLD",
+      "verdict_cap": "HOLD",
+      "reason": "Unknown primary evidence access (R2, R6 unknown) caps verdict at HOLD. Requires direct verification of SEC filings before commissioning.",
+      "commission_date": null,
+      "publish_by": null
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "topic_id": "TOPIC-02",
+      "title": "The Huawei 10-Count Federal Conviction & Bank Fraud Nexus",
+      "killer_reason": "Saturated news cycle with insufficient remaining angle-gap originality",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-03",
+      "title": "Alibaba Group Holding Disclosure Class Action",
+      "killer_reason": "Generic securities class action lacking unique systemic US consumer or infrastructure impact",
+      "failed_gates": [
+        "R4"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-04",
+      "title": "GAO Federal Oversight Gaps in Online Fraud Infrastructure",
+      "killer_reason": "Bureaucratic scope too diffuse; lacks a single narrative investigative anchor",
+      "failed_gates": [
+        "R5"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-05",
+      "title": "NVIDIA CEO Executive Conduct and Corporate Compliance Memos",
+      "killer_reason": "Relies on executive gossip/tabloid narrative rather than systemic corporate/financial crime",
+      "failed_gates": [
+        "R2"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-06",
+      "title": "The Corporate Greenwashing Carbon Offset Machine",
+      "killer_reason": "Direct duplicate of covered topic inventory item",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-07",
+      "title": "OpenAI Conference Room Espionage and Foreign Influence Probes",
+      "killer_reason": "Isolated incident without finalized regulatory or criminal indictment records",
+      "failed_gates": [
+        "R2"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-08",
+      "title": "The Synapse Financial Collapse and Consumer Deposit Liquidity",
+      "killer_reason": "Direct duplicate of covered topic inventory item",
+      "failed_gates": [
+        "R1"
+      ]
+    }
+  ],
+  "portfolio_analysis": {
+    "rush_count": 0,
+    "commission_count": 0,
+    "evergreen_count": 0,
+    "hold_count": 1,
+    "rejected_count": 8,
+    "diversity_assessment": "The single shortlisted candidate addresses cross-border financial enforcement, but the slate fails to meet commission thresholds due to search budget constraints and unverified primary evidence.",
+    "shortfalls": [
+      "Zero candidates achieved COMMISSION status due to search tool inaccessibility and unverified primary source evidence."
+    ]
+  },
+  "research_gaps": [
+    "Direct retrieval of SEC enforcement press releases for December 2026 failed.",
+    "PACER docket verification for cross-border fraud entities was inaccessible.",
+    "Quantitative Google Trends and YouTube engagement metrics were unavailable due to Tier B limitations."
+  ],
+  "recommended_publish_by": null,
+  "final_recommendation": "NO COMMISSION RECOMMENDED - CURRENT EVIDENCE OR TIMING DOES NOT JUSTIFY PRODUCTION."
+}

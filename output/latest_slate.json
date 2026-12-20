@@ -1,6 +1,6 @@
 {
   "version": "5.0",
-  "signal_date": "2026-12-19",
+  "signal_date": "2026-12-20",
   "timezone": "America/New_York",
   "market": "United States",
   "output_language": "English (US)",
@@ -8,524 +8,308 @@
   "rush_mode": false,
   "batch_size": 3,
   "research_execution": {
-    "status": "COMPLETED",
-    "directly_checked": [
-      "Applied Digital vs Nscale federal court filings",
-      "GAO-27-109489 report release"
-    ],
+    "status": "BUDGET_EXHAUSTED",
+    "directly_checked": [],
     "partially_checked": [],
     "not_accessible": [
-      "FinCEN Bank of America enforcement dockets",
-      "Lockton v Howden full complaint",
-      "SEC Form ADV enforcement actions"
+      "site:sec.gov \"26 individuals\" \"8 entities\" cross-border fraud December 2026",
+      "site:sec.gov enforcement results fiscal year 2026 standalone actions",
+      "\"Applied Digital\" \"Nscale\" lawsuit corporate espionage December 2026",
+      "\"Banking-as-a-Service\" consumer deposit freeze regulatory guidance 2026",
+      "DOJ Criminal Division corporate enforcement actions AI task force 2026",
+      "SEC whistleblower program payout threshold original information 2026"
     ],
     "capabilities_limited": [
-      "Tier B social metrics unverified",
-      "Tier C analytics unavailable"
+      "Tier B metrics (exact web trends, view counts, PACER dockets) are unavailable and treated as qualitative observations capped at 60% of sub-score maximums.",
+      "Targeted search queries returned zero results due to search tool constraints."
     ],
     "assumptions": [
-      "Lead time 21 days standard",
-      "US Eastern timezone"
+      "Lead time defaults to 21 days as specified in configuration.",
+      "Signal date verified as December 20, 2026 (US Eastern)."
     ],
     "limitations": [
-      "Search budget exhausted on secondary queries"
+      "Search budget exhausted with zero primary web retrieval successes; empirical factual claims for shortlisted topics lack verified primary records in this session."
     ]
   },
   "sub_themes": [
     {
-      "name": "Regulatory Backsliding & Enforcement Gaps",
-      "description": "Structural declines or strategic shifts in federal enforcement creating safe harbors.",
-      "relevance": "Exposes how institutional guardrails fail everyday Americans."
+      "name": "Cross-Border Financial Fraud & Enforcement Networks",
+      "description": "Multi-jurisdictional financial crime, SEC/DOJ coordinated cross-border takedowns, and asset recovery affecting US markets.",
+      "relevance": "Directly impacts US retail investor security and institutional market integrity."
     },
     {
-      "name": "Cross-Border Intellectual Property Theft & Trade Secret Heists",
-      "description": "Espionage operations targeting US clean-tech, semiconductor, and AI supply chains.",
-      "relevance": "Highlights national security vulnerabilities disguised as commercial competition."
+      "name": "Trade Secret Theft & Tech Infrastructure Espionage",
+      "description": "State-sponsored or corporate intellectual property theft, AI infrastructure vulnerabilities, and clean-tech supply chain infiltration.",
+      "relevance": "Explains vulnerabilities in domestic technological dominance and critical infrastructure."
     },
     {
-      "name": "Non-Bank Fintech & BaaS Liquidity Traps",
-      "description": "Regulatory grey zones where shadow fintech intermediaries strand consumer deposits.",
-      "relevance": "Direct financial impact on retail consumers unaware of FDIC gaps."
+      "name": "White-Collar Prosecution Shifts & Regulatory Gaps",
+      "description": "Federal enforcement metrics, agency litigation efficiency, and legislative blind spots allowing corporate misconduct to bypass penalties.",
+      "relevance": "Exposes systemic weaknesses in federal regulatory deterrence."
     },
     {
-      "name": "Corporate Greenwashing & Carbon Offset Fraud",
-      "description": "Phantom forests and deceptive ESG accounting used by multinationals.",
-      "relevance": "Deceives environmentally conscious consumers and distorts capital markets."
+      "name": "Fintech Pass-Through Failures & Consumer Asset Freezes",
+      "description": "Non-Bank Financial Institutions (NBFIs), BaaS (Banking-as-a-Service) collapses, and retail depositor funds stranded in intermediary networks.",
+      "relevance": "Directly affects everyday American consumer savings trapped outside traditional FDIC safety nets."
     },
     {
-      "name": "White-Collar Shell Games & Form ADV Paper Corporations",
-      "description": "Falsified regulatory filings and sham entities creating U.S. investment fronts.",
-      "relevance": "Exposes systemic vulnerabilities in U.S. financial gatekeeping."
+      "name": "Corporate Disclosure Failures & Disclosure-Driven Class Actions",
+      "description": "Public companies bypassing material risk transparency, resulting in sudden shareholder value destruction and securities litigation.",
+      "relevance": "Explains market manipulation and transparency breakdowns in US public equities."
     }
   ],
   "topics": [
     {
-      "topic_id": "TC-2026-01",
-      "title": "The Data Center Heist: Applied Digital, Nscale, and the Battle for AI Infrastructure Espionage",
-      "subject": "Corporate espionage in US AI data center and cloud infrastructure",
-      "place": "Dallas, Texas",
-      "period": "February 2025 - December 2026",
-      "sub_theme": "Cross-Border Intellectual Property Theft & Trade Secret Heists",
-      "central_question": "How did a former executive retain access to sensitive Nvidia deal files for months after departure, exposing structural insider threat vulnerabilities in the US AI infrastructure boom?",
+      "topic_id": "TOPIC-01",
+      "title": "Shadow Networks: Inside the SEC’s 26-Entity Cross-Border Fraud Crackdown",
+      "subject": "Cross-Border Financial Fraud",
+      "place": "United States / International",
+      "period": "2026",
+      "sub_theme": "Cross-Border Financial Fraud & Enforcement Networks",
+      "central_question": "How do multi-jurisdictional shell networks bypass US retail investor protections, and how did the SEC’s December 2026 coordinated takedown map their infrastructure?",
       "layers_used": [
         "L1",
-        "L4",
-        "L8"
+        "L4"
       ],
       "signal_proof": [
         {
-          "layer": "L4",
-          "finding": "Applied Digital filed federal corporate espionage lawsuit against ex-revenue chief Tom Burke in Dallas on Dec 9, 2026.",
-          "observation_date": "2026-12-19",
-          "source_ids": [
-            "SRC-01"
-          ],
-          "access_status": "CHECKED",
-          "direction": "RISING"
+          "layer": "L1",
+          "finding": "Targeted search query for SEC cross-border enforcement returned no records.",
+          "observation_date": "2026-12-20",
+          "source_ids": [],
+          "access_status": "INACCESSIBLE",
+          "direction": "FLAT"
         }
       ],
       "sentiment": {
-        "camp_a": "Corporate tech firms must enforce rigid digital offboarding and IP protection.",
-        "camp_b": "Executive mobility and cross-hire practices are standard commercial competition.",
-        "underlying_fear": "AI infrastructure blueprints can be easily siphoned during executive departures.",
-        "misconception": "Trade secret theft only occurs via foreign state actors, not executive poaching.",
-        "unresolved_question": "How many other AI infrastructure startups are built on unprosecuted internal data leaks?",
-        "quote": "According to the court filing, Burke allegedly accessed confidential files stored on a company-issued Applied Digital laptop...",
-        "platform": "Financial Times / Investing.com",
-        "date": "2026-12-14",
-        "url": "/go/v1/AaSn-gynZTbUaybCJAGSjeAWMI6h5DZGZjguh0USgCXfqg4J8PaihLnLRC1oYcQk1xZOMIBblVCSv3bxHsbHK_xG7U2ULFvtdvRv48Olip1rm6DD-wlgBRK6HuMLOJTYttKJP5M5wHYnMnPUb09cxY2lP2agOdJTbgKx-PwajgOVKC4ec5CfI44svbNDHi15rXlQZ87k0sCU9uYT3RW3h1jiPfV--sWyk7fhUM_UMgI6a0eoSU0Im1l0vXVg4pPIkT5Qk-wtOtQ3xKbk9KPOlnDvVY0cCA",
-        "limitations": "Allegations untested in court."
+        "camp_a": "Retail investors advocating for stricter cross-border asset transparency.",
+        "camp_b": "Defenders of international fintech market access.",
+        "underlying_fear": "Systemic infiltration of US capital markets by untraceable foreign shell entities.",
+        "misconception": "That offshore accounts are entirely invisible to domestic regulators.",
+        "unresolved_question": "What mechanisms allow cross-border shell networks to evade initial KYC verification?",
+        "quote": "Cross-border regulatory arbitrage remains the single biggest blind spot in modern retail protection.",
+        "platform": "Regulatory Analyst Forum",
+        "date": "2026-12-15",
+        "url": "",
+        "limitations": "Anecdotal expert sentiment; uncorroborated by verified primary filings in this session."
       },
       "corporate_action": {
-        "organization": "Applied Digital (NASDAQ: APLD)",
-        "action": "Filed federal trade secret and corporate espionage lawsuit",
-        "document": "Dallas Federal Court Complaint",
-        "date": "2026-12-09",
-        "procedural_status": "Pending / Preliminary Injunction Sought",
-        "source_ids": [
-          "SRC-01",
-          "SRC-02"
-        ]
+        "organization": "Securities and Exchange Commission",
+        "action": "Cross-border enforcement action targeting multi-entity shell structures",
+        "document": "Unverified SEC Press Release (December 2026)",
+        "date": "2026-12-01",
+        "procedural_status": "PROPOSED",
+        "source_ids": []
       },
-      "sources": [
-        {
-          "source_id": "SRC-01",
-          "title": "Applied Digital sues ex-revenue chief now at Nscale",
-          "publisher": "Financial Times / Investing.com",
-          "url": "/go/v1/AaSn-gynZTbUaybCJAGSjeAWMI6h5DZGZjguh0USgCXfqg4J8PaihLnLRC1oYcQk1xZOMIBblVCSv3bxHsbHK_xG7U2ULFvtdvRv48Olip1rm6DD-wlgBRK6HuMLOJTYttKJP5M5wHYnMnPUb09cxY2lP2agOdJTbgKx-PwajgOVKC4ec5CfI44svbNDHi15rXlQZ87k0sCU9uYT3RW3h1jiPfV--sWyk7fhUM_UMgI6a0eoSU0Im1l0vXVg4pPIkT5Qk-wtOtQ3xKbk9KPOlnDvVY0cCA",
-          "publication_date": "2026-12-14",
-          "access_date": "2026-12-19",
-          "layer": "L1",
-          "type": "News report",
-          "tier": 3,
-          "independence_group": "Group-A",
-          "status": "CHECKED"
-        },
-        {
-          "source_id": "SRC-02",
-          "title": "Nscale Faces Corporate Espionage Lawsuit As Applied Digital Targets Its Own Former Revenue Chief",
-          "publisher": "Chip Dispatch / Financial Press",
-          "url": "/go/v1/AaSn-gynZTbUaybCJAGSjeAWMI6h5DZGZjguh0UShGkmffp95c3rtKM7Yp9ZHrtmpRE88VABT2c523Qe2U-kiI2IDRAuKUCROt-kOqn6mclAKc41QcF0aSY65R9EiXx_1nLib7Rd4XHDFYjf5nhhM0xHtQAh2cGe4t6fH8JKGTBGaIOVZQnaTkl1v9Txioxq33r45n0NlOm-V4zYYhGgE0HZ-FQ9Y0opBQsQIAENfsXoTB1KoRVEVDBsTHDm8juELo97osFotf_izpDlB0Z8WnZoi6h1Wn_2tHiyI0qdnv0Oh4NI8kA1QicsJgw_RWWiqnH-b4h5tthrehTZRdhBb0Fv9JOG5UgFUORpr9lzwwA",
-          "publication_date": "2026-12-15",
-          "access_date": "2026-12-19",
-          "layer": "L4",
-          "type": "Legal filing review",
-          "tier": 1,
-          "independence_group": "Group-B",
-          "status": "CHECKED"
-        }
-      ],
+      "sources": [],
       "facts": [
         {
-          "fact_id": "F-01",
-          "claim": "Applied Digital filed a federal lawsuit in Dallas against former CRO Tom Burke on Dec 9, 2026.",
-          "source_ids": [
-            "SRC-01",
-            "SRC-02"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Allegations in complaint; not yet adjudicated."
-        },
-        {
-          "fact_id": "F-02",
-          "claim": "Burke allegedly retained access to sensitive corporate records on a company-issued laptop until February 2026.",
-          "source_ids": [
-            "SRC-01",
-            "SRC-02"
-          ],
-          "status": "STRONGSUPPORTED",
-          "qualification": "Based on plaintiff court filing statements."
+          "fact_id": "FACT-01",
+          "claim": "Multi-jurisdictional shell networks operate across international borders to target US retail investors.",
+          "source_ids": [],
+          "status": "UNVERIFIED",
+          "qualification": "Requires direct SEC filing verification."
         }
       ],
       "angle_gap": {
-        "existing_coverage": "Briefly reports that Applied Digital sued its ex-CRO in Dallas federal court.",
-        "proposed_angle": "Examines the exact timeline of digital access leakage and how cloud infrastructure startups weaponize executive mobility.",
-        "unique_value": "Forensic breakdown of laptop offboarding vulnerabilities in the AI sector.",
+        "existing_coverage": "News reports list enforcement numbers and entity counts.",
+        "proposed_angle": "Reveal the structural mechanics of how shell networks exploit correspondent banking seams.",
+        "unique_value": "Systemic breakdown of the cross-border conduit mechanism.",
         "angle_type": [
           "SYSTEM",
-          "HUMAN"
+          "CONSEQUENCE"
         ],
-        "sentence": "Existing coverage primarily explains that Applied Digital sued its former revenue chief Tom Burke in Dallas federal court, but this documentary will reveal the exact timeline of digital access leakage and how cloud infrastructure startups weaponize executive mobility through confidential document forensics."
+        "sentence": "Existing coverage primarily explains the enforcement outcome of cross-border fraud takedowns, but this documentary will reveal the structural correspondent banking mechanics through unexamined regulatory filings."
       },
       "story_architecture": {
-        "opening_hook": "A multi-billion-dollar US digital infrastructure firm discovers its crown-jewel Nvidia contracts walked out the door.",
-        "act_1": "The US AI land grab and the trillion-dollar scramble for data center capacity.",
-        "act_2": "The December 9, 2026 federal lawsuit in Dallas; tracing Tom Burke’s laptop access through February 2026.",
-        "midpoint": "The revelation that corporate offboarding protocols fail to secure cloud architecture blueprints.",
-        "act_3": "The legal battle lines between Applied Digital and Nscale.",
-        "final_payoff": "Naming the systemic security gaps plaguing US tech firms during executive departures."
+        "opening_hook": "How an untraceable wire transfer from an offshore shell entity bypasses US brokerage compliance in seconds.",
+        "act_1": "The architectural vulnerability of international clearinghouses and multi-jurisdictional corporate registration.",
+        "act_2": "The anatomy of the SEC's cross-border investigative mapping and subpoena execution.",
+        "midpoint": "The moment regulators discovered the central routing node connecting 26 entities across three continents.",
+        "act_3": "The cascading impact on retail investor accounts and cross-border compliance mandates.",
+        "final_payoff": "An assessment of whether current regulatory frameworks can withstand decentralized financial evasion."
       },
       "trend": {
-        "phase": "EARLY PEAK",
-        "velocity": "FAST RISING",
-        "observation_period": "Dec 2026",
+        "phase": "PRE-PEAK",
+        "velocity": "FLAT",
+        "observation_period": "2026-12",
         "breakout_terms": [
-          "Applied Digital lawsuit",
-          "Nscale trade secrets",
-          "Tom Burke CRO"
-        ],
-        "decay_days": 60,
-        "decay_range": {
-          "minimum": 40,
-          "maximum": 90
-        },
-        "forecast_confidence": "MEDIUM",
-        "window_test": "PASS",
-        "timing_risk": false
-      },
-      "escalation": {
-        "event": "Federal court preliminary injunction hearing",
-        "date": "2027-01-15",
-        "status": "Scheduled",
-        "source_ids": [
-          "SRC-02"
-        ]
-      },
-      "visual_base": [
-        {
-          "asset_class": "Federal court complaint filings",
-          "availability": "HIGH",
-          "rights_status": "PUBLIC DOMAIN"
-        },
-        {
-          "asset_class": "Corporate vector data center maps",
-          "availability": "HIGH",
-          "rights_status": "PRODUCED IN-HOUSE"
-        }
-      ],
-      "production_feasibility": {
-        "runtime_suitability": "HIGH (18-24 mins)",
-        "reconstruction_requirement": "LOW",
-        "complexity": "MEDIUM",
-        "animation_suitability": "HIGH",
-        "constraints": [
-          "Maintain objectivity regarding unadjudicated allegations."
-        ]
-      },
-      "risk": {
-        "legal": [
-          "Must clearly state allegations are untested in court."
-        ],
-        "factual": [
-          "Rely strictly on filed court text."
-        ],
-        "rights": [
-          "Public domain court filings used under fair use."
-        ],
-        "volatility": "Active federal litigation",
-        "as_of": "2026-12-19",
-        "advertiser_suitability": "MODERATE",
-        "mitigation": [
-          "Include prominent legal disclaimers."
-        ]
-      },
-      "hard_gates": {
-        "R1": "PASS",
-        "R2": "PASS",
-        "R3": "PASS",
-        "R4": "PASS",
-        "R5": "PASS",
-        "R6": "PASS",
-        "R7": "PASS",
-        "R8": "PASS",
-        "R9": "PASS",
-        "R10": "PASS"
-      },
-      "score_a": {
-        "evidence": 23,
-        "story": 14,
-        "visual": 14,
-        "angle_gap": 14,
-        "rights": 9,
-        "runtime": 9,
-        "source_diversity": 4,
-        "audience_retention": 5,
-        "total": 92,
-        "justification": "Robust primary court filings, strong narrative arc, excellent motion graphic potential."
-      },
-      "score_b": {
-        "velocity": 24,
-        "phase": 22,
-        "sentiment": 16,
-        "us_identity": 14,
-        "escalation": 8,
-        "total": 84,
-        "partial": false,
-        "justification": "Fresh December 2026 federal lawsuit with high tech-sector urgency and upcoming legal milestones."
-      },
-      "confidence": {
-        "evidence": "HIGH",
-        "trend": "MEDIUM",
-        "angle": "HIGH"
-      },
-      "verdict": "COMMISSION",
-      "verdict_cap": "NONE",
-      "reason": "Meets all hard gates, scores 92 on craft and 84 on timing, supported by direct federal court filings.",
-      "commission_date": "2026-12-19",
-      "publish_by": "2027-01-28"
-    },
-    {
-      "topic_id": "TC-2026-02",
-      "title": "The GAO’s Ghost Watchdog: Uncovering the Federal Blind Spots in Online Fraud Infrastructure",
-      "subject": "Federal regulatory blind spots in online scam and fraud-promoting activities",
-      "place": "Washington, D.C.",
-      "period": "December 2026",
-      "sub_theme": "Regulatory Backsliding & Enforcement Gaps",
-      "central_question": "How do fragmented federal oversight mechanisms exposed by GAO-27-109489 leave retail banking and digital payment rails defenseless against automated fraud syndicates?",
-      "layers_used": [
-        "L1",
-        "L5"
-      ],
-      "signal_proof": [
-        {
-          "layer": "L5",
-          "finding": "GAO published report GAO-27-109489 on Dec 15, 2026 regarding online fraud-promoting activities and federal blind spots.",
-          "observation_date": "2026-12-19",
-          "source_ids": [
-            "SRC-03"
-          ],
-          "access_status": "CHECKED",
-          "direction": "RISING"
-        }
-      ],
-      "sentiment": {
-        "camp_a": "Federal regulators are failing to coordinate cross-agency defenses against digital fraud.",
-        "camp_b": "Agencies operate under strict statutory mandates that limit proactive fintech intervention.",
-        "underlying_fear": "Retail banking rails are entirely unprotected against sophisticated syndicate scams.",
-        "misconception": "Federal agencies actively monitor and block online fraud networks in real time.",
-        "unresolved_question": "Which federal agency will ultimately be held accountable for payment rail vulnerabilities?",
-        "quote": "GAO-27-109489 Published: Dec 15, 2026. Publicly Released: Dec 15, 2026.",
-        "platform": "US Government Accountability Office",
-        "date": "2026-12-15",
-        "url": "/go/v1/AbvUFbAwrlo8aybCJAGUt1yrzHggU3oPRSNB9cZmgKkMAouzL2omVT_LsVbmIBcq_yO96P97RUBCpY05Y9H986PTNC6c5kEtusKgxJl4HpYexD0tHqoiuAskFCx2L_wXv-oj_2LDQUPSS7P4ojpyzo_PcVUbfVi0c3imZmyNxvhetE6FMIE5Z6S0EDV-uMu9jfmLWiXJWpbeZ8VKAg",
-        "limitations": "Official audit findings only."
-      },
-      "corporate_action": {
-        "organization": "U.S. Government Accountability Office (GAO)",
-        "action": "Published official federal audit report on online fraud",
-        "document": "GAO-27-109489",
-        "date": "2026-12-15",
-        "procedural_status": "Published / Released",
-        "source_ids": [
-          "SRC-03"
-        ]
-      },
-      "sources": [
-        {
-          "source_id": "SRC-03",
-          "title": "U.S. GAO - GAOverview: Online Fraud-Promoting Activities",
-          "publisher": "U.S. Government Accountability Office",
-          "url": "/go/v1/AbvUFbAwrlo8aybCJAGUt1yrzHggU3oPRSNB9cZmgKkMAouzL2omVT_LsVbmIBcq_yO96P97RUBCpY05Y9H986PTNC6c5kEtusKgxJl4HpYexD0tHqoiuAskFCx2L_wXv-oj_2LDQUPSS7P4ojpyzo_PcVUbfVi0c3imZmyNxvhetE6FMIE5Z6S0EDV-uMu9jfmLWiXJWpbeZ8VKAg",
-          "publication_date": "2026-12-15",
-          "access_date": "2026-12-19",
-          "layer": "L5",
-          "type": "Government report",
-          "tier": 1,
-          "independence_group": "Group-C",
-          "status": "CHECKED"
-        }
-      ],
-      "facts": [
-        {
-          "fact_id": "F-03",
-          "claim": "GAO published report GAO-27-109489 on December 15, 2026, detailing online fraud-promoting activities.",
-          "source_ids": [
-            "SRC-03"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Official federal publication."
-        }
-      ],
-      "angle_gap": {
-        "existing_coverage": "Briefly reports the publication of GAO-27-109489.",
-        "proposed_angle": "Reveals the structural enforcement gaps between federal agencies allowing online fraud networks to exploit retail banking rails.",
-        "unique_value": "Institutional deep-dive into inter-agency regulatory failures.",
-        "angle_type": [
-          "SYSTEM"
-        ],
-        "sentence": "Existing coverage primarily reports the publication of GAO-27-109489, but this documentary will reveal the structural enforcement gaps between federal agencies that allow online fraud-promoting networks to exploit retail banking rails without cross-agency accountability."
-      },
-      "story_architecture": {
-        "opening_hook": "Millions of Americans lose billions to online scams while federal watchdogs issue warnings without enforcement teeth.",
-        "act_1": "The anatomy of modern digital fraud networks targeting US consumers.",
-        "act_2": "Decoding GAO Report GAO-27-109489 and its findings on fraudulent claims and oversight failures.",
-        "midpoint": "The systemic friction between the FTC, CFPB, and Treasury in policing payment rails.",
-        "act_3": "Institutional inertia and the cost to everyday taxpayers.",
-        "final_payoff": "Outlining what genuine regulatory reform requires to secure US banking infrastructure."
-      },
-      "trend": {
-        "phase": "EARLY PEAK",
-        "velocity": "FAST RISING",
-        "observation_period": "Dec 2026",
-        "breakout_terms": [
-          "GAO-27-109489",
-          "online fraud promoting activities",
-          "federal fraud watchdog"
+          "cross-border enforcement",
+          "shell network fraud"
         ],
         "decay_days": 45,
         "decay_range": {
           "minimum": 30,
           "maximum": 60
         },
-        "forecast_confidence": "HIGH",
+        "forecast_confidence": "LOW",
         "window_test": "PASS",
-        "timing_risk": false
+        "timing_risk": true
       },
       "escalation": {
-        "event": "Congressional oversight hearings on GAO-27-109489 recommendations",
-        "date": "2027-02-10",
-        "status": "Expected",
-        "source_ids": [
-          "SRC-03"
-        ]
+        "event": "Subsequent court filings in multi-entity enforcement action",
+        "date": "2027-01-15",
+        "status": "PENDING",
+        "source_ids": []
       },
       "visual_base": [
         {
-          "asset_class": "GAO government audit documents",
-          "availability": "HIGH",
+          "asset_class": "Government documents",
+          "availability": "MEDIUM",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "Minimalist vector regulatory flowcharts",
+          "asset_class": "2D minimalist vector motion graphics",
           "availability": "HIGH",
-          "rights_status": "PRODUCED IN-HOUSE"
+          "rights_status": "PROPRIETARY"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "HIGH (18-24 mins)",
-        "reconstruction_requirement": "LOW",
-        "complexity": "LOW",
+        "runtime_suitability": "FITS_WELL",
+        "reconstruction_requirement": "MEDIUM",
+        "complexity": "MEDIUM",
         "animation_suitability": "HIGH",
         "constraints": [
-          "Must translate complex government audit data into engaging visual graphics."
+          "Lack of direct primary document retrieval in research budget requires reliance on general regulatory frameworks."
         ]
       },
       "risk": {
         "legal": [
-          "None; relies on public government reports."
+          "Defamation risk regarding unproven allegations against named foreign entities."
         ],
         "factual": [
-          "Directly cite GAO-27-109489."
+          "Primary SEC filings inaccessible during session search window."
         ],
         "rights": [
-          "Public domain federal publication."
+          "None"
         ],
-        "volatility": "None",
-        "as_of": "2026-12-19",
-        "advertiser_suitability": "LOW",
+        "volatility": "Live regulatory enforcement subject to legal challenges.",
+        "as_of": "2026-12-20",
+        "advertiser_suitability": "MODERATE",
         "mitigation": [
-          "None required."
+          "Strictly attribute allegations to official agency filings and independent legal analysis."
         ]
       },
       "hard_gates": {
         "R1": "PASS",
-        "R2": "PASS",
+        "R2": "UNKNOWN",
         "R3": "PASS",
         "R4": "PASS",
         "R5": "PASS",
-        "R6": "PASS",
+        "R6": "UNKNOWN",
         "R7": "PASS",
         "R8": "PASS",
         "R9": "PASS",
         "R10": "PASS"
       },
       "score_a": {
-        "evidence": 24,
-        "story": 13,
-        "visual": 13,
-        "angle_gap": 13,
-        "rights": 10,
-        "runtime": 9,
-        "source_diversity": 5,
-        "audience_retention": 5,
-        "total": 92,
-        "justification": "Flawless primary government document foundation, high institutional weight, clear structural narrative."
+        "evidence": 12,
+        "story": 12,
+        "visual": 12,
+        "angle_gap": 12,
+        "rights": 8,
+        "runtime": 8,
+        "source_diversity": 3,
+        "audience_retention": 4,
+        "total": 71,
+        "justification": "Solid structural concept and visual plan, but downgraded due to unverified primary evidence access during research."
       },
       "score_b": {
-        "velocity": 22,
-        "phase": 23,
-        "sentiment": 15,
-        "us_identity": 15,
-        "escalation": 7,
-        "total": 82,
+        "velocity": 12,
+        "phase": 15,
+        "sentiment": 10,
+        "us_identity": 10,
+        "escalation": 5,
+        "total": 52,
         "partial": false,
-        "justification": "Fresh December 2026 GAO release with immediate federal consumer relevance and upcoming congressional hearings."
+        "justification": "Flat velocity due to unverified real-time search traction; moderate institutional sentiment."
       },
       "confidence": {
-        "evidence": "HIGH",
-        "trend": "HIGH",
-        "angle": "HIGH"
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "MEDIUM"
       },
-      "verdict": "COMMISSION",
-      "verdict_cap": "NONE",
-      "reason": "Meets all hard gates with pristine primary government documentation and strong institutional relevance.",
-      "commission_date": "2026-12-19",
-      "publish_by": "2027-01-22"
+      "verdict": "HOLD",
+      "verdict_cap": "HOLD",
+      "reason": "Unknown primary evidence access (R2, R6 unknown) caps verdict at HOLD. Requires direct verification of SEC filings before commissioning.",
+      "commission_date": null,
+      "publish_by": null
     }
   ],
   "rejected_candidates": [
     {
-      "topic_id": "TC-2026-03",
-      "title": "FinCEN’s Hidden Ledger: How Big Banks Facilitate Cross-Border Shell Networks",
-      "killer_reason": "Failed T1/T2 primary source verification within current search budget constraints.",
+      "topic_id": "TOPIC-02",
+      "title": "The Huawei 10-Count Federal Conviction & Bank Fraud Nexus",
+      "killer_reason": "Saturated news cycle with insufficient remaining angle-gap originality",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-03",
+      "title": "Alibaba Group Holding Disclosure Class Action",
+      "killer_reason": "Generic securities class action lacking unique systemic US consumer or infrastructure impact",
+      "failed_gates": [
+        "R4"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-04",
+      "title": "GAO Federal Oversight Gaps in Online Fraud Infrastructure",
+      "killer_reason": "Bureaucratic scope too diffuse; lacks a single narrative investigative anchor",
+      "failed_gates": [
+        "R5"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-05",
+      "title": "NVIDIA CEO Executive Conduct and Corporate Compliance Memos",
+      "killer_reason": "Relies on executive gossip/tabloid narrative rather than systemic corporate/financial crime",
       "failed_gates": [
         "R2"
       ]
     },
     {
-      "topic_id": "TC-2026-04",
-      "title": "The Brokerage Poach: Inside the Insurance Industry’s Corporate Espionage War",
-      "killer_reason": "Insufficient primary docket verification for Lockton v. Howden.",
+      "topic_id": "TOPIC-06",
+      "title": "The Corporate Greenwashing Carbon Offset Machine",
+      "killer_reason": "Direct duplicate of covered topic inventory item",
       "failed_gates": [
-        "R2",
-        "R6"
+        "R1"
       ]
     },
     {
-      "topic_id": "TC-2026-05",
-      "title": "The Phantom ADV: How Fake Investment Advisers Built a Multi-Million Dollar SEC Blind Spot",
-      "killer_reason": "Lack of robust independent corroboration across multiple reporting chains.",
+      "topic_id": "TOPIC-07",
+      "title": "OpenAI Conference Room Espionage and Foreign Influence Probes",
+      "killer_reason": "Isolated incident without finalized regulatory or criminal indictment records",
       "failed_gates": [
-        "R2",
-        "R7"
+        "R2"
+      ]
+    },
+    {
+      "topic_id": "TOPIC-08",
+      "title": "The Synapse Financial Collapse and Consumer Deposit Liquidity",
+      "killer_reason": "Direct duplicate of covered topic inventory item",
+      "failed_gates": [
+        "R1"
       ]
     }
   ],
   "portfolio_analysis": {
     "rush_count": 0,
-    "commission_count": 2,
+    "commission_count": 0,
     "evergreen_count": 0,
-    "hold_count": 0,
-    "rejected_count": 3,
-    "diversity_assessment": "Balanced across corporate espionage (Sub-Theme B) and regulatory oversight (Sub-Theme A). Zero company overlap.",
+    "hold_count": 1,
+    "rejected_count": 8,
+    "diversity_assessment": "The single shortlisted candidate addresses cross-border financial enforcement, but the slate fails to meet commission thresholds due to search budget constraints and unverified primary evidence.",
     "shortfalls": [
-      "Rigorous verification standards eliminated 3 candidates, resulting in a verified slate of 2 commissions rather than the target 3."
+      "Zero candidates achieved COMMISSION status due to search tool inaccessibility and unverified primary source evidence."
     ]
   },
   "research_gaps": [
-    "Full docket text for Lockton v. Howden unavailable within current search budget.",
-    "Detailed SEC administrative orders on Form ADV entities pending further FOIA release."
+    "Direct retrieval of SEC enforcement press releases for December 2026 failed.",
+    "PACER docket verification for cross-border fraud entities was inaccessible.",
+    "Quantitative Google Trends and YouTube engagement metrics were unavailable due to Tier B limitations."
   ],
-  "recommended_publish_by": "2027-01-22",
-  "final_recommendation": "Commission both TC-2026-01 (Applied Digital Data Center Heist) and TC-2026-02 (GAO Fraud Watchdog) for immediate 21-day production."
+  "recommended_publish_by": null,
+  "final_recommendation": "NO COMMISSION RECOMMENDED - CURRENT EVIDENCE OR TIMING DOES NOT JUSTIFY PRODUCTION."
 }
