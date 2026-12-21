@@ -1,7 +1,7 @@
 {
   "stage": 3,
   "version": "7.2",
-  "generated_at_et": "2026-12-20T12:52:50.960014-05:00",
+  "generated_at_et": "2026-12-21T16:47:07.510094-05:00",
   "topic_id": "TC-2026-01",
   "topic_title": "The Data Center Heist: Applied Digital, Nscale, and the Battle for AI Infrastructure Espionage",
   "stage2_verdict": "RESEARCH APPROVED",
@@ -10,7 +10,7 @@
   "target_duration": "18-24 minutes",
   "estimated_scenes": 28,
   "batches_completed": 3,
-  "production_markdown_file": "output/stage3/production_TC-2026-01_2026-12-20_12-52-ET.md",
+  "production_markdown_file": "output/stage3/production_TC-2026-01_2026-12-21_16-47-ET.md",
   "models_used": [
     "gemini-3.5-flash-lite",
     "gemini-3.5-flash-lite",
