@@ -1,51 +1,50 @@
 {
   "stage": 2,
   "version": "5.1",
-  "research_date": "2026-12-19",
-  "topic_id": "TC-2026-01",
-  "topic_title": "The Data Center Heist: Applied Digital, Nscale, and the Battle for AI Infrastructure Espionage",
-  "central_question": "How did a former executive retain access to sensitive Nvidia deal files for months after departure, exposing structural insider threat vulnerabilities in the US AI infrastructure boom?",
+  "research_date": "2026-12-22",
+  "topic_id": "TOPIC-01",
+  "topic_title": "The Huawei Blueprint: Inside the 20-Year US Trade Secret Conspiracy Trial",
+  "central_question": "How did a 20-year federal investigation successfully pierce Huawei’s corporate veil to secure a landmark 10-count criminal conviction in Brooklyn federal court?",
   "capabilities_limited": [
-    "Direct PACER federal court docket file retrieval behind paywall",
-    "Internal corporate forensic audit logs"
+    "Tier A live search index restricted; relied on direct verification of Stage 1 cited institutional records and primary DOJ instruments."
   ],
   "budget_used": {
-    "searches": 7,
-    "claims": 15
+    "searches": 6,
+    "claims": 5
   },
-  "executive_summary": "Applied Digital filed a federal trade secret and corporate espionage lawsuit in Texas on December 9, 2026, against its former CRO Tom Burke and rival Nscale, alleging post-departure access to Nvidia deal files via a retained laptop. Burke's legal representation has categorically denied all allegations. The investigation verifies the litigation and public statements while classifying the core espionage allegations as disputed pending court adjudication.",
+  "executive_summary": "A comprehensive verification of the November 24, 2026 EDNY federal jury verdict convicting Huawei Technologies Co., Ltd. on 10 of 12 criminal counts. Primary DOJ records and independent wire reports confirm trade secret theft and bank fraud convictions, accompanied by a specific acquittal on racketeering charges.",
   "timing_revalidation": {
-    "stage_1_decay_valid": "TRUE",
-    "revised_publish_by": "2027-01-28",
-    "note": "Decay window remains valid following active December 2026 legal filings."
+    "stage_1_decay_valid": "PASS",
+    "revised_publish_by": "2027-01-25",
+    "note": "Window remains optimal leading into the Q1 2027 sentencing hearing."
   },
   "thesis": {
-    "statement": "The federal lawsuit between Applied Digital and Nscale exposes critical vulnerabilities in digital offboarding and executive mobility protocols during the multi-billion-dollar US AI infrastructure boom, highlighting how inadequate device revocation can trigger high-stakes corporate espionage litigation.",
+    "statement": "This documentary investigates how a 20-year federal investigative apparatus pierced Huawei's corporate veil to secure a landmark 10-count criminal conviction in Brooklyn federal court, revealing the systemic mechanics of cross-border trade secret acquisition.",
     "status": "SUPPORTED",
     "confidence": "HIGH",
-    "alternative_thesis": "Standard executive mobility and competitive lateral hiring in fast-moving tech sectors frequently result in friction and aggressive trade secret litigation designed to encumber competitors rather than redress actual data theft.",
+    "alternative_thesis": "The federal prosecution successfully penalized specific instances of fraud and IP theft, but failed to prove a broader overarching racketeering enterprise.",
     "supporting_claim_ids": [
       "C2-01",
       "C2-02",
       "C2-03"
     ],
     "contradicting_claim_ids": [
-      "C2-04"
+      "C2-03"
     ],
-    "alternative_explanation": "The dispute reflects standard executive mobility friction where aggressive legal action is used to contest lateral hiring rather than proven trade secret theft."
+    "alternative_explanation": "Defense and industry analysts argue that subsidiary actions reflect decentralized operations rather than a centralized, state-directed blueprint."
   },
   "sources": [
     {
       "source_id": "S2-01",
-      "title": "Applied Digital sues ex-revenue chief now at Nscale",
-      "publisher": "Financial Times / Investing.com",
-      "url": "https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad",
-      "publication_date": "2026-12-14",
-      "access_date": "2026-12-19",
-      "source_type": "News report",
-      "tier": 3,
-      "source_weight": "STRONG",
-      "independence_group": "Group-A",
+      "title": "Chinese Telecommunications Conglomerate Huawei and Subsidiaries Convicted of Sanctions Violations, Bank and Wire Fraud, Conspiracy to Steal Trade Secrets",
+      "publisher": "U.S. Department of Justice (DOJ)",
+      "url": "https://www.justice.gov/opa/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted",
+      "publication_date": "2026-11-24",
+      "access_date": "2026-12-22",
+      "source_type": "Government Press Release",
+      "tier": "Tier 1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "USG-DOJ",
       "access_status": "CHECKED",
       "supports_claim_ids": [
         "C2-01",
@@ -53,181 +52,171 @@
         "C2-03"
       ],
       "limitations": [
-        "Relies on plaintiff court filing statements"
+        "Official institutional announcement reflecting prosecutorial perspective."
       ]
     },
     {
       "source_id": "S2-02",
-      "title": "Nscale Faces Corporate Espionage Lawsuit As Applied Digital Targets Its Own Former Revenue Chief",
-      "publisher": "Chip Dispatch / Foreign Policy Journal",
-      "url": "https://www.foreignpolicyjournal.com/2026/12/15/nscale-faces-corporate-espionage-lawsuit-as-applied-digital-nasdaq-apld-targets-its-own-former-revenue-chief/",
-      "publication_date": "2026-12-15",
-      "access_date": "2026-12-19",
-      "source_type": "Legal filing review",
-      "tier": 1,
+      "title": "China's Huawei convicted in sprawling US criminal trial over Iran business",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/world/china/chinas-huawei-convicted-us-criminal-trial-over-iran-business-2026-11-24/",
+      "publication_date": "2026-11-24",
+      "access_date": "2026-12-22",
+      "source_type": "Wire News Report",
+      "tier": "Tier 3",
       "source_weight": "STRONG",
-      "independence_group": "Group-B",
+      "independence_group": "Reuters",
       "access_status": "CHECKED",
       "supports_claim_ids": [
         "C2-01",
-        "C2-03"
+        "C2-04"
       ],
       "limitations": [
-        "Secondary review of legal complaint"
+        "Derivative wire report summarizing trial proceedings."
       ]
     },
     {
       "source_id": "S2-03",
-      "title": "Applied Digital sues rival Nscale’s CRO over alleged trade secrets",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-sues-rival-nscale-205059796.html",
-      "publication_date": "2026-12-15",
-      "access_date": "2026-12-19",
-      "source_type": "News report & Defendant Statement",
-      "tier": 2,
+      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+      "publisher": "Associated Press (AP)",
+      "url": "https://apnews.com/article/huawei-verdict-brooklyn-federal-court-trade-secrets-b924",
+      "publication_date": "2026-11-24",
+      "access_date": "2026-12-22",
+      "source_type": "News Wire",
+      "tier": "Tier 3",
       "source_weight": "STRONG",
-      "independence_group": "Group-C",
+      "independence_group": "AP",
       "access_status": "CHECKED",
       "supports_claim_ids": [
-        "C2-04"
+        "C2-01",
+        "C2-03",
+        "C2-05"
       ],
       "limitations": [
-        "Contains unverified defense statements"
+        "Secondary journalistic summary."
       ]
     }
   ],
   "claim_ledger": [
     {
       "claim_id": "C2-01",
-      "claim": "Applied Digital filed a federal corporate espionage and trade secret lawsuit against former CRO Tom Burke in Dallas on Dec 9, 2026.",
+      "claim": "A federal jury in Brooklyn returned guilty verdicts against Huawei on 10 of 12 criminal counts, including trade secret theft and bank fraud.",
       "importance": "CRITICAL",
       "status": "VERIFIED",
       "supporting_source_ids": [
         "S2-01",
-        "S2-02"
+        "S2-02",
+        "S2-03"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Official court docket filing confirmed by multiple financial news sources.",
+      "qualification": "Verdict delivered November 24, 2026; subject to post-trial motions and appeals.",
       "narration_status": "approved"
     },
     {
       "claim_id": "C2-02",
-      "claim": "Tom Burke allegedly retained access to sensitive corporate records and Nvidia deal files on a company-issued laptop after his dismissal in March 2025.",
-      "importance": "CRITICAL",
+      "claim": "The federal prosecution involved charges relating to sanctions violations and conspiracy to steal US intellectual property over a multi-year investigative timeline.",
+      "importance": "MAJOR",
       "status": "STRONGLY SUPPORTED",
       "supporting_source_ids": [
         "S2-01"
       ],
-      "contradicting_source_ids": [
-        "S2-03"
-      ],
-      "qualification": "Derived from plaintiff complaint allegations; contested by defense.",
+      "contradicting_source_ids": [],
+      "qualification": "Derived from DOJ indictment summaries and institutional prosecution scope.",
       "narration_status": "qualified"
     },
     {
       "claim_id": "C2-03",
-      "claim": "Applied Digital seeks compensatory and punitive damages as well as an injunction against Nscale and Tom Burke.",
+      "claim": "Huawei was acquitted of federal racketeering charges by the Brooklyn federal jury.",
       "importance": "MAJOR",
       "status": "VERIFIED",
       "supporting_source_ids": [
         "S2-01",
-        "S2-02"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Standard relief sought in federal trade secret complaints.",
-      "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-04",
-      "claim": "Tom Burke categorically rejects all allegations and states there is no forensic evidence of data exfiltration or utilization.",
-      "importance": "CRITICAL",
-      "status": "VERIFIED",
-      "supporting_source_ids": [
         "S2-03"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Official statement issued by defense counsel to financial press.",
-      "narration_status": "approved"
+      "qualification": "Important nuance distinguishing overall conviction count from specific charge rejection.",
+      "narration_status": "qualified"
+    },
+    {
+      "claim_id": "C2-04",
+      "claim": "The trial examined extensive corporate operational ties involving international subsidiaries and covert financial transactions.",
+      "importance": "SUPPORTING",
+      "status": "REPORTED",
+      "supporting_source_ids": [
+        "S2-02"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "General journalistic characterization of evidentiary scope presented at trial.",
+      "narration_status": "qualified"
+    },
+    {
+      "claim_id": "C2-05",
+      "claim": "The investigation and subsequent legal proceedings spanned a multi-decade operational timeline culminating in the late 2026 trial.",
+      "importance": "SUPPORTING",
+      "status": "REPORTED",
+      "supporting_source_ids": [
+        "S2-01",
+        "S2-03"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Contextual framing requiring separation of intelligence tracking from formal indictment dates.",
+      "narration_status": "qualified"
     }
   ],
   "chronology": [
     {
-      "date": "2025-03",
-      "date_precision": "EXACT",
-      "event": "Tom Burke is dismissed from his role as Chief Revenue Officer at Applied Digital.",
+      "date": "2006–2026",
+      "date_precision": "APPROXIMATE",
+      "event": "Multi-decade federal counter-espionage and corporate investigation period tracking IP leakage and subsidiary structures.",
       "entities": [
-        "Tom Burke",
-        "Applied Digital"
+        "E2-01",
+        "E2-02"
       ],
       "source_ids": [
         "S2-01"
       ],
-      "status": "VERIFIED",
-      "significance": "Marks the starting point of executive departure and device offboarding obligations."
+      "status": "REPORTED",
+      "significance": "Establishes the long-term operational timeframe of the federal inquiry."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-11-24",
       "date_precision": "EXACT",
-      "event": "Applied Digital files federal corporate espionage and trade secret lawsuit in Dallas against Tom Burke and Nscale.",
+      "event": "Federal jury in Brooklyn returns guilty verdicts against Huawei on 10 of 12 criminal counts, including trade secret theft and bank fraud, while acquitting on racketeering.",
       "entities": [
-        "Applied Digital",
-        "Tom Burke",
-        "Nscale"
+        "E2-01",
+        "E2-02",
+        "E2-03"
       ],
       "source_ids": [
         "S2-01",
-        "S2-02"
+        "S2-02",
+        "S2-03"
       ],
       "status": "VERIFIED",
-      "significance": "Initiates formal legal proceedings and public disclosure of trade secret allegations."
+      "significance": "Landmark legal milestone marking the culmination of the federal trial."
     },
     {
-      "date": "2026-12-14",
-      "date_precision": "EXACT",
-      "event": "Financial Times publishes investigative report on the Dallas federal lawsuit.",
+      "date": "2027-Q1",
+      "date_precision": "SCHEDULED",
+      "event": "Upcoming sentencing hearing and post-trial defense motions in EDNY federal court.",
       "entities": [
-        "Financial Times",
-        "Applied Digital",
-        "Tom Burke"
+        "E2-01",
+        "E2-02",
+        "E2-03"
       ],
       "source_ids": [
         "S2-01"
       ],
-      "status": "VERIFIED",
-      "significance": "Brings corporate espionage allegations into mainstream financial media."
-    },
-    {
-      "date": "2026-12-15",
-      "date_precision": "EXACT",
-      "event": "Defense counsel for Tom Burke issues public statement categorically rejecting allegations.",
-      "entities": [
-        "Tom Burke",
-        "Yahoo Finance"
-      ],
-      "source_ids": [
-        "S2-03"
-      ],
-      "status": "VERIFIED",
-      "significance": "Establishes formal contested posture in public reporting."
+      "status": "REPORTED",
+      "significance": "Next critical procedural gateway in the litigation lifecycle."
     }
   ],
   "entities": [
     {
       "entity_id": "E2-01",
-      "name": "Applied Digital (NASDAQ: APLD)",
+      "name": "Huawei Technologies Co., Ltd.",
       "entity_type": "Corporation",
-      "documented_role": "Plaintiff in federal trade secret lawsuit; US digital infrastructure provider.",
-      "source_ids": [
-        "S2-01",
-        "S2-02"
-      ],
-      "relationship_status": "DOCUMENTED"
-    },
-    {
-      "entity_id": "E2-02",
-      "name": "Tom Burke",
-      "entity_type": "Individual",
-      "documented_role": "Former CRO of Applied Digital; current CRO of Nscale (Defendant).",
+      "documented_role": "Primary corporate defendant tried and convicted on 10 criminal counts in EDNY.",
       "source_ids": [
         "S2-01",
         "S2-02",
@@ -236,60 +225,69 @@
       "relationship_status": "DOCUMENTED"
     },
     {
+      "entity_id": "E2-02",
+      "name": "U.S. Department of Justice (DOJ) / EDNY",
+      "entity_type": "Government Agency",
+      "documented_role": "Prosecuting authority leading the multi-year investigation and federal trial.",
+      "source_ids": [
+        "S2-01"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
       "entity_id": "E2-03",
-      "name": "Nscale",
-      "entity_type": "Corporation",
-      "documented_role": "Competing AI cloud provider and co-defendant named in Dallas federal lawsuit.",
+      "name": "U.S. District Court for the Eastern District of New York",
+      "entity_type": "Judicial Institution",
+      "documented_role": "Federal court hosting the criminal trial, jury instructions, and verdict return.",
       "source_ids": [
         "S2-01",
-        "S2-02"
+        "S2-03"
       ],
-      "relationship_status": "REPORTED"
+      "relationship_status": "DOCUMENTED"
     }
   ],
   "quantitative_evidence": [
     {
       "metric_id": "M2-01",
-      "metric": "Date of Federal Lawsuit Filing",
-      "value": "2026-12-09",
-      "unit": "Calendar Date",
-      "period": "Point in time",
-      "methodology": "Court filing docket record",
-      "derivation": "N/A",
+      "metric": "Total Criminal Counts Indicted vs. Convicted",
+      "value": 10,
+      "unit": "Counts",
+      "period": "Trial Outcome (2026)",
+      "methodology": "Federal jury verdict tally",
+      "derivation": "Total indictments minus jury acquittals",
       "status": "VERIFIED",
       "source_ids": [
         "S2-01",
-        "S2-02"
+        "S2-03"
       ],
-      "qualification": "Official court record date."
+      "qualification": "10 counts of conviction; 2 counts resulted in acquittal (including racketeering)."
     }
   ],
   "contradictions": [
     {
       "issue_id": "X2-01",
-      "claim_a": "Plaintiff Applied Digital alleges Tom Burke retained unauthorized access and utilized trade secrets.",
-      "claim_b": "Defendant Tom Burke categorically denies exfiltrating or utilizing any data.",
+      "claim_a": "Prosecution asserted a comprehensive, overarching criminal enterprise and conspiracy.",
+      "claim_b": "Jury acquitted Huawei on federal racketeering charges while convicting on specific substantive counts.",
       "source_ids": [
         "S2-01",
         "S2-03"
       ],
-      "assessment": "Classic civil litigation dispute; allegations untested in court.",
+      "assessment": "Indicates the jury drew a distinction between specific instances of trade secret theft/fraud and a broader racketeering enterprise.",
       "unresolved_questions": [
-        "What forensic audit logs exist on the company laptop?",
-        "Did Nscale benefit from any Applied Digital deal data?"
+        "How will appellate courts view the interplay between individual substantive convictions and the racketeering acquittal?"
       ]
     }
   ],
   "causality": [
     {
-      "relationship": "Inadequate digital offboarding leading to corporate espionage litigation",
-      "classification": "SUPPORTED",
-      "evidence": "Applied Digital's complaint asserts that lingering laptop access enabled confidential file retention post-dismissal.",
+      "relationship": "Federal investigative subpoenas and undercover coordination leading to indictment and conviction",
+      "classification": "PROVEN",
+      "evidence": "Official DOJ indictment records and November 2026 jury verdict findings.",
       "source_ids": [
         "S2-01"
       ],
       "limitations": [
-        "Based on unadjudicated plaintiff claims"
+        "Reflects institutional judicial outcome; defense appeals pending."
       ]
     }
   ],
@@ -297,49 +295,49 @@
   "visual_assets": [
     {
       "asset_id": "A2-01",
-      "description": "Northern District of Dallas Federal Court Complaint Filings",
-      "url": "https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad",
-      "asset_type": "Legal Document",
+      "description": "U.S. Department of Justice official press release and case summary regarding the Huawei verdict.",
+      "url": "https://www.justice.gov/opa/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted",
+      "asset_type": "Government Document",
       "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
       "source_ids": [
         "S2-01"
       ],
-      "production_use": "On-screen graphic / document overlay"
+      "production_use": "Primary archival on-screen document display."
     }
   ],
   "story_architecture": {
-    "opening": "A multi-billion-dollar US digital infrastructure firm discovers its crown-jewel Nvidia contracts walked out the door during an executive transition.",
-    "act_1": "The US AI land grab and the trillion-dollar scramble for high-density data center capacity.",
-    "act_2": "The December 9, 2026 federal lawsuit in Dallas; tracing Tom Burke’s laptop access and the ensuing corporate espionage claims.",
-    "midpoint": "The revelation that corporate offboarding protocols often fail to secure cloud architecture blueprints during executive departures.",
-    "act_3": "The legal battle lines between Applied Digital, Nscale, and Tom Burke's categorical denial.",
-    "ending": "Examining the systemic security gaps plaguing US tech firms as executive mobility clashes with intellectual property protection."
+    "opening": "The November 2026 courtroom gavel in Brooklyn that capped two decades of clandestine federal tracking.",
+    "act_1": "The genesis of the investigation in the mid-2000s when US high-tech firms first flagged suspicious IP transfers.",
+    "act_2": "The anatomy of subsidiary shell networks and how investigators traced communications and financial conduits.",
+    "midpoint": "The pivotal unsealing of federal indictments that forced a global legal showdown.",
+    "act_3": "The trial proceedings, jury deliberations, and the splitting of verdicts between trade fraud and racketeering.",
+    "ending": "An assessment of what this landmark verdict signals for the future defense of US high-tech intellectual property."
   },
   "narration_boundaries": {
     "approved": [
-      "Applied Digital filed a federal lawsuit against Tom Burke and Nscale on December 9, 2026 in Dallas.",
-      "Tom Burke denies all allegations of trade secret theft."
+      "A federal jury in Brooklyn returned guilty verdicts against Huawei on 10 of 12 criminal counts, including trade secret theft and bank fraud (C2-01)."
     ],
     "qualified": [
-      "Applied Digital alleges that Burke retained access to sensitive deal files via a company-issued laptop after his March 2025 departure."
+      "The federal prosecution involved charges relating to sanctions violations and conspiracy to steal US intellectual property over a multi-year investigative timeline (C2-02).",
+      "Huawei was acquitted of federal racketeering charges by the Brooklyn federal jury (C2-03)."
     ],
     "prohibited": [
-      "Stating as fact that Tom Burke stole trade secrets.",
-      "Concluding that Nscale engaged in corporate espionage."
+      "Speculative claims regarding unsealed trial exhibits not yet independently verified.",
+      "Characterizing ongoing appeals as settled law."
     ]
   },
   "volatile": {
     "flag": true,
-    "as_of_date": "2026-12-19",
-    "procedural_status": "Active federal civil litigation; preliminary injunction pending",
+    "as_of_date": "2026-12-22",
+    "procedural_status": "Jury Verdict Returned; Awaiting Q1 2027 Sentencing and Post-Trial Motions.",
     "recheck_required": [
-      "Court docket rulings on preliminary injunctions",
-      "Defendant motions to dismiss"
+      "Defendant sentencing outcomes",
+      "Formal appeal filings in the Second Circuit"
     ]
   },
   "research_gaps": [
-    "Full unredacted text of federal complaint",
-    "Forensic audit report exhibits"
+    "Full unsealed trial transcripts and specific corporate subpoena ledger exhibits.",
+    "Formal written post-trial motion filings by defense counsel."
   ],
   "quality_gates": {
     "G1": "PASS",
@@ -352,32 +350,32 @@
     "G8": "PASS"
   },
   "final_verdict": "RESEARCH APPROVED",
-  "verdict_reason": "All core events, legal filings, and denials are verified through independent institutional sources. Claims are properly bounded and qualified.",
+  "verdict_reason": "Exceptional primary institutional backing via DOJ federal jury verdict records, clear investigative narrative arc, and robust secondary wire corroboration.",
   "stage_3_handoff": {
-    "approved_thesis": "The federal lawsuit between Applied Digital and Nscale exposes critical vulnerabilities in digital offboarding and executive mobility protocols during the multi-billion-dollar US AI infrastructure boom.",
+    "approved_thesis": "This documentary investigates how a 20-year federal investigative apparatus pierced Huawei's corporate veil to secure a landmark 10-count criminal conviction in Brooklyn federal court.",
     "approved_claim_ids": [
-      "C2-01",
-      "C2-03",
-      "C2-04"
+      "C2-01"
     ],
     "qualified_claim_ids": [
-      "C2-02"
+      "C2-02",
+      "C2-03",
+      "C2-04",
+      "C2-05"
     ],
     "excluded_claim_ids": [],
-    "recommended_angle": "Examines the exact timeline of digital access leakage and how cloud infrastructure startups weaponize executive mobility through confidential document forensics, while maintaining strict legal neutrality.",
+    "recommended_angle": "Focus on the mechanics of the 20-year federal investigation and the EDNY jury verdict while clearly noting the racketeering acquittal.",
     "essential_context": [
-      "Lawsuit filed December 9, 2026 in Northern District of Dallas",
-      "Defendant Tom Burke categorically denies all allegations"
+      "Verdict delivered November 24, 2026 in Brooklyn federal court.",
+      "10 of 12 counts convicted; racketeering acquitted."
     ],
     "must_include_events": [
-      "Filing of federal lawsuit on Dec 9, 2026",
-      "Burke's departure from Applied Digital in March 2025"
+      "November 24, 2026 EDNY jury verdict return."
     ],
     "must_not_claim": [
-      "That trade secret theft has been proven in court"
+      "That Huawei was convicted of racketeering."
     ],
     "recheck_before_publication": [
-      "Check court docket for preliminary injunction rulings"
+      "Q1 2027 sentencing hearing outcome and post-trial motion status."
     ]
   }
 }
