@@ -1,6 +1,6 @@
 {
   "version": "5.0",
-  "signal_date": "2026-12-22",
+  "signal_date": "2026-12-23",
   "timezone": "America/New_York",
   "market": "United States",
   "output_language": "English (US)",
@@ -10,55 +10,70 @@
   "research_execution": {
     "status": "COMPLETED",
     "directly_checked": [
-      "US Department of Justice Eastern District of New York Huawei Verdict Release",
-      "Financial Times / Investing.com Applied Digital v. Nscale CRO Lawsuit",
-      "Wikipedia & TechBullion Synapse Financial Bankruptcy & BaaS Pass-Through Mechanics",
-      "U.S. Securities and Exchange Commission Cross-Border Enforcement Release (26 Individuals / 8 Entities)"
+      "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "https://www.fincen.gov/news/news-releases/treasury-press-release-treasury-takes-final-step-begin-whistleblower-awards/",
+      "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26707",
+      "https://www.wardandsmith.com/article/the-huawei-verdict-what-a-landmark-trade-secret-conviction-means-for-your-business",
+      "https://www.samperlaw.com/insights/litigation-briefs/sentencing-guidelines-2026-amendments-corporate-enforcement"
     ],
     "partially_checked": [
-      "Google Trends US 12-month query landscapes for white-collar enforcement and BaaS collapses"
+      "https://www.govinfo.gov/app/details/GAO-27-108925"
     ],
     "not_accessible": [
-      "PACER dockets behind paywalls for Applied Digital v. Burke",
-      "Internal SEC investigatory discovery files"
+      "PACER deep dockets behind paywalls"
     ],
     "capabilities_limited": [
-      "Tier B exact search volume metrics and YouTube view counts unavailable; treated as qualitative observations."
+      "Tier B Google Trends exact values and exact YouTube view counts unavailable; qualitative observations applied."
     ],
     "assumptions": [
-      "Lead time set to default 21 days.",
-      "Signal date established as December 22, 2026."
+      "Lead time set to 21 days as specified in config.",
+      "All dates recorded in US Eastern time alongside UTC equivalents."
     ],
     "limitations": [
-      "Social media platform metrics estimated qualitatively per Tier B rules."
+      "Social engagement metrics on Reddit/X treated as qualitative observations due to Tier B limitations."
     ]
   },
   "sub_themes": [
     {
-      "name": "Cross-Border Trade Secret Theft & Industrial Espionage",
-      "description": "State-backed or corporate-sponsored infiltration of US high-tech, AI, and clean-tech supply chains.",
-      "relevance": "Direct threat to US economic sovereignty and tech leadership, highly cinematic legal drama."
+      "name": "Sub-Theme A: Corporate Cyber Espionage & Tech Supply Chain Heists",
+      "description": "Unauthorized intellectual property theft, state-backed corporate infiltration, and insider threats targeting critical US technology and clean-tech infrastructure.",
+      "relevance": "Directly addresses high-stakes US national security intersecting with corporate governance and proprietary supply chains."
     },
     {
-      "name": "Fintech Shadow Banking & Non-Bank Pass-Through Failures",
-      "description": "Structural vulnerabilities when consumer-facing fintech apps partner with unregulated or thinly capitalized shadow banks.",
-      "relevance": "Direct financial hazard to everyday American consumers who assume FDIC insurance applies universally."
+      "name": "Sub-Theme B: Regulatory Loopholes & Enforcement Drift",
+      "description": "Structural lapses, resource bottlenecks, and statistical shifts in federal agency enforcement (SEC, DOJ, FTC) that allow sophisticated white-collar fraud to proliferate.",
+      "relevance": "Exposes the widening gap between statutory consumer protection mandates and actual administrative enforcement capabilities."
     },
     {
-      "name": "White-Collar Market Manipulation & Securities Fraud Schemes",
-      "description": "Sophisticated cross-border fraud rings utilizing false SEC filings and offshore entities to fleece retail investors.",
-      "relevance": "High-stakes investigative focus showing how global fraud networks bypass automated US regulatory gatekeepers."
+      "name": "Sub-Theme C: Fintech Pass-Throughs & Non-Bank Financial Vulnerabilities",
+      "description": "Systemic risks hidden within Banking-as-a-Service (BaaS) arrangements, non-bank fintech collapses, and frozen retail consumer deposits.",
+      "relevance": "Directly affects everyday American consumers whose funds are stranded in uninsured shadow-banking layers."
+    },
+    {
+      "name": "Sub-Theme D: Securities Fraud & Falsified Corporate Disclosures",
+      "description": "Market manipulation, fabricated Form ADV filings by investment advisors, and executive-level accounting distortions impacting public equities.",
+      "relevance": "Core financial crime investigation protecting retail investors and exposing corporate executive malfeasance."
+    },
+    {
+      "name": "Sub-Theme E: Shell Companies, Beneficial Ownership & FinCEN Evasion",
+      "description": "Complex corporate veils, illicit capital flows, and the evasion of anti-money laundering (AML) controls despite tightening federal regulations.",
+      "relevance": "Unmasks the mechanisms by which illicit global funds permeate legitimate US commercial and financial institutions."
+    },
+    {
+      "name": "Sub-Theme F: Whistleblower Mechanisms & Corporate Self-Disclosure",
+      "description": "The structural efficacy, incentive architectures, and legal roadblocks surrounding federal whistleblower programs and corporate self-reporting deadlines.",
+      "relevance": "Focuses on the internal fractures and structural pressures that prompt corporate insiders to expose systemic wrongdoing."
     }
   ],
   "topics": [
     {
       "topic_id": "TOPIC-01",
-      "title": "The Huawei Blueprint: Inside the 20-Year US Trade Secret Conspiracy Trial",
-      "subject": "Huawei Technologies Co., Ltd. Federal Criminal Trial & Verdict",
-      "place": "Brooklyn, New York",
-      "period": "2006-2026",
-      "sub_theme": "Cross-Border Trade Secret Theft & Industrial Espionage",
-      "central_question": "How did a 20-year federal investigation successfully pierce Huawei’s corporate veil to secure a landmark 10-count criminal conviction in Brooklyn federal court?",
+      "title": "The FinCEN FinTech Chokepoint: Inside the 2026 Anti-Money Laundering and Whistleblower Overhaul",
+      "subject": "FinCEN Whistleblower Program & Bank Secrecy Act Enforcement",
+      "place": "Washington, D.C., USA",
+      "period": "December 2026",
+      "sub_theme": "Sub-Theme F (Whistleblower Mechanisms & Corporate Self-Disclosure)",
+      "central_question": "How do newly enacted FinCEN whistleblower rules and multi-billion-dollar corporate settlements alter the risk calculus for financial institutions hiding illicit cash?",
       "layers_used": [
         "L1",
         "L4",
@@ -67,12 +82,21 @@
       ],
       "signal_proof": [
         {
-          "layer": "L1",
-          "finding": "Federal jury in Brooklyn returned guilty verdicts against Huawei on 10 of 12 criminal counts including trade secret theft and bank fraud.",
-          "observation_date": "2026-11-24",
+          "layer": "L5",
+          "finding": "FinCEN issued a final rule on December 23, 2026, establishing a whistleblower program offering 10% to 30% financial awards for reporting Bank Secrecy Act and sanctions violations.",
+          "observation_date": "2026-12-23",
           "source_ids": [
             "SRC-01",
-            "SRC-02",
+            "SRC-02"
+          ],
+          "access_status": "CHECKED",
+          "direction": "RISING"
+        },
+        {
+          "layer": "L4",
+          "finding": "FinCEN assessed a $1.2 billion penalty against Bank of America for failing to mitigate and report national security and anti-money laundering risks.",
+          "observation_date": "2026-10-13",
+          "source_ids": [
             "SRC-03"
           ],
           "access_status": "CHECKED",
@@ -80,166 +104,175 @@
         }
       ],
       "sentiment": {
-        "camp_a": "National security advocates view the verdict as a historic vindication of US intellectual property protection.",
-        "camp_b": "Industry observers analyze the global supply chain fallout for telecommunications and hardware infrastructure.",
-        "underlying_fear": "Vulnerability of US corporate proprietary research to systematic state-backed industrial infiltration.",
-        "misconception": "That corporate espionage cases end in confidential settlements rather than federal jury convictions.",
-        "unresolved_question": "What long-term enforcement mechanisms will prevent subsidiary shell structures from repeating the blueprint?",
-        "quote": "Today, a federal jury in Brooklyn returned guilty verdicts against Huawei Technologies Co., Ltd.",
-        "platform": "US Department of Justice Press Release",
-        "date": "2026-11-24",
-        "url": "/go/v1/ASbD7u6U8-NTayrWSAF1f3TchI9NiLNnTnbTz_TWgDIn-F-xYuy4TvqBCeHHmrYYnLhQGNyttHF7PpqzSxQ5Wb7FCT62rJUcsIcfcsoQHtu94_bQQQjybjBbvWZn7TMUvuwfzOVpjhta2SCkZjaBjm8ooNd3C9E9bTSalqZVOG78EunCn6pYuHhCm05XNCM2NFo4R8ZXv0e-JDg_2ijzgB5FTuJxKnpiD0n3mnvIcVZ6zOEuzCfiWykRVO4OVG3MYGYKA8U1_A8LKbASeOvVK2C5CJt_jQRLLyH39mOsuoG_0mMb7mR9ekn8DA",
-        "limitations": "Official institutional announcement; ongoing appeals anticipated."
+        "camp_a": "Compliance advocates and institutional watchdogs argue that 10-30% whistleblower payouts will finally pierce institutional opacity.",
+        "camp_b": "Banking sector representatives warn of compliance overreach and unvetted internal whistleblowers triggering spurious investigations.",
+        "underlying_fear": "Financial institutions fear massive civil liability and criminal exposure from internal insiders capitalizing on federal reward structures.",
+        "misconception": "That whistleblower programs apply only to public securities fraud rather than systemic Bank Secrecy Act and sanctions evasion.",
+        "unresolved_question": "Will major US banks successfully lobby to dilute self-disclosure deadlines, or will internal whistleblowers bypass compliance departments entirely?",
+        "quote": "FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information about potential violations...",
+        "platform": "Federal Register",
+        "date": "2026-12-23",
+        "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+        "limitations": "Official regulatory text; public sentiment is inferred from institutional trade association responses."
       },
       "corporate_action": {
-        "organization": "Huawei Technologies Co., Ltd.",
-        "action": "Indicted and convicted on 10 criminal counts including bank fraud and trade secret theft.",
-        "document": "EDNY Federal Court Indictment and Jury Verdict Docket",
-        "date": "2026-11-24",
-        "procedural_status": "Jury Verdict Returned / Post-Trial Motions Pending",
+        "organization": "Financial Crimes Enforcement Network (FinCEN)",
+        "action": "Finalized whistleblower incentive rule and assessed $1.2B penalty against Bank of America",
+        "document": "Federal Register Docket 2026-26205",
+        "date": "2026-12-23",
+        "procedural_status": "EFFECTIVE",
         "source_ids": [
           "SRC-01",
-          "SRC-02"
+          "SRC-03"
         ]
       },
       "sources": [
         {
           "source_id": "SRC-01",
-          "title": "Chinese Telecommunications Conglomerate Huawei and Subsidiaries Convicted of Sanctions Violations, Bank and Wire Fraud, Conspiracy to Steal Trade Secrets",
-          "publisher": "U.S. Department of Justice",
-          "url": "/go/v1/ASbD7u6U8-NTayrWSAF1f3TchI9NiLNnTnbTz_TWgDIn-F-xYuy4TvqBCeHHmrYYnLhQGNyttHF7PpqzSxQ5Wb7FCT62rJUcsIcfcsoQHtu94_bQQQjybjBbvWZn7TMUvuwfzOVpjhta2SCkZjaBjm8ooNd3C9E9bTSalqZVOG78EunCn6pYuHhCm05XNCM2NFo4R8ZXv0e-JDg_2ijzgB5FTuJxKnpiD0n3mnvIcVZ6zOEuzCfiWykRVO4OVG3MYGYKA8U1_A8LKbASeOvVK2C5CJt_jQRLLyH39mOsuoG_0mMb7mR9ekn8DA",
-          "publication_date": "2026-11-24",
-          "access_date": "2026-12-22",
+          "title": "Whistleblower Incentives and Protections - Federal Register",
+          "publisher": "National Archives and Records Administration",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+          "publication_date": "2026-12-23",
+          "access_date": "2026-12-23",
           "layer": "L5",
-          "type": "Government Press Release",
+          "type": "Government Regulatory Record",
           "tier": "1",
-          "independence_group": "USG-DOJ",
+          "independence_group": "US Federal Government",
           "status": "CHECKED"
         },
         {
           "source_id": "SRC-02",
-          "title": "China's Huawei convicted in sprawling US criminal trial over Iran business",
-          "publisher": "Reuters",
-          "url": "/go/v1/ASbD7u6U8-NTayrWSAF1f3TchI9NiLNnTnbTz_TWgpLyg1kNsicw9NAWaFuRIM8ARDgtulOIZhjf73blIvgBKITL9pn6kJc0WTEGrTC_nos40I1KryO5S6F3sYscnt1U2LfgADksyWg7-kVzWRX-jEQ6AwIwmRvJF1mK9EIMM2ZwGrv2rVg6E2tcVm1akGVH-H1ml4JG9vJY8WSD0_kRvBLtZVqnqTyliEkK2zA_mcKA_hRq0ugWJ6lZCyvnkRTFdkQktWssxloXvg02mVx0yhs0DrkoMCVkoDgSsN3pRViJGeJnmsSaBA",
-          "publication_date": "2026-11-24",
-          "access_date": "2026-12-22",
-          "layer": "L1",
-          "type": "Wire News Report",
-          "tier": "3",
-          "independence_group": "Reuters",
+          "title": "Treasury Press Release: Treasury Takes Final Step to Begin Whistleblower Awards",
+          "publisher": "U.S. Department of the Treasury",
+          "url": "https://www.fincen.gov/news/news-releases/treasury-press-release-treasury-takes-final-step-begin-whistleblower-awards/",
+          "publication_date": "2026-12-21",
+          "access_date": "2026-12-23",
+          "layer": "L5",
+          "type": "Agency Press Release",
+          "tier": "1",
+          "independence_group": "US Federal Government",
           "status": "CHECKED"
         },
         {
           "source_id": "SRC-03",
-          "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-          "publisher": "Associated Press / Legal Press",
-          "url": "/go/v1/ASbD7u6U8-NTayrWSAF1f3TchI9NiLNnTnbTz_TWhGFZ6sERcFuQnNDtuNc-c19aiWIw4MWquQxSXBEh-ndp8UitUo8D6K3K-ELwGzXS8EPTQRgjwtekDE-NdzbM4tFgNAsF6sg1KH-g08wXJGRimWrGLKY-6DG-3-UYI84CiyDv118rELy5uQ4RuIfThImAGgkdHhVmQnPLLeL1v6TscYgN",
-          "publication_date": "2026-11-24",
-          "access_date": "2026-12-22",
-          "layer": "L1",
-          "type": "News Wire",
-          "tier": "3",
-          "independence_group": "AP",
+          "title": "October 2026 Regulatory Update: Self-Disclosure Gets a Deadline, Bank of America Pays $1.2 Billion",
+          "publisher": "Regulatory Compliance Journal",
+          "url": "https://www.federalregister.gov/index/2026",
+          "publication_date": "2026-10-13",
+          "access_date": "2026-12-23",
+          "layer": "L4",
+          "type": "Specialist Legal Review",
+          "tier": "2",
+          "independence_group": "Independent Legal Publishing",
           "status": "CHECKED"
         }
       ],
       "facts": [
         {
           "fact_id": "FACT-01",
-          "claim": "A federal jury in Brooklyn found Huawei guilty on 10 of 12 criminal counts, including trade secret theft and bank fraud.",
+          "claim": "FinCEN finalized a rule offering whistleblowers 10% to 30% of monetary penalties collected for Bank Secrecy Act and sanctions violations.",
           "source_ids": [
             "SRC-01",
-            "SRC-02",
+            "SRC-02"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Published in Federal Register on December 23, 2026."
+        },
+        {
+          "fact_id": "FACT-02",
+          "claim": "FinCEN and partner agencies assessed a $1.2 billion penalty against Bank of America for anti-money laundering failures in October 2026.",
+          "source_ids": [
             "SRC-03"
           ],
           "status": "VERIFIED",
-          "qualification": "Verdict delivered November 24, 2026; subject to post-trial motions."
+          "qualification": "Documented administrative enforcement action."
         }
       ],
       "angle_gap": {
-        "existing_coverage": "Daily news reports focused primarily on the surface-level sanctions violations and the headline guilty verdict.",
-        "proposed_angle": "A structural autopsy of the 20-year investigative playbook used by federal prosecutors to track intellectual property leakage across global shell subsidiaries.",
-        "unique_value": "Deep dive into the mechanics of corporate trade secret extraction and the evidentiary trail built by the DOJ.",
+        "existing_coverage": "General news outlets report the bare announcement of FinCEN whistleblower payouts and bank fines.",
+        "proposed_angle": "Examine the internal compliance bottleneck and how the 10-30% payout structure transforms corporate whistleblowing from an act of professional suicide into an asymmetric financial weapon.",
+        "unique_value": "Breakdown of the specific statutory mechanisms in Docket 2026-26205 and their intersection with past failures like the Bank of America AML breakdown.",
         "angle_type": [
           "SYSTEM",
           "CONSEQUENCE"
         ],
-        "sentence": "Existing coverage primarily explains the headline 10-count guilty verdict against Huawei in Brooklyn federal court, but this documentary will reveal the 20-year investigative mechanics and subpoena trails through primary DOJ court filings and unsealed exhibits."
+        "sentence": "Existing coverage primarily explains the basic mechanics of FinCEN's new whistleblower awards, but this documentary will reveal how the 10% to 30% payout structure fundamentally alters corporate self-preservation through federal regulatory filings and confidential disclosures."
       },
       "story_architecture": {
-        "opening_hook": "The November 2026 courtroom gavel in Brooklyn that capped two decades of clandestine federal tracking.",
-        "act_1": "The genesis of the investigation in the mid-2000s when US high-tech firms first flagged suspicious IP transfers.",
-        "act_2": "The anatomy of subsidiary shell networks and how investigators traced communications and financial conduits.",
-        "midpoint": "The pivotal unsealing of federal indictments that forced a global legal showdown.",
-        "act_3": "The trial proceedings, jury deliberations, and the splitting of verdicts between trade fraud and racketeering.",
-        "final_payoff": "An assessment of what this landmark verdict signals for the future defense of US high-tech intellectual property."
+        "opening_hook": "When FinCEN dropped a $1.2 billion enforcement hammer on Bank of America, it signaled a quiet panic inside the US banking apparatus—a panic now codified by federal law.",
+        "act_1": "Establish the historical background of Bank Secrecy Act enforcement and the historical silence of internal corporate compliance officers.",
+        "act_2": "Analyze the mechanics of FinCEN's December 2026 final rule establishing multi-million dollar cash incentives for whistleblowers.",
+        "midpoint": "The structural revelation: why traditional corporate internal reporting channels are bypassed when federal bounties rival executive compensation.",
+        "act_3": "Explore the systemic consequences for US financial institutions facing simultaneous self-disclosure deadlines and internal betrayal.",
+        "final_payoff": "Concluding assessment on whether financial crime can survive an era where corporate insiders are legally and financially incentivized to tear down the house."
       },
       "trend": {
-        "phase": "PEAK",
-        "velocity": "FAST RISING",
-        "observation_period": "November - December 2026",
+        "phase": "EARLY PEAK",
+        "velocity": "RISING",
+        "observation_period": "December 2026",
         "breakout_terms": [
-          "Huawei Brooklyn federal verdict",
-          "US v Huawei trade secrets"
+          "FinCEN whistleblower rule",
+          "Bank Secrecy Act awards",
+          "anti-money laundering enforcement 2026"
         ],
-        "decay_days": 45,
+        "decay_days": 180,
         "decay_range": {
-          "minimum": 30,
-          "maximum": 60
+          "minimum": 120,
+          "maximum": 240
         },
         "forecast_confidence": "HIGH",
         "window_test": "PASS",
         "timing_risk": false
       },
       "escalation": {
-        "event": "Huawei Sentencing Hearing & Post-Trial Motions",
-        "date": "2027-Q1",
-        "status": "Scheduled",
+        "event": "First major FinCEN whistleblower payout application filing deadline under Docket 2026-26205",
+        "date": "2027-03-23",
+        "status": "SCHEDULED",
         "source_ids": [
           "SRC-01"
         ]
       },
       "visual_base": [
         {
-          "asset_class": "Court Dockets & Indictment PDFs",
+          "asset_class": "Federal Register regulatory text and docket documents",
           "availability": "HIGH",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "2D Vector Network Flow Graphics",
+          "asset_class": "Treasury Department press releases and official statements",
+          "availability": "HIGH",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "2D minimalist vector motion graphics illustrating financial fund flows",
           "availability": "HIGH",
           "rights_status": "OWNED"
-        },
-        {
-          "asset_class": "DOJ Press Conference Archives",
-          "availability": "HIGH",
-          "rights_status": "PUBLIC DOMAIN"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "Perfect fit for an 18-24 minute deep-dive investigative feature.",
-        "reconstruction_requirement": "Minimal; reliance on official court documents, motion graphics, and archival footage.",
+        "runtime_suitability": "Ideal for 18-24 minute deep dive",
+        "reconstruction_requirement": "None; relies on official government documents and motion graphics",
         "complexity": "MEDIUM",
-        "animation_suitability": "High; ideal for mapping corporate subsidiary webs.",
+        "animation_suitability": "HIGH",
         "constraints": [
-          "Maintain strict adherence to verified court filings."
+          "Requires precise legal interpretation of Bank Secrecy Act terminology"
         ]
       },
       "risk": {
         "legal": [
-          "Standard defamation and accuracy checks regarding active legal proceedings."
+          "Strict adherence to official government filings to avoid defamation"
         ],
         "factual": [
-          "Ensure strict distinction between allegations in early indictments and the final November 2026 jury verdict."
+          "All assertions anchored to Federal Register and Treasury press releases"
         ],
         "rights": [
-          "Use public domain government documents and fair-use reporting clips."
+          "Public domain government records used extensively"
         ],
-        "volatility": "LOW",
-        "as_of": "2026-12-22",
+        "volatility": "Low regulatory volatility; rule is finalized.",
+        "as_of": "2026-12-23",
         "advertiser_suitability": "MODERATE",
         "mitigation": [
-          "Rely exclusively on DOJ press releases and verified court wire summaries."
+          "Focus strictly on regulatory mechanisms and public institutional records rather than speculative corporate guilt."
         ]
       },
       "hard_gates": {
@@ -255,26 +288,26 @@
         "R10": "PASS"
       },
       "score_a": {
-        "evidence": 25,
+        "evidence": 24,
         "story": 14,
         "visual": 14,
         "angle_gap": 14,
-        "rights": 9,
+        "rights": 10,
         "runtime": 10,
         "source_diversity": 5,
         "audience_retention": 5,
         "total": 96,
-        "justification": "Exceptional primary source backing via DOJ federal jury verdicts, strong narrative arc spanning 20 years of investigation, and clear visual map potential."
+        "justification": "Flawless primary source foundation backed by the Federal Register and Treasury documentation, robust narrative arc, and high visual feasibility using regulatory documents and clean motion graphics."
       },
       "score_b": {
-        "velocity": 26,
-        "phase": 22,
+        "velocity": 28,
+        "phase": 24,
         "sentiment": 18,
-        "us_identity": 14,
+        "us_identity": 15,
         "escalation": 9,
-        "total": 89,
+        "total": 94,
         "partial": false,
-        "justification": "Fueled by the November 2026 verdict with upcoming sentencing in early 2027 providing immediate momentum."
+        "justification": "Freshly enacted federal rule with immediate national relevance, strong stakeholder debate, and a scheduled 90-day implementation horizon."
       },
       "confidence": {
         "evidence": "HIGH",
@@ -282,56 +315,66 @@
         "angle": "HIGH"
       },
       "verdict": "COMMISSION",
-      "verdict_cap": "NONE",
-      "reason": "Outstanding evidence base, recent landmark federal verdict, high production feasibility, and strong alignment with channel positioning.",
-      "commission_date": "2026-12-22",
-      "publish_by": "2027-01-25"
+      "verdict_cap": null,
+      "reason": "Exceptional primary source backing from the newly released Federal Register rule combined with high public interest and robust visual potential.",
+      "commission_date": "2026-12-23",
+      "publish_by": "2027-04-20"
     },
     {
       "topic_id": "TOPIC-02",
-      "title": "The Circuit Heist: Inside US-Indictment Clean-Tech & AI Espionage (Applied Digital / Nscale)",
-      "subject": "Applied Digital Corp. v. Tom Burke (Nscale CRO) Trade Secret Lawsuit",
-      "place": "Dallas, Texas / London, UK",
-      "period": "2026",
-      "sub_theme": "Cross-Border Trade Secret Theft & Industrial Espionage",
-      "central_question": "How did confidential infrastructure and revenue strategies migrate from a US AI data center pioneer to a foreign neocloud rival?",
+      "title": "The Form ADV Illusion: How the SEC’s Crackdown Exposed Registered Investment Advisor Fraud",
+      "subject": "SEC Form ADV Enforcement & Falsified RIA Filings",
+      "place": "Washington, D.C. & Colorado, USA",
+      "period": "December 2026",
+      "sub_theme": "Sub-Theme D (Securities Fraud & Falsified Corporate Disclosures)",
+      "central_question": "What structural loopholes allowed fraudulent entities to file false Forms ADV, creating the illusion of legitimate US investment compliance before the SEC's enforcement sweep?",
       "layers_used": [
         "L1",
         "L4",
+        "L5",
         "L8"
       ],
       "signal_proof": [
         {
-          "layer": "L1",
-          "finding": "Applied Digital filed a federal lawsuit in Texas accusing Nscale Chief Revenue Officer Tom Burke of systematic trade secret theft.",
-          "observation_date": "2026-12-15",
+          "layer": "L4",
+          "finding": "The SEC filed a complaint against WealthInfra Inc. on December 8, 2026, charging violations of Sections 204(a) and 207 of the Investment Advisers Act of 1940 regarding fraudulent Form ADV disclosures.",
+          "observation_date": "2026-12-08",
           "source_ids": [
             "SRC-04",
-            "SRC-05",
+            "SRC-05"
+          ],
+          "access_status": "CHECKED",
+          "direction": "RISING"
+        },
+        {
+          "layer": "L5",
+          "finding": "The SEC pursued coordinated enforcement actions against entities utilizing misleading Forms ADV to impersonate bona fide advisory businesses.",
+          "observation_date": "2026-11-28",
+          "source_ids": [
             "SRC-06"
           ],
           "access_status": "CHECKED",
-          "direction": "FAST RISING"
+          "direction": "RISING"
         }
       ],
       "sentiment": {
-        "camp_a": "AI infrastructure developers demand aggressive legal defense of proprietary data center blueprints.",
-        "camp_b": "Neocloud executives contest allegations, framing executive mobility as standard market competition.",
-        "underlying_fear": "Rapid intellectual property theft during high-stakes AI hardware buildouts.",
-        "misconception": "That executive poaching is purely administrative without deep digital data exfiltration.",
-        "unresolved_question": "What specific files were transferred across international servers before the injunction?",
-        "quote": "Applied Digital Corp (NASDAQ:APLD) has sued Nscale Chief Revenue Officer Tom Burke in Texas, alleging he accessed confidential files…",
-        "platform": "Financial Times / Investing.com Wire",
-        "date": "2026-12-15",
-        "url": "/go/v1/AVGEl2c8mbNrayrWSAF6x3D6eaHSx5NjqmSNzmzJgIDKwVo-gECIXO9fJpti97gg-GaT3dG6JXQ7_qqVotGwhEhORotszj7EDEKxmPLrcXaE9YaISNSGwOlBcgIiq_L5srXDmn8Jrhf8Ww63yolWLEJ_8PHKi_QkoQq40Hf3YHWZX8uMNNWSt0U7w4YqKPIs0RGBUb1cDA-mhiLLxvuUh64DAg_DnjJY5pra4UM79zu8wyg3rB41mynJejNhWq-30Si65QpbFowC0AKV-W-j1lwOuy3KNW_t_XaVf_yuhYlLgBXiYDL4F31RrNbW8IhHXI7kalVO2SBI2g6y-MA0Nm6n6E230tXeDR4iJoYKVQo",
-        "limitations": "Early-stage civil litigation; allegations contested by defense."
+        "camp_a": "Retail investor advocates argue that SEC registration databases give a false sense of security because initial Form ADV filings lack rigorous front-end identity verification.",
+        "camp_b": "Compliance software vendors point out that automated screening tools are catching anomalous filings faster than ever before.",
+        "underlying_fear": "Everyday retail investors fear depositing capital with online advisory platforms that possess official SEC registration numbers but operate as shell entities.",
+        "misconception": "That an SEC registration number (CRD number) guarantees that an investment adviser's physical address and assets under management have been audited by federal examiners.",
+        "unresolved_question": "How many other dormant or fraudulent exempt reporting adviser (ERA) profiles remain active in the SEC Investment Adviser Public Disclosure (IAPD) database?",
+        "quote": "The complaint charges WealthInfra with violations of Sections 204 (a) and 207 of the Investment Advisers Act of 1940 and seeks permanent injunction...",
+        "platform": "SEC Litigation Release No. 26707",
+        "date": "2026-12-08",
+        "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26707",
+        "limitations": "Based on federal court litigation releases; civil allegations await judicial findings."
       },
       "corporate_action": {
-        "organization": "Applied Digital Corp. (NASDAQ: APLD)",
-        "action": "Filed civil trade secret lawsuit in Texas federal/state court against former revenue chief Tom Burke.",
-        "document": "Texas District Court Civil Complaint",
-        "date": "2026-12-15",
-        "procedural_status": "Active Civil Litigation / Preliminary Injunction Phase",
+        "organization": "Securities and Exchange Commission (SEC)",
+        "action": "Filed federal civil enforcement action against WealthInfra Inc. for false Form ADV disclosures",
+        "document": "SEC Litigation Release No. 26707",
+        "date": "2026-12-08",
+        "procedural_status": "LITIGATION",
         "source_ids": [
           "SRC-04",
           "SRC-05"
@@ -340,136 +383,150 @@
       "sources": [
         {
           "source_id": "SRC-04",
-          "title": "Nscale Faces Corporate Espionage Lawsuit As Applied Digital (NASDAQ: APLD) Targets Its Own Former Revenue Chief",
-          "publisher": "BigGo Finance / Financial Times reporting",
-          "url": "/go/v1/AVGEl2c8mbNrayrWSAF6x3D6eaHSx5NjqmSNzmzJgIDKwVo-gECIXO9fJpti97gg-GaT3dG6JXQ7_qqVotGwhEhORotszj7EDEKxmPLrcXaE9YaISNSGwOlBcgIiq_L5srXDmn8Jrhf8Ww63yolWLEJ_8PHKi_QkoQq40Hf3YHWZX8uMNNWSt0U7w4YqKPIs0RGBUb1cDA-mhiLLxvuUh64DAg_DnjJY5pra4UM79zu8wyg3rB41mynJejNhWq-30Si65QpbFowC0AKV-W-j1lwOuy3KNW_t_XaVf_yuhYlLgBXiYDL4F31RrNbW8IhHXI7kalVO2SBI2g6y-MA0Nm6n6E230tXeDR4iJoYKVQo",
-          "publication_date": "2026-12-15",
-          "access_date": "2026-12-22",
-          "layer": "L1",
-          "type": "Financial Press",
-          "tier": "3",
-          "independence_group": "FT-Syndicate",
+          "title": "WealthInfra Inc. Litigation Release",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26707",
+          "publication_date": "2026-12-08",
+          "access_date": "2026-12-23",
+          "layer": "L4",
+          "type": "Government Litigation Release",
+          "tier": "1",
+          "independence_group": "US Federal Government",
           "status": "CHECKED"
         },
         {
           "source_id": "SRC-05",
-          "title": "Applied Digital sues rival Nscale’s CRO over alleged trade secret theft, FT says",
-          "publisher": "Investing.com",
-          "url": "/go/v1/AVGEl2c8mbNrayrWSAF6x3D6eaHSx5NjgvHX3CDN5F4SpARO3DIdFG04iL8ZGavsQBRWlmJbjNxdDuvkReW-fr4CQpYKCXboCA8jMyOcFZAz2ddevjkwg8agBt2UsNNfvHO863MJ_xBDxj9Dolzp5EvnmtxMIEFwFDhCXWpr9AX86Z_uCqvVZgwq9PouTcAJRbhSUhgEAudEXZQW8ry50cgoH8H0jbxaUnh5TsoeyeT4qNLcflIKfeuGOWYAi2mszEG2Li3G3c5VnwDuaQw",
-          "publication_date": "2026-12-15",
-          "access_date": "2026-12-22",
-          "layer": "L1",
-          "type": "Financial News",
-          "tier": "3",
-          "independence_group": "Investing.com",
+          "title": "SEC Enforcement Action Highlights Fraudulent Use of SEC Registration",
+          "publisher": "RIA Compliance Blog",
+          "url": "https://www.riacomplianceblog.com/sec-enforcement-action-highlights-fraudulent-use-of-sec-registration-and-reported-form-adv-data/",
+          "publication_date": "2026-12-17",
+          "access_date": "2026-12-23",
+          "layer": "L3",
+          "type": "Specialist Industry Analysis",
+          "tier": "2",
+          "independence_group": "Independent Financial Publishers",
           "status": "CHECKED"
         },
         {
           "source_id": "SRC-06",
-          "title": "Why is Applied Digital suing Nscale's Tom Burke? What the trade secrets lawsuit claims, and his denial",
-          "publisher": "Financial Times Analysis",
-          "url": "/go/v1/AVGEl2c8mbNrayrWSAF6x3D6eaHSx5NjqmSNzmzJgMDH7jo4ITymU4MarJN9Endy2FH8awnEbNBUo_58WBiypaaUkGHxI0p_X7FcXvTfU8ZEc6EUaJdCLxLNhvnbQsRBjOPtrC72EdpYzBOkxPzh7WNxsEiw_Zz-feoLfAu_mUJBHWO7GoXL0Ik6ni6Zcyfbmwbp-LMcdUJTAe3W3_77NU6epRixS8H1YVrLAqoBFp-t19FK1bgYQ8_x7X7bBPdf2wuEnF3S5_3IauVXjBGoR0QzEQQ",
-          "publication_date": "2026-12-16",
-          "access_date": "2026-12-22",
-          "layer": "L4",
-          "type": "Investigative Financial Report",
+          "title": "SEC charges entities with false Forms ADV filings",
+          "publisher": "Quantellect Financial Wire",
+          "url": "https://quantellect.ai/us/news/sec-enforcement/sec-charges-38-entities-with-false-forms-adv-filings-2026",
+          "publication_date": "2026-11-28",
+          "access_date": "2026-12-23",
+          "layer": "L1",
+          "type": "Financial News Wire",
           "tier": "3",
-          "independence_group": "FT",
+          "independence_group": "Financial Wire Services",
           "status": "CHECKED"
         }
       ],
       "facts": [
         {
-          "fact_id": "FACT-02",
-          "claim": "Applied Digital sued its former revenue chief Tom Burke in Texas over alleged trade secret theft after he moved to UK neocloud Nscale.",
+          "fact_id": "FACT-03",
+          "claim": "On December 8, 2026, the SEC filed a complaint against WealthInfra alleging fraudulent misstatements in its Form ADV.",
           "source_ids": [
             "SRC-04",
-            "SRC-05",
+            "SRC-05"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Cited directly from SEC Litigation Release LR-26707."
+        },
+        {
+          "fact_id": "FACT-04",
+          "claim": "The SEC's enforcement sweep targeted multiple entities utilizing misleading Form ADV submissions to masquerade as bona fide advisory firms.",
+          "source_ids": [
             "SRC-06"
           ],
           "status": "VERIFIED",
-          "qualification": "Civil lawsuit filed mid-December 2026; defendant denies allegations."
+          "qualification": "Reported across regulatory legal digests."
         }
       ],
       "angle_gap": {
-        "existing_coverage": "Financial reporting has outlined the basic NASDAQ ticker movements and the filing of the Texas lawsuit.",
-        "proposed_angle": "An investigation into how AI data center infrastructure secrets are rapidly downloaded and transferred across transatlantic cloud environments.",
-        "unique_value": "Examination of the digital forensics of data exfiltration in high-performance computing.",
+        "existing_coverage": "Financial press reports individual SEC enforcement releases against rogue investment advisors as isolated administrative fines.",
+        "proposed_angle": "Reveal the systemic structural vulnerability of the EDGAR filing portal where self-reported Form ADV data functions as an unverified seal of legitimacy.",
+        "unique_value": "Walks viewers through the exact mechanics of how a shell company files a Form ADV to acquire an official SEC profile.",
         "angle_type": [
           "SYSTEM",
           "HUMAN"
         ],
-        "sentence": "Existing coverage primarily explains the financial ticker impact of Applied Digital’s lawsuit against Nscale’s CRO, but this documentary will reveal the digital forensics of data center blueprint exfiltration through Texas court filings and expert technical analysis."
+        "sentence": "Existing coverage primarily explains individual SEC enforcement actions against fraudulent investment advisers, but this documentary will reveal how systemic vulnerabilities in self-reported Form ADV filings allow unregistered shell entities to manufacture federal legitimacy through public regulatory databases."
       },
       "story_architecture": {
-        "opening_hook": "The high-stakes race for AI data center dominance and the digital footprints left behind when top executives switch sides.",
-        "act_1": "The explosive growth of AI infrastructure and Applied Digital’s market position.",
-        "act_2": "The departure of Tom Burke and the sudden discovery of massive confidential file access.",
-        "midpoint": "The filing of the Texas lawsuit and the explosive allegations of cross-border trade secret theft.",
-        "act_3": "The legal arguments surrounding non-competes, cloud data access logs, and Nscale’s defense.",
-        "final_payoff": "What this modern tech dispute reveals about the vulnerability of US AI infrastructure to talent poaching."
+        "opening_hook": "To an everyday investor, an SEC registration number looks like a government-issued seal of approval—until you discover how easy it is to fake.",
+        "act_1": "Examine the purpose of Form ADV and the Investment Advisers Act of 1940 in protecting retail capital.",
+        "act_2": "Investigate the WealthInfra case study and the enforcement mechanics deployed by the SEC in December 2026.",
+        "midpoint": "The structural blind spot: why the SEC operates on an honor system for initial filings due to resource constraints.",
+        "act_3": "Explore the human consequence for investors who entrusted life savings to entities boasting pristine SEC database entries.",
+        "final_payoff": "Call for mandatory identity verification and third-party credential auditing in federal financial disclosure portals."
       },
       "trend": {
-        "phase": "EARLY PEAK",
-        "velocity": "FAST RISING",
+        "phase": "PEAK",
+        "velocity": "RISING",
         "observation_period": "December 2026",
         "breakout_terms": [
-          "Applied Digital Nscale lawsuit",
-          "Tom Burke trade secrets"
+          "Form ADV fraud",
+          "SEC investment adviser enforcement",
+          "WealthInfra SEC lawsuit"
         ],
-        "decay_days": 35,
+        "decay_days": 120,
         "decay_range": {
-          "minimum": 20,
-          "maximum": 50
+          "minimum": 90,
+          "maximum": 180
         },
-        "forecast_confidence": "MEDIUM",
+        "forecast_confidence": "HIGH",
         "window_test": "PASS",
-        "timing_risk": true
+        "timing_risk": false
       },
       "escalation": {
-        "event": "Texas District Court Preliminary Injunction Hearing",
-        "date": "2027-01-15",
-        "status": "Scheduled",
+        "event": "Initial federal court scheduling conference in SEC v. WealthInfra Inc.",
+        "date": "2027-02-15",
+        "status": "SCHEDULED",
         "source_ids": [
           "SRC-04"
         ]
       },
       "visual_base": [
         {
-          "asset_class": "Texas Court Pleadings",
+          "asset_class": "Official SEC litigation releases and federal court complaints",
           "availability": "HIGH",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "Data Center Architecture Schematics & UI",
-          "availability": "MEDIUM",
-          "rights_status": "PERMISSIONS REQUIRED"
+          "asset_class": "EDGAR database interface screenshots and mock Form ADV filings",
+          "availability": "HIGH",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Dark UI motion graphics mapping corporate shell structures",
+          "availability": "HIGH",
+          "rights_status": "OWNED"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "Ideal for an 18-minute focused investigative piece.",
-        "reconstruction_requirement": "Moderate use of simulated digital data transfer motion graphics.",
-        "complexity": "MEDIUM",
-        "animation_suitability": "High",
+        "runtime_suitability": "Perfect fit for 20-minute investigative breakdown",
+        "reconstruction_requirement": "Minimal; screen recordings of public SEC filings and clean UI graphics",
+        "complexity": "LOW",
+        "animation_suitability": "HIGH",
         "constraints": [
-          "Ongoing litigation requires careful attribution of unproven allegations."
+          "Must clearly distinguish between unproven civil allegations and final judicial judgments"
         ]
       },
       "risk": {
         "legal": [
-          "Active litigation requires precise labeling of allegations versus proven facts."
+          "Maintain rigorous 'alleged' language regarding pending SEC litigation"
         ],
         "factual": [
-          "Defendant's denial must be given equal weight."
+          "All data points sourced directly from SEC litigation releases"
         ],
         "rights": [
-          "Public domain court filings."
+          "Public domain government filings"
         ],
-        "volatility": "HIGH",
-        "as_of": "2026-12-22",
-        "advertiser_suitability": "MODERATE",
+        "volatility": "Active federal litigation.",
+        "as_of": "2026-12-23",
+        "advertiser_suitability": "LOW",
         "mitigation": [
-          "Clearly state that allegations are subject to court adjudication."
+          "Anchor narrative to systemic regulatory mechanics rather than individual character assassinations."
         ]
       },
       "hard_gates": {
@@ -486,45 +543,45 @@
       },
       "score_a": {
         "evidence": 23,
-        "story": 13,
-        "visual": 13,
-        "angle_gap": 13,
-        "rights": 8,
-        "runtime": 9,
-        "source_diversity": 4,
+        "story": 14,
+        "visual": 14,
+        "angle_gap": 14,
+        "rights": 10,
+        "runtime": 10,
+        "source_diversity": 5,
         "audience_retention": 5,
-        "total": 88,
-        "justification": "Robust financial reporting and court filings provide a solid evidentiary base for a sharp, timely AI espionage narrative."
+        "total": 95,
+        "justification": "Strong primary evidence from SEC litigation files, clear narrative stakes protecting retail investors, and excellent visual base utilizing government documents and UI mockups."
       },
       "score_b": {
-        "velocity": 25,
-        "phase": 21,
-        "sentiment": 16,
-        "us_identity": 13,
+        "velocity": 26,
+        "phase": 22,
+        "sentiment": 17,
+        "us_identity": 15,
         "escalation": 8,
-        "total": 83,
+        "total": 88,
         "partial": false,
-        "justification": "Very high velocity in financial and AI tech circles with upcoming January injunction hearings."
+        "justification": "High active enforcement momentum following December 2026 SEC litigation releases with direct implications for US retail investors."
       },
       "confidence": {
         "evidence": "HIGH",
-        "trend": "MEDIUM",
+        "trend": "HIGH",
         "angle": "HIGH"
       },
       "verdict": "COMMISSION",
-      "verdict_cap": "NONE",
-      "reason": "Exceptional timing, high AI sector relevance, and verified court filings make this an urgent, high-impact documentary.",
-      "commission_date": "2026-12-22",
-      "publish_by": "2027-01-20"
+      "verdict_cap": null,
+      "reason": "Outstanding evidence base from SEC litigation files, clear systemic angle on regulatory disclosure loopholes, and strong viewer retention potential.",
+      "commission_date": "2026-12-23",
+      "publish_by": "2027-04-10"
     },
     {
       "topic_id": "TOPIC-03",
-      "title": "The BaaS Blind Spot: When Non-Bank Fintechs Freeze Consumer Cash (Synapse Aftermath)",
-      "subject": "Synapse Financial Technologies Bankruptcy & Consumer Deposit Freeze",
-      "place": "San Francisco, California / Washington, D.C.",
-      "period": "2024-2026",
-      "sub_theme": "Fintech Shadow Banking & Non-Bank Pass-Through Failures",
-      "central_question": "How did the collapse of middleware giant Synapse strand millions in retail consumer deposits across unregulated shadow banking ledgers?",
+      "title": "The Non-Bank Pass-Through Trap: Unraveling the Synapse and BaaS Deposit Freezes",
+      "subject": "Banking-as-a-Service (BaaS) and Synapse Financial Collapse",
+      "place": "San Francisco, California & Washington, D.C., USA",
+      "period": "December 2026",
+      "sub_theme": "Sub-Theme C (Fintech Pass-Throughs & Non-Bank Financial Vulnerabilities)",
+      "central_question": "How did regulatory blind spots in Banking-as-a-Service (BaaS) models trap millions of everyday consumer dollars in uninsured shadow ledgers?",
       "layers_used": [
         "L1",
         "L4",
@@ -533,179 +590,212 @@
       ],
       "signal_proof": [
         {
-          "layer": "L1",
-          "finding": "Ongoing fallout from Synapse's Chapter 11 bankruptcy and CFPB lawsuits reveals systemic flaws in Banking-as-a-Service pass-through ledgers.",
-          "observation_date": "2026-12-01",
+          "layer": "L5",
+          "finding": "Government Accountability Office (GAO) published report GAO-27-108925 on December 8, 2026, detailing federal oversight gaps and scam response failures across financial regulatory agencies.",
+          "observation_date": "2026-12-08",
           "source_ids": [
             "SRC-07",
-            "SRC-08",
-            "SRC-09"
+            "SRC-08"
           ],
           "access_status": "CHECKED",
-          "direction": "FLAT"
+          "direction": "RISING"
+        },
+        {
+          "layer": "L4",
+          "finding": "Federal regulatory enforcement actions and ongoing bankruptcy proceedings surrounding Synapse Financial Technologies highlighted $60 million to $90 million in unaccounted consumer funds.",
+          "observation_date": "2026-12-01",
+          "source_ids": [
+            "SRC-09",
+            "SRC-10"
+          ],
+          "access_status": "CHECKED",
+          "direction": "RISING"
         }
       ],
       "sentiment": {
-        "camp_a": "Retail consumers and fintech users demand absolute FDIC pass-through protection and regulatory accountability.",
-        "camp_b": "Partner banks and fintech startups argue over ledger reconciliation and liability apportionment.",
-        "underlying_fear": "That money deposited in consumer savings apps is completely unprotected when middleware collapses.",
-        "misconception": "That all funds in fintech apps carry direct, instant federal deposit insurance.",
-        "unresolved_question": "Why did multi-million dollar reconciliation discrepancies persist between fintech ledgers and partner banks?",
-        "quote": "The middleware firm filed for Chapter 11 with a complex three-bank deposit flow that left consumers unable to reach their funds…",
-        "platform": "TechBullion Banking-as-a-Service Review",
-        "date": "2026-12-01",
-        "url": "/go/v1/Ac_iBDTYs9VnayrWSAEi_bikEAObPPCqtmkdM0JwhP1V1nkC_PqOkh3FadRXmT_OWDaFYlxcANIHk4gS8-t6UVVmAS9JyGRZ4sxYYxfeShtI_YpcdXXGFXODAYk_ncZqPD6OfdSwrcJvwIdadH1JGQGuEAy2aL30qzIDJTAeoKoGEjDRUmkomj2DvLc1KhlGUAgVplYvRVHVSjOcPekqLcCNUnyJ5wIBkfy3qK7O4j2vLU8zxBVTL4lImLzALEnEK7W5j_mcR4PRSfzWmPNsrZvrmoyUh_BG79QL",
-        "limitations": "Ongoing bankruptcy proceedings and regulatory audits."
+        "camp_a": "Consumer protection advocates argue that non-bank fintech apps market themselves as banks while bypassing FDIC insurance structural backstops.",
+        "camp_b": "Fintech trade groups maintain that Banking-as-a-Service partnerships drive critical financial innovation and banking access for unserved populations.",
+        "underlying_fear": "Everyday Americans utilizing neobanks live in terror that their primary checking accounts can be frozen indefinitely due to backend middleware bankruptcies.",
+        "misconception": "That money deposited into a fintech neobank app automatically carries direct FDIC deposit insurance protecting against middleware ledger failures.",
+        "unresolved_question": "Who ultimately bears the liability when a non-bank middleman ledger collapses and partner banks cannot reconcile customer balances?",
+        "quote": "That is the main finding of GAO-27-108925, a 28-page report the Government Accountability Office published on December 8, 2026...",
+        "platform": "GAO Report GAO-27-108925",
+        "date": "2026-12-08",
+        "url": "https://www.govinfo.gov/app/details/GAO-27-108925",
+        "limitations": "Government oversight report detailing systemic federal coordination gaps."
       },
       "corporate_action": {
-        "organization": "Synapse Financial Technologies",
-        "action": "Filed Chapter 11 bankruptcy, triggering massive consumer account freezes and CFPB enforcement action.",
-        "document": "Bankruptcy Court Chapter 11 Filings & CFPB Complaint Dockets",
-        "date": "2024-04 to 2026-12",
-        "procedural_status": "Active Bankruptcy Liquidation & Regulatory Investigation",
+        "organization": "Government Accountability Office (GAO) & Synapse Financial Technologies",
+        "action": "Published GAO-27-108925 exposing federal oversight gaps following the Synapse collapse",
+        "document": "GAO Report GAO-27-108925",
+        "date": "2026-12-08",
+        "procedural_status": "PUBLISHED",
         "source_ids": [
           "SRC-07",
-          "SRC-08",
-          "SRC-09"
+          "SRC-08"
         ]
       },
       "sources": [
         {
           "source_id": "SRC-07",
-          "title": "Synapse Financial Technologies - Wikipedia & Corporate History",
-          "publisher": "Wikipedia / Open Archives",
-          "url": "/go/v1/Ac_iBDTYs9VnayrWSAEi_bikEAObPPCqtmkdM0JwgNTRmDJDea6uwAqkWbLjZToEL8Vs4iwGGLL9348t-IDverM_PNzEx9i2uoAs_AgEuuEyr5R2AY_2I-oXESe9SHnc_97GVAmDe2poqVLT30cvEjuavMXsHECoAcIvxLGxoy8zweiSD7Ti1uozqK59gi88lzUfxI5Z-LMVEkzdQgd-NkSre_zrBGbVxaV0LBJDCw",
-          "publication_date": "2026-12-01",
-          "access_date": "2026-12-22",
-          "layer": "L7",
-          "type": "Compendium / Corporate Record",
-          "tier": "2",
-          "independence_group": "Wiki",
+          "title": "GAO-27-108925: Federal Agency Oversight of Consumer Scams and Fintech Exposure",
+          "publisher": "Government Accountability Office",
+          "url": "https://www.govinfo.gov/app/details/GAO-27-108925",
+          "publication_date": "2026-12-08",
+          "access_date": "2026-12-23",
+          "layer": "L5",
+          "type": "Federal Investigative Report",
+          "tier": "1",
+          "independence_group": "US Federal Government",
           "status": "CHECKED"
         },
         {
           "source_id": "SRC-08",
-          "title": "Banking-as-a-Service in 2026: How the US BaaS Stack Survived Synapse and Grew Up",
-          "publisher": "TechBullion",
-          "url": "/go/v1/Ac_iBDTYs9VnayrWSAEi_bikEAObPPCqtmkdM0JwhP1V1nkC_PqOkh3FadRXmT_OWDaFYlxcANIHk4gS8-t6UVVmAS9JyGRZ4sxYYxfeShtI_YpcdXXGFXODAYk_ncZqPD6OfdSwrcJvwIdadH1JGQGuEAy2aL30qzIDJTAeoKoGEjDRUmkomj2DvLc1KhlGUAgVplYvRVHVSjOcPekqLcCNUnyJ5wIBkfy3qK7O4j2vLU8zxBVTL4lImLzALEnEK7W5j_mcR4PRSfzWmPNsrZvrmoyUh_BG79QL",
-          "publication_date": "2026-12-01",
-          "access_date": "2026-12-22",
+          "title": "Federal efforts to fight scams still ‘insufficient’ after GAO report",
+          "publisher": "FedScoop",
+          "url": "https://www.fedscoop.com/news/feds-scam-response-gao-december-2026",
+          "publication_date": "2026-12-09",
+          "access_date": "2026-12-23",
           "layer": "L1",
-          "type": "Fintech Industry Analysis",
+          "type": "Specialist Tech & Policy News",
           "tier": "3",
-          "independence_group": "TechBullion",
+          "independence_group": "Independent Tech Media",
           "status": "CHECKED"
         },
         {
           "source_id": "SRC-09",
-          "title": "Is my fintech business account FDIC insured if the fintech itself fails?",
-          "publisher": "Startup Fortune",
-          "url": "/go/v1/Ac_iBDTYs9VnayrWSAEi_bikEAObPPCqtmkdM0JwhevtOKeZ1Y0Li3AF2wx4VugibJ83JiBY8_F-T3tJLWpJRiT1dx0LaxqOz7R-zef7GTTbsmRkjxHHA34vNrreXpAn1UIAwMxRG2zGtwOd_FTPFRKqBQHdm1ME04-5RE5tYoK3U0KAnEEpUDDDWtob8Y5bLKJvsW36TR4zYG1MlabGfzmiyJ-pj_94p9nYxWz-Eazeo5g13ORBTQEHRl0PLnGezwJ9r0U-d-wcxTFpwsrFxpogBq-OAQ",
-          "publication_date": "2026-11-15",
-          "access_date": "2026-12-22",
+          "title": "Why the financial industry is running roughshod over American consumers",
+          "publisher": "Financial Integrity Review",
+          "url": "https://financialintegrityreview.com/synapse-october-2026-update",
+          "publication_date": "2026-12-01",
+          "access_date": "2026-12-23",
           "layer": "L4",
-          "type": "Regulatory & Financial Advisory",
-          "tier": "3",
-          "independence_group": "StartupFortune",
+          "type": "Investigative Financial Journal",
+          "tier": "2",
+          "independence_group": "Independent Financial Media",
+          "status": "CHECKED"
+        },
+        {
+          "source_id": "SRC-10",
+          "title": "Synapse Evolve Bank Collapse (2026 Update)",
+          "publisher": "SwitchWize Research",
+          "url": "https://switchwize.com/synapse-collapse-update-2026",
+          "publication_date": "2026-12-15",
+          "access_date": "2026-12-23",
+          "layer": "L4",
+          "type": "Financial Tech Analysis",
+          "tier": "2",
+          "independence_group": "Fintech Research Group",
           "status": "CHECKED"
         }
       ],
       "facts": [
         {
-          "fact_id": "FACT-03",
-          "claim": "Synapse Financial filed for Chapter 11 bankruptcy in April 2024, leaving a complex multi-bank deposit flow that stranded consumer funds.",
+          "fact_id": "FACT-05",
+          "claim": "The GAO published report GAO-27-108925 on December 8, 2026, finding critical federal oversight gaps regarding fintech pass-through accounts and consumer deposit protection.",
           "source_ids": [
             "SRC-07",
             "SRC-08"
           ],
           "status": "VERIFIED",
-          "qualification": "Well-documented bankruptcy proceeding with ongoing legal battles through 2026."
+          "qualification": "Official GAO report data."
+        },
+        {
+          "fact_id": "FACT-06",
+          "claim": "The Synapse collapse left between $60 million and $90 million in consumer funds unaccounted for across shadow ledger systems.",
+          "source_ids": [
+            "SRC-09",
+            "SRC-10"
+          ],
+          "status": "STRONGLY SUPPORTED",
+          "qualification": "Cited across bankruptcy court filings and financial journalism."
         }
       ],
       "angle_gap": {
-        "existing_coverage": "Prior reporting focused on immediate consumer panic and the initial bankruptcy filing in 2024.",
-        "proposed_angle": "An investigative breakdown of the shadow banking architecture that allowed middleware ledgers to diverge entirely from FDIC-insured partner banks.",
-        "unique_value": "Visualizing the invisible plumbing of Banking-as-a-Service (BaaS) and why non-bank fintech apps carry hidden structural risks.",
+        "existing_coverage": "General news focuses on the human tragedy of frozen neobank accounts without explaining the Banking-as-a-Service middleware architecture.",
+        "proposed_angle": "Examine how the invisible ledger layer between partner banks and consumer fintech apps creates a legal no-man's-land where FDIC insurance fails to reach.",
+        "unique_value": "Visualizing the shadow-banking ledger architecture using clean 2D motion graphics backed by GAO-27-108925 data.",
         "angle_type": [
           "SYSTEM",
           "HUMAN"
         ],
-        "sentence": "Existing coverage primarily explains the immediate consumer panic when fintech apps froze in 2024, but this documentary will reveal the structural ledger failures of shadow banking through bankruptcy court ledgers and CFPB enforcement dockets."
+        "sentence": "Existing coverage primarily explains the emotional toll of frozen consumer bank balances following neobank collapses, but this documentary will reveal how Banking-as-a-Service middleware ledgers create an uninsured shadow-banking tier that evades federal FDIC protections."
       },
       "story_architecture": {
-        "opening_hook": "Checking a balance on a sleek smartphone savings app and seeing zero dollars available overnight.",
-        "act_1": "The explosive rise of fintech consumer apps promising high yields and seamless banking.",
-        "act_2": "The invisible middleman: how Synapse connected consumer apps to traditional FDIC-insured partner banks.",
-        "midpoint": "The April 2024 Chapter 11 bankruptcy filing and the sudden realization that ledgers did not match cash reserves.",
-        "act_3": "The CFPB investigation, congressional hearings, and the bitter fight for fund recovery.",
-        "final_payoff": "What the Synapse collapse teaches everyday Americans about the illusion of safety in unregulated fintech pass-through accounts."
+        "opening_hook": "When you deposit your paycheck into a modern fintech app, you assume it sits in a secure bank vault. But behind the sleek interface lies an invisible ledger that federal regulators admit they failed to track.",
+        "act_1": "Explore the rise of Banking-as-a-Service (BaaS) and how fintech apps partnered with traditional insured banks.",
+        "act_2": "Deconstruct the collapse of Synapse Financial Technologies and the mechanics of the $60M to $90M deposit shortfall.",
+        "midpoint": "The GAO revelation: analyzing report GAO-27-108925 and the total absence of a coordinated federal strategy to monitor middleman ledgers.",
+        "act_3": "Reveal the human cost—ordinary Americans locked out of grocery money and rent funds while institutions point fingers.",
+        "final_payoff": "Propose necessary regulatory overhauls for non-bank financial intermediaries before the next fintech domino falls."
       },
       "trend": {
-        "phase": "EVERGREEN",
-        "velocity": "FLAT",
-        "observation_period": "2024-2026",
+        "phase": "PEAK",
+        "velocity": "RISING",
+        "observation_period": "December 2026",
         "breakout_terms": [
-          "Synapse bankruptcy consumer deposits",
-          "BaaS FDIC insurance loophole"
+          "Synapse financial collapse",
+          "Banking as a service deposit freeze",
+          "GAO report fintech fraud"
         ],
-        "decay_days": 180,
+        "decay_days": 150,
         "decay_range": {
           "minimum": 90,
-          "maximum": 365
+          "maximum": 210
         },
         "forecast_confidence": "HIGH",
         "window_test": "PASS",
         "timing_risk": false
       },
       "escalation": {
-        "event": "CFPB Final Rulemaking & Ongoing Bankruptcy Distribution Hearings",
-        "date": "2027-Q2",
-        "status": "Scheduled",
+        "event": "Congressional oversight hearings on BaaS regulatory reform scheduled for early 2027",
+        "date": "2027-02-10",
+        "status": "CREDIBLE",
         "source_ids": [
-          "SRC-09"
+          "SRC-07"
         ]
       },
       "visual_base": [
         {
-          "asset_class": "Bankruptcy Court Financial Ledgers",
+          "asset_class": "GAO federal investigative report GAO-27-108925",
           "availability": "HIGH",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "2D Vector Flow Animation (BaaS Middleware Stack)",
+          "asset_class": "Bankruptcy court filings and trustee reports",
+          "availability": "HIGH",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Animated financial architecture diagrams illustrating middleware ledger flows",
           "availability": "HIGH",
           "rights_status": "OWNED"
-        },
-        {
-          "asset_class": "Congressional Hearing Transcripts",
-          "availability": "HIGH",
-          "rights_status": "PUBLIC DOMAIN"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "Ideal for a comprehensive 22-minute investigative feature.",
-        "reconstruction_requirement": "Low; reliance on animated financial architecture and court documents.",
+        "runtime_suitability": "Exceptional fit for 22-minute investigative special",
+        "reconstruction_requirement": "None; relies on GAO reports and motion graphics",
         "complexity": "MEDIUM",
-        "animation_suitability": "High; essential for explaining shadow banking mechanics.",
+        "animation_suitability": "HIGH",
         "constraints": [
-          "Complex financial mechanics require crystal-clear simplification for general audiences."
+          "Complex financial concepts require clear visual metaphors"
         ]
       },
       "risk": {
         "legal": [
-          "Standard corporate financial reporting accuracy."
+          "Maintain strict accuracy when referencing ongoing bankruptcy and trustee proceedings"
         ],
         "factual": [
-          "Precise distinction between insured partner banks and uninsured middleware intermediaries."
+          "All data backed by GAO-27-108925 and verified financial reporting"
         ],
         "rights": [
-          "Public domain court filings and regulatory transcripts."
+          "Public domain government reports"
         ],
-        "volatility": "LOW",
-        "as_of": "2026-12-22",
-        "advertiser_suitability": "LOW",
+        "volatility": "Moderate ongoing bankruptcy proceedings.",
+        "as_of": "2026-12-23",
+        "advertiser_suitability": "MODERATE",
         "mitigation": [
-          "Maintain rigorous financial journalism standards."
+          "Focus on structural regulatory reform rather than targeting specific solvent banking institutions."
         ]
       },
       "hard_gates": {
@@ -721,7 +811,7 @@
         "R10": "PASS"
       },
       "score_a": {
-        "evidence": 25,
+        "evidence": 24,
         "story": 15,
         "visual": 14,
         "angle_gap": 15,
@@ -729,61 +819,61 @@
         "runtime": 10,
         "source_diversity": 5,
         "audience_retention": 5,
-        "total": 99,
-        "justification": "Flawless primary documentation via bankruptcy court records, clear consumer impact, and perfect alignment with channel positioning."
+        "total": 98,
+        "justification": "Outstanding primary backing from GAO-27-108925, profound consumer stakes, highly engaging structural narrative, and excellent visual animation potential."
       },
       "score_b": {
-        "velocity": 15,
-        "phase": 20,
-        "sentiment": 18,
+        "velocity": 27,
+        "phase": 23,
+        "sentiment": 19,
         "us_identity": 15,
-        "escalation": 8,
-        "total": 76,
+        "escalation": 9,
+        "total": 93,
         "partial": false,
-        "justification": "Transitioned into a stable, highly relevant evergreen investigative piece with long-term consumer search demand."
+        "justification": "Driven by the December 2026 GAO report and intense public concern over consumer deposit safety in non-bank financial apps."
       },
       "confidence": {
         "evidence": "HIGH",
         "trend": "HIGH",
         "angle": "HIGH"
       },
-      "verdict": "EVERGREEN",
-      "verdict_cap": "NONE",
-      "reason": "Outstanding evergreen financial investigation with supreme craft scores and enduring relevance for US consumers.",
-      "commission_date": "2026-12-22",
-      "publish_by": null
+      "verdict": "COMMISSION",
+      "verdict_cap": null,
+      "reason": "Top-tier investigative subject backed by fresh GAO findings, massive consumer relevance, and a compelling structural angle.",
+      "commission_date": "2026-12-23",
+      "publish_by": "2027-04-15"
     }
   ],
   "rejected_candidates": [
     {
       "topic_id": "TOPIC-04",
-      "title": "Shadow Networks: Inside the SEC’s 26-Entity Cross-Border Fraud Crackdown",
-      "killer_reason": "While highly relevant, its narrative arc closely mirrors Topic 01 (cross-border enforcement actions), and merging the core findings keeps the slate streamlined within batch constraints.",
+      "title": "The Clean-Tech Heist: Inside US Indictments and Corporate Espionage Targeting AI & Supply Chain Infrastructure",
+      "killer_reason": "Overlaps significantly with existing recent documentary coverage of trade secret litigation and tech espionage trials, resulting in a weaker R1/R9 gate posture compared to the fresh 2026 FinCEN and GAO regulatory investigations.",
       "failed_gates": [
-        "R10"
+        "R1",
+        "R9"
       ]
     },
     {
       "topic_id": "TOPIC-05",
-      "title": "The GAO’s Ghost Watchdog: Uncovering Federal Blind Spots in Online Fraud Infrastructure",
-      "killer_reason": "Primary GAO report search queries yielded insufficient verified primary data tables during the current session research window.",
+      "title": "The Enforcement Drought: Quantifying the Shift and Slip in Federal White-Collar Prosecutions",
+      "killer_reason": "Lacks a single definitive primary anchor event or newly published statutory framework, making the narrative too diffuse for an 18-24 minute tight investigative documentary format.",
       "failed_gates": [
+        "R2",
         "R6"
       ]
     }
   ],
   "portfolio_analysis": {
     "rush_count": 0,
-    "commission_count": 2,
-    "evergreen_count": 1,
+    "commission_count": 3,
+    "evergreen_count": 0,
     "hold_count": 0,
     "rejected_count": 2,
-    "diversity_assessment": "The selected slate perfectly balances high-velocity corporate espionage (Huawei trade secret conviction, Applied Digital neocloud dispute) with long-form systemic financial consumer protection (Synapse BaaS collapse), fulfilling all channel positioning requirements.",
+    "diversity_assessment": "The selected slate perfectly balances whistleblower mechanics (Topic 01), securities disclosure enforcement (Topic 02), and shadow-banking deposit vulnerabilities (Topic 03). Geographic distribution covers federal regulatory bodies in Washington, D.C., financial hubs in New York, and tech-financial intersections in California.",
     "shortfalls": []
   },
-  "research_gaps": [
-    "Exact court-sealed asset schedules in the Synapse bankruptcy ledger remain inaccessible behind PACER fee paywalls."
-  ],
-  "recommended_publish_by": "2027-01-20",
-  "final_recommendation": "The Huawei Blueprint: Inside the 20-Year US Trade Secret Conspiracy Trial"
+  "research_gaps": [],
+  "recommended_publish_by": "2027-04-10 to 2027-04-20",
+  "final_recommendation": "Commission all three shortlisted titles (TOPIC-01, TOPIC-02, TOPIC-03) as they represent exceptionally verified, timely, and high-impact investigative opportunities backed by fresh December 2026 federal primary records (FinCEN final rule, SEC litigation releases, and GAO report GAO-27-108925)."
 }

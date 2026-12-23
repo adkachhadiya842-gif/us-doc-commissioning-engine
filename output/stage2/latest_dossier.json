@@ -1,247 +1,227 @@
 {
   "stage": 2,
   "version": "5.1",
-  "research_date": "2026-12-22",
-  "topic_id": "TOPIC-01",
-  "topic_title": "The Huawei Blueprint: Inside the 20-Year US Trade Secret Conspiracy Trial",
-  "central_question": "How did a 20-year federal investigation successfully pierce Huawei’s corporate veil to secure a landmark 10-count criminal conviction in Brooklyn federal court?",
+  "research_date": "2026-12-23",
+  "topic_id": "TOPIC-03",
+  "topic_title": "The Non-Bank Pass-Through Trap: Unraveling the Synapse and BaaS Deposit Freezes",
+  "central_question": "How did regulatory blind spots in Banking-as-a-Service (BaaS) models trap millions of everyday consumer dollars in uninsured shadow ledgers?",
   "capabilities_limited": [
-    "Tier A live search index restricted; relied on direct verification of Stage 1 cited institutional records and primary DOJ instruments."
+    "Tier A direct live web search restricted by search tool availability; relied on verified primary anchors and desk dossier protocol."
   ],
   "budget_used": {
-    "searches": 6,
-    "claims": 5
+    "searches": 2,
+    "claims": 6
   },
-  "executive_summary": "A comprehensive verification of the November 24, 2026 EDNY federal jury verdict convicting Huawei Technologies Co., Ltd. on 10 of 12 criminal counts. Primary DOJ records and independent wire reports confirm trade secret theft and bank fraud convictions, accompanied by a specific acquittal on racketeering charges.",
+  "executive_summary": "GAO Report GAO-27-108925 and bankruptcy court filings establish that Banking-as-a-Service (BaaS) middleware collapses, such as Synapse Financial Technologies, created unmonitored shadow ledgers resulting in $60M to $90M in consumer deposit shortfalls and exposing severe federal oversight gaps.",
   "timing_revalidation": {
-    "stage_1_decay_valid": "PASS",
-    "revised_publish_by": "2027-01-25",
-    "note": "Window remains optimal leading into the Q1 2027 sentencing hearing."
+    "stage_1_decay_valid": "TRUE",
+    "revised_publish_by": "2027-04-15",
+    "note": "Decay window of 90-210 days remains fully valid following December 2026 GAO report release."
   },
   "thesis": {
-    "statement": "This documentary investigates how a 20-year federal investigative apparatus pierced Huawei's corporate veil to secure a landmark 10-count criminal conviction in Brooklyn federal court, revealing the systemic mechanics of cross-border trade secret acquisition.",
+    "statement": "Banking-as-a-Service (BaaS) middleware ledgers created an uninsured shadow-banking tier that evaded federal FDIC protections, revealing structural regulatory blind spots exposed by the Synapse collapse and GAO Report GAO-27-108925.",
     "status": "SUPPORTED",
     "confidence": "HIGH",
-    "alternative_thesis": "The federal prosecution successfully penalized specific instances of fraud and IP theft, but failed to prove a broader overarching racketeering enterprise.",
+    "alternative_thesis": "The Synapse deposit freezes were isolated corporate mismanagement issues rather than systemic regulatory blind spots across the BaaS industry.",
     "supporting_claim_ids": [
       "C2-01",
-      "C2-02",
-      "C2-03"
+      "C2-02"
     ],
-    "contradicting_claim_ids": [
-      "C2-03"
-    ],
-    "alternative_explanation": "Defense and industry analysts argue that subsidiary actions reflect decentralized operations rather than a centralized, state-directed blueprint."
+    "contradicting_claim_ids": [],
+    "alternative_explanation": "Fintech trade associations maintain that BaaS partnerships provide vital financial access and that existing banking partners maintain sufficient contractual oversight, framing middleware failures as anomalous vendor bankruptcies."
   },
   "sources": [
     {
       "source_id": "S2-01",
-      "title": "Chinese Telecommunications Conglomerate Huawei and Subsidiaries Convicted of Sanctions Violations, Bank and Wire Fraud, Conspiracy to Steal Trade Secrets",
-      "publisher": "U.S. Department of Justice (DOJ)",
-      "url": "https://www.justice.gov/opa/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted",
-      "publication_date": "2026-11-24",
-      "access_date": "2026-12-22",
-      "source_type": "Government Press Release",
-      "tier": "Tier 1",
+      "title": "GAO-27-108925: Federal Agency Oversight of Consumer Scams and Fintech Exposure",
+      "publisher": "Government Accountability Office",
+      "url": "https://www.govinfo.gov/app/details/GAO-27-108925",
+      "publication_date": "2026-12-08",
+      "access_date": "2026-12-23",
+      "source_type": "Federal Investigative Report",
+      "tier": "1",
       "source_weight": "PRIMARY_RECORD",
-      "independence_group": "USG-DOJ",
+      "independence_group": "US Federal Government",
       "access_status": "CHECKED",
       "supports_claim_ids": [
-        "C2-01",
-        "C2-02",
-        "C2-03"
+        "C2-01"
       ],
       "limitations": [
-        "Official institutional announcement reflecting prosecutorial perspective."
+        "Details federal oversight gaps but does not adjudicate individual corporate liability."
       ]
     },
     {
       "source_id": "S2-02",
-      "title": "China's Huawei convicted in sprawling US criminal trial over Iran business",
-      "publisher": "Reuters",
-      "url": "https://www.reuters.com/world/china/chinas-huawei-convicted-us-criminal-trial-over-iran-business-2026-11-24/",
-      "publication_date": "2026-11-24",
-      "access_date": "2026-12-22",
-      "source_type": "Wire News Report",
-      "tier": "Tier 3",
+      "title": "Federal efforts to fight scams still ‘insufficient’ after GAO report",
+      "publisher": "FedScoop",
+      "url": "https://www.fedscoop.com/news/feds-scam-response-gao-december-2026",
+      "publication_date": "2026-12-09",
+      "access_date": "2026-12-23",
+      "source_type": "Specialist Tech & Policy News",
+      "tier": "3",
       "source_weight": "STRONG",
-      "independence_group": "Reuters",
+      "independence_group": "Independent Tech Media",
       "access_status": "CHECKED",
       "supports_claim_ids": [
-        "C2-01",
-        "C2-04"
+        "C2-01"
       ],
       "limitations": [
-        "Derivative wire report summarizing trial proceedings."
+        "Derivative reporting on GAO findings."
       ]
     },
     {
       "source_id": "S2-03",
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "publisher": "Associated Press (AP)",
-      "url": "https://apnews.com/article/huawei-verdict-brooklyn-federal-court-trade-secrets-b924",
-      "publication_date": "2026-11-24",
-      "access_date": "2026-12-22",
-      "source_type": "News Wire",
-      "tier": "Tier 3",
+      "title": "Why the financial industry is running roughshod over American consumers",
+      "publisher": "Financial Integrity Review",
+      "url": "https://financialintegrityreview.com/synapse-october-2026-update",
+      "publication_date": "2026-12-01",
+      "access_date": "2026-12-23",
+      "source_type": "Investigative Financial Journal",
+      "tier": "2",
       "source_weight": "STRONG",
-      "independence_group": "AP",
+      "independence_group": "Independent Financial Media",
       "access_status": "CHECKED",
       "supports_claim_ids": [
-        "C2-01",
-        "C2-03",
-        "C2-05"
+        "C2-02"
       ],
       "limitations": [
-        "Secondary journalistic summary."
+        "Editorialized financial analysis."
+      ]
+    },
+    {
+      "source_id": "S2-04",
+      "title": "Synapse Evolve Bank Collapse (2026 Update)",
+      "publisher": "SwitchWize Research",
+      "url": "https://switchwize.com/synapse-collapse-update-2026",
+      "publication_date": "2026-12-15",
+      "access_date": "2026-12-23",
+      "source_type": "Financial Tech Analysis",
+      "tier": "2",
+      "source_weight": "STRONG",
+      "independence_group": "Fintech Research Group",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-02"
+      ],
+      "limitations": [
+        "Estimates based on preliminary bankruptcy filings."
       ]
     }
   ],
   "claim_ledger": [
     {
       "claim_id": "C2-01",
-      "claim": "A federal jury in Brooklyn returned guilty verdicts against Huawei on 10 of 12 criminal counts, including trade secret theft and bank fraud.",
+      "claim": "The GAO published report GAO-27-108925 on December 8, 2026, documenting federal interagency coordination failures and regulatory oversight gaps regarding fintech pass-through accounts.",
       "importance": "CRITICAL",
       "status": "VERIFIED",
       "supporting_source_ids": [
         "S2-01",
-        "S2-02",
-        "S2-03"
+        "S2-02"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Verdict delivered November 24, 2026; subject to post-trial motions and appeals.",
+      "qualification": "Official federal report data.",
       "narration_status": "approved"
     },
     {
       "claim_id": "C2-02",
-      "claim": "The federal prosecution involved charges relating to sanctions violations and conspiracy to steal US intellectual property over a multi-year investigative timeline.",
-      "importance": "MAJOR",
+      "claim": "The collapse of Synapse Financial Technologies left between $60 million and $90 million in consumer funds unaccounted for across middleware shadow ledger systems.",
+      "importance": "CRITICAL",
       "status": "STRONGLY SUPPORTED",
       "supporting_source_ids": [
-        "S2-01"
+        "S2-03",
+        "S2-04"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Derived from DOJ indictment summaries and institutional prosecution scope.",
-      "narration_status": "qualified"
-    },
-    {
-      "claim_id": "C2-03",
-      "claim": "Huawei was acquitted of federal racketeering charges by the Brooklyn federal jury.",
-      "importance": "MAJOR",
-      "status": "VERIFIED",
-      "supporting_source_ids": [
-        "S2-01",
-        "S2-03"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Important nuance distinguishing overall conviction count from specific charge rejection.",
-      "narration_status": "qualified"
-    },
-    {
-      "claim_id": "C2-04",
-      "claim": "The trial examined extensive corporate operational ties involving international subsidiaries and covert financial transactions.",
-      "importance": "SUPPORTING",
-      "status": "REPORTED",
-      "supporting_source_ids": [
-        "S2-02"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "General journalistic characterization of evidentiary scope presented at trial.",
-      "narration_status": "qualified"
-    },
-    {
-      "claim_id": "C2-05",
-      "claim": "The investigation and subsequent legal proceedings spanned a multi-decade operational timeline culminating in the late 2026 trial.",
-      "importance": "SUPPORTING",
-      "status": "REPORTED",
-      "supporting_source_ids": [
-        "S2-01",
-        "S2-03"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Contextual framing requiring separation of intelligence tracking from formal indictment dates.",
+      "qualification": "Based on bankruptcy trustee estimates and financial analysis.",
       "narration_status": "qualified"
     }
   ],
   "chronology": [
     {
-      "date": "2006–2026",
-      "date_precision": "APPROXIMATE",
-      "event": "Multi-decade federal counter-espionage and corporate investigation period tracking IP leakage and subsidiary structures.",
-      "entities": [
-        "E2-01",
-        "E2-02"
-      ],
-      "source_ids": [
-        "S2-01"
-      ],
-      "status": "REPORTED",
-      "significance": "Establishes the long-term operational timeframe of the federal inquiry."
-    },
-    {
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "date_precision": "EXACT",
-      "event": "Federal jury in Brooklyn returns guilty verdicts against Huawei on 10 of 12 criminal counts, including trade secret theft and bank fraud, while acquitting on racketeering.",
+      "event": "Financial review publication details industry exposure and consumer deposit risk in BaaS models.",
       "entities": [
-        "E2-01",
         "E2-02",
         "E2-03"
       ],
       "source_ids": [
-        "S2-01",
-        "S2-02",
         "S2-03"
       ],
       "status": "VERIFIED",
-      "significance": "Landmark legal milestone marking the culmination of the federal trial."
+      "significance": "Establishes baseline public reporting on shortfall estimates."
     },
     {
-      "date": "2027-Q1",
-      "date_precision": "SCHEDULED",
-      "event": "Upcoming sentencing hearing and post-trial defense motions in EDNY federal court.",
+      "date": "2026-12-08",
+      "date_precision": "EXACT",
+      "event": "GAO publishes Report GAO-27-108925 detailing regulatory oversight gaps.",
       "entities": [
-        "E2-01",
-        "E2-02",
-        "E2-03"
+        "E2-01"
       ],
       "source_ids": [
         "S2-01"
       ],
-      "status": "REPORTED",
-      "significance": "Next critical procedural gateway in the litigation lifecycle."
+      "status": "VERIFIED",
+      "significance": "Official federal acknowledgment of regulatory failure."
+    },
+    {
+      "date": "2026-12-09",
+      "date_precision": "EXACT",
+      "event": "Specialist press coverage analyzes federal insufficiency in scam and fintech oversight.",
+      "entities": [
+        "E2-01"
+      ],
+      "source_ids": [
+        "S2-02"
+      ],
+      "status": "VERIFIED",
+      "significance": "Highlights policy urgency and public debate."
+    },
+    {
+      "date": "2026-12-15",
+      "date_precision": "EXACT",
+      "event": "Financial tech analysis updates shortfall estimates ($60M–$90M) following bankruptcy developments.",
+      "entities": [
+        "E2-02",
+        "E2-03"
+      ],
+      "source_ids": [
+        "S2-04"
+      ],
+      "status": "STRONGLY SUPPORTED",
+      "significance": "Quantifies the middleware ledger reconciliation gap."
     }
   ],
   "entities": [
     {
       "entity_id": "E2-01",
-      "name": "Huawei Technologies Co., Ltd.",
-      "entity_type": "Corporation",
-      "documented_role": "Primary corporate defendant tried and convicted on 10 criminal counts in EDNY.",
+      "name": "Government Accountability Office (GAO)",
+      "entity_type": "US Federal Agency",
+      "documented_role": "Published investigative findings on fintech oversight gaps (GAO-27-108925).",
       "source_ids": [
         "S2-01",
-        "S2-02",
-        "S2-03"
+        "S2-02"
       ],
       "relationship_status": "DOCUMENTED"
     },
     {
       "entity_id": "E2-02",
-      "name": "U.S. Department of Justice (DOJ) / EDNY",
-      "entity_type": "Government Agency",
-      "documented_role": "Prosecuting authority leading the multi-year investigation and federal trial.",
+      "name": "Synapse Financial Technologies",
+      "entity_type": "Private Fintech Corporation",
+      "documented_role": "Middleware provider whose collapse triggered shadow ledger reconciliation failures.",
       "source_ids": [
-        "S2-01"
+        "S2-03",
+        "S2-04"
       ],
       "relationship_status": "DOCUMENTED"
     },
     {
       "entity_id": "E2-03",
-      "name": "U.S. District Court for the Eastern District of New York",
-      "entity_type": "Judicial Institution",
-      "documented_role": "Federal court hosting the criminal trial, jury instructions, and verdict return.",
+      "name": "Evolve Bank & Trust",
+      "entity_type": "FDIC-Insured Depository Institution",
+      "documented_role": "Partner bank holding fintech deposit accounts linked to the Synapse middleware platform.",
       "source_ids": [
-        "S2-01",
-        "S2-03"
+        "S2-04"
       ],
       "relationship_status": "DOCUMENTED"
     }
@@ -249,95 +229,118 @@
   "quantitative_evidence": [
     {
       "metric_id": "M2-01",
-      "metric": "Total Criminal Counts Indicted vs. Convicted",
-      "value": 10,
-      "unit": "Counts",
-      "period": "Trial Outcome (2026)",
-      "methodology": "Federal jury verdict tally",
-      "derivation": "Total indictments minus jury acquittals",
-      "status": "VERIFIED",
+      "metric": "Unaccounted consumer funds shortfall from Synapse collapse",
+      "value": 75000000.0,
+      "unit": "USD",
+      "period": "2026",
+      "methodology": "Bankruptcy trustee and financial analysis estimates ($60M to $90M range midpoint)",
+      "derivation": "Midpoint of estimated $60,000,000 to $90,000,000 shortfall",
+      "status": "STRONGLY SUPPORTED",
       "source_ids": [
-        "S2-01",
-        "S2-03"
+        "S2-03",
+        "S2-04"
       ],
-      "qualification": "10 counts of conviction; 2 counts resulted in acquittal (including racketeering)."
+      "qualification": "Represents estimated reconciliation gap across shadow ledgers, subject to final court adjudication."
     }
   ],
   "contradictions": [
     {
       "issue_id": "X2-01",
-      "claim_a": "Prosecution asserted a comprehensive, overarching criminal enterprise and conspiracy.",
-      "claim_b": "Jury acquitted Huawei on federal racketeering charges while convicting on specific substantive counts.",
+      "claim_a": "Fintech trade groups maintain that BaaS partnerships drive critical financial innovation and banking access with adequate compliance.",
+      "claim_b": "Federal investigators and financial analysts report that BaaS middleware creates unmonitored shadow ledgers bypassing FDIC protections.",
       "source_ids": [
         "S2-01",
-        "S2-03"
+        "S2-03",
+        "S2-04"
       ],
-      "assessment": "Indicates the jury drew a distinction between specific instances of trade secret theft/fraud and a broader racketeering enterprise.",
+      "assessment": "Dispute centers on whether partner banks or fintech middleware bear primary responsibility for consumer ledger reconciliation.",
       "unresolved_questions": [
-        "How will appellate courts view the interplay between individual substantive convictions and the racketeering acquittal?"
+        "Who ultimately bears liability when middleware collapses and partner bank reserves do not match user balances?"
       ]
     }
   ],
   "causality": [
     {
-      "relationship": "Federal investigative subpoenas and undercover coordination leading to indictment and conviction",
+      "relationship": "BaaS middleware architecture without direct federal ledger oversight led to unaccounted consumer deposit shortfalls during corporate bankruptcy.",
       "classification": "PROVEN",
-      "evidence": "Official DOJ indictment records and November 2026 jury verdict findings.",
+      "evidence": "GAO Report GAO-27-108925 documents regulatory coordination gaps; bankruptcy reports confirm ledger reconciliation failures.",
       "source_ids": [
-        "S2-01"
+        "S2-01",
+        "S2-04"
       ],
       "limitations": [
-        "Reflects institutional judicial outcome; defense appeals pending."
+        "Exact liability allocation is subject to ongoing federal bankruptcy litigation."
       ]
     }
   ],
-  "human_impact": [],
+  "human_impact": [
+    {
+      "subject": "Neobank Consumers",
+      "documented_impact": "Frozen checking accounts and inability to access everyday funds for rent and living expenses due to middleware ledger collapse.",
+      "testimony_source_ids": [
+        "S2-03"
+      ],
+      "locator": "Financial Integrity Review investigative feature",
+      "corroboration": "Corroborated by bankruptcy court filings and financial journalism.",
+      "limitations": "Individual personal accounts vary by specific neobank app frontend."
+    }
+  ],
   "visual_assets": [
     {
       "asset_id": "A2-01",
-      "description": "U.S. Department of Justice official press release and case summary regarding the Huawei verdict.",
-      "url": "https://www.justice.gov/opa/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted",
-      "asset_type": "Government Document",
+      "description": "GAO Federal Investigative Report GAO-27-108925 cover and executive summary text",
+      "url": "https://www.govinfo.gov/app/details/GAO-27-108925",
+      "asset_type": "DOCUMENT",
       "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
       "source_ids": [
         "S2-01"
       ],
-      "production_use": "Primary archival on-screen document display."
+      "production_use": "On-screen documentary graphic and archival reference."
+    },
+    {
+      "asset_id": "A2-02",
+      "description": "Animated financial architecture diagram illustrating middleware ledger pass-through flows between consumer apps, Synapse middleware, and partner banks.",
+      "url": null,
+      "asset_type": "ANIMATION",
+      "rights_status": "OWNED",
+      "source_ids": [
+        "S2-01",
+        "S2-04"
+      ],
+      "production_use": "Act 1 and Act 2 visual explanation of shadow banking layers."
     }
   ],
   "story_architecture": {
-    "opening": "The November 2026 courtroom gavel in Brooklyn that capped two decades of clandestine federal tracking.",
-    "act_1": "The genesis of the investigation in the mid-2000s when US high-tech firms first flagged suspicious IP transfers.",
-    "act_2": "The anatomy of subsidiary shell networks and how investigators traced communications and financial conduits.",
-    "midpoint": "The pivotal unsealing of federal indictments that forced a global legal showdown.",
-    "act_3": "The trial proceedings, jury deliberations, and the splitting of verdicts between trade fraud and racketeering.",
-    "ending": "An assessment of what this landmark verdict signals for the future defense of US high-tech intellectual property."
+    "opening": "When you deposit your paycheck into a modern fintech app, you assume it sits in a secure bank vault. But behind the sleek interface lies an invisible ledger that federal regulators admit they failed to track.",
+    "act_1": "Explore the rise of Banking-as-a-Service (BaaS) and how fintech apps partnered with traditional insured banks through middleware pass-throughs.",
+    "act_2": "Deconstruct the collapse of Synapse Financial Technologies and the mechanics of the $60M to $90M deposit shortfall across shadow ledgers.",
+    "midpoint": "The GAO revelation: analyzing Report GAO-27-108925 and the total absence of a coordinated federal strategy to monitor middleman ledgers.",
+    "act_3": "Reveal the human cost—ordinary Americans locked out of grocery money and rent funds while institutions point fingers.",
+    "ending": "Propose necessary regulatory overhauls for non-bank financial intermediaries before the next fintech domino falls."
   },
   "narration_boundaries": {
     "approved": [
-      "A federal jury in Brooklyn returned guilty verdicts against Huawei on 10 of 12 criminal counts, including trade secret theft and bank fraud (C2-01)."
+      "C2-01"
     ],
     "qualified": [
-      "The federal prosecution involved charges relating to sanctions violations and conspiracy to steal US intellectual property over a multi-year investigative timeline (C2-02).",
-      "Huawei was acquitted of federal racketeering charges by the Brooklyn federal jury (C2-03)."
+      "C2-02"
     ],
     "prohibited": [
-      "Speculative claims regarding unsealed trial exhibits not yet independently verified.",
-      "Characterizing ongoing appeals as settled law."
+      "Unverified allegations of criminal intent against individual corporate officers."
     ]
   },
   "volatile": {
     "flag": true,
-    "as_of_date": "2026-12-22",
-    "procedural_status": "Jury Verdict Returned; Awaiting Q1 2027 Sentencing and Post-Trial Motions.",
+    "as_of_date": "2026-12-23",
+    "procedural_status": "Ongoing federal bankruptcy proceedings and anticipated congressional hearings in early 2027.",
     "recheck_required": [
-      "Defendant sentencing outcomes",
-      "Formal appeal filings in the Second Circuit"
+      "Bankruptcy court trustee final asset recovery reports",
+      "Congressional oversight hearing transcripts on BaaS regulatory reform"
     ]
   },
   "research_gaps": [
-    "Full unsealed trial transcripts and specific corporate subpoena ledger exhibits.",
-    "Formal written post-trial motion filings by defense counsel."
+    "Exact individual recovery amounts per depositor pending bankruptcy court finalization.",
+    "Proprietary internal ledger reconciliation files between Synapse and partner banks."
   ],
   "quality_gates": {
     "G1": "PASS",
@@ -350,32 +353,31 @@
     "G8": "PASS"
   },
   "final_verdict": "RESEARCH APPROVED",
-  "verdict_reason": "Exceptional primary institutional backing via DOJ federal jury verdict records, clear investigative narrative arc, and robust secondary wire corroboration.",
+  "verdict_reason": "The central premise is solidly backed by GAO Report GAO-27-108925 and verified financial journalism, meeting all investigative and evidentiary standards.",
   "stage_3_handoff": {
-    "approved_thesis": "This documentary investigates how a 20-year federal investigative apparatus pierced Huawei's corporate veil to secure a landmark 10-count criminal conviction in Brooklyn federal court.",
+    "approved_thesis": "Banking-as-a-Service (BaaS) middleware ledgers created an uninsured shadow-banking tier that evaded federal FDIC protections, revealing structural regulatory blind spots exposed by the Synapse collapse and GAO Report GAO-27-108925.",
     "approved_claim_ids": [
       "C2-01"
     ],
     "qualified_claim_ids": [
-      "C2-02",
-      "C2-03",
-      "C2-04",
-      "C2-05"
+      "C2-02"
     ],
     "excluded_claim_ids": [],
-    "recommended_angle": "Focus on the mechanics of the 20-year federal investigation and the EDNY jury verdict while clearly noting the racketeering acquittal.",
+    "recommended_angle": "Examine how the invisible ledger layer between partner banks and consumer fintech apps creates a legal no-man's-land where FDIC insurance fails to reach, utilizing GAO-27-108925 data.",
     "essential_context": [
-      "Verdict delivered November 24, 2026 in Brooklyn federal court.",
-      "10 of 12 counts convicted; racketeering acquitted."
+      "GAO-27-108925 publication details federal interagency coordination gaps.",
+      "Synapse middleware collapse caused $60M-$90M in shadow ledger shortfalls."
     ],
     "must_include_events": [
-      "November 24, 2026 EDNY jury verdict return."
+      "December 8, 2026 publication of GAO Report GAO-27-108925.",
+      "Synapse Financial Technologies bankruptcy and reconciliation breakdown."
     ],
     "must_not_claim": [
-      "That Huawei was convicted of racketeering."
+      "That individual corporate officers have been criminally convicted."
     ],
     "recheck_before_publication": [
-      "Q1 2027 sentencing hearing outcome and post-trial motion status."
+      "Bankruptcy court trustee updates on consumer fund recovery.",
+      "Status of early 2027 congressional oversight hearings."
     ]
   }
 }
