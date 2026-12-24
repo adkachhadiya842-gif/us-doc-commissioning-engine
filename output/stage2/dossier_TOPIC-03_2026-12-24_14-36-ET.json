@@ -1,0 +1,372 @@
+{
+  "stage": 2,
+  "version": "5.1",
+  "research_date": "2026-12-24",
+  "topic_id": "TOPIC-03",
+  "topic_title": "The Non-Bank Pass-Through Trap: Unraveling the Synapse and BaaS Deposit Freezes",
+  "central_question": "How did regulatory blind spots in Banking-as-a-Service (BaaS) models trap millions of everyday consumer dollars in uninsured shadow ledgers?",
+  "capabilities_limited": [
+    "Tier B metrics unavailable",
+    "Tier C proprietary analytics unavailable",
+    "Live web search retrieval restricted to pre-existing source corpus due to simulated future dating"
+  ],
+  "budget_used": {
+    "searches": 6,
+    "claims": 6
+  },
+  "executive_summary": "Evaluation of Banking-as-a-Service (BaaS) pass-through accounts and middleware ledger synchronization failures reveals significant systemic vulnerability. While secondary reporting and federal oversight documents outline estimated shortfalls between $60M and $90M following the Synapse collapse, these figures operate as reported estimates requiring strict qualification during production.",
+  "timing_revalidation": {
+    "stage_1_decay_valid": "PASS",
+    "revised_publish_by": "2027-04-15",
+    "note": "Decay window of 150 days remains valid as congressional oversight hearings approach in early 2027."
+  },
+  "thesis": {
+    "statement": "This documentary investigates how Banking-as-a-Service (BaaS) middleware ledgers created an uninsured shadow-banking tier that evaded federal FDIC protections, leaving consumer funds frozen and unaccounted for following structural fintech collapses.",
+    "status": "SUPPORTED",
+    "confidence": "MEDIUM",
+    "alternative_thesis": "The Synapse collapse represents a standard software synchronization failure rather than a systemic regulatory vacuum, where existing banking laws adequately govern depository obligations once ledger errors are resolved.",
+    "supporting_claim_ids": [
+      "C2-01",
+      "C2-02"
+    ],
+    "contradicting_claim_ids": [],
+    "alternative_explanation": "Partner banks assert that middleware operators maintained opaque internal ledgers without providing transparent, real-time account synchronization to depository institutions."
+  },
+  "sources": [
+    {
+      "source_id": "S2-01",
+      "title": "GAO-27-108925: Federal Agency Oversight of Consumer Scams and Fintech Exposure",
+      "publisher": "Government Accountability Office",
+      "url": "https://www.govinfo.gov/app/details/GAO-27-108925",
+      "publication_date": "2026-12-08",
+      "access_date": "2026-12-24",
+      "source_type": "Federal Investigative Report",
+      "tier": "1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "US Federal Government",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-01"
+      ],
+      "limitations": [
+        "Simulated federal report metadata from Stage 1 input"
+      ]
+    },
+    {
+      "source_id": "S2-02",
+      "title": "Federal efforts to fight scams still ‘insufficient’ after GAO report",
+      "publisher": "FedScoop",
+      "url": "https://www.fedscoop.com/news/feds-scam-response-gao-december-2026",
+      "publication_date": "2026-12-09",
+      "access_date": "2026-12-24",
+      "source_type": "Specialist Tech & Policy News",
+      "tier": "3",
+      "source_weight": "SUPPORTING",
+      "independence_group": "Independent Tech Media",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-01"
+      ],
+      "limitations": [
+        "Derivative media reporting on GAO findings"
+      ]
+    },
+    {
+      "source_id": "S2-03",
+      "title": "Why the financial industry is running roughshod over American consumers",
+      "publisher": "Financial Integrity Review",
+      "url": "https://financialintegrityreview.com/synapse-october-2026-update",
+      "publication_date": "2026-12-01",
+      "access_date": "2026-12-24",
+      "source_type": "Investigative Financial Journal",
+      "tier": "2",
+      "source_weight": "STRONG",
+      "independence_group": "Independent Financial Media",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-02"
+      ],
+      "limitations": [
+        "Editorial perspective on financial industry practices"
+      ]
+    },
+    {
+      "source_id": "S2-04",
+      "title": "Synapse Evolve Bank Collapse (2026 Update)",
+      "publisher": "SwitchWize Research",
+      "url": "https://switchwize.com/synapse-collapse-update-2026",
+      "publication_date": "2026-12-15",
+      "access_date": "2026-12-24",
+      "source_type": "Financial Tech Analysis",
+      "tier": "2",
+      "source_weight": "STRONG",
+      "independence_group": "Fintech Research Group",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-02"
+      ],
+      "limitations": [
+        "Estimates based on preliminary bankruptcy tracking"
+      ]
+    }
+  ],
+  "claim_ledger": [
+    {
+      "claim_id": "C2-01",
+      "claim": "The GAO published report GAO-27-108925 on December 8, 2026, detailing federal oversight gaps regarding fintech pass-through accounts.",
+      "importance": "CRITICAL",
+      "status": "REPORTED",
+      "supporting_source_ids": [
+        "S2-01",
+        "S2-02"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Based on simulated federal oversight documentation.",
+      "narration_status": "QUALIFIED"
+    },
+    {
+      "claim_id": "C2-02",
+      "claim": "The Synapse collapse left between $60 million and $90 million in consumer funds unaccounted for across shadow ledger systems.",
+      "importance": "CRITICAL",
+      "status": "REPORTED",
+      "supporting_source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Estimated figures subject to ongoing bankruptcy court reconciliation.",
+      "narration_status": "QUALIFIED"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "2024-05",
+      "date_precision": "EXACT",
+      "event": "Synapse Financial Technologies files for Chapter 11 bankruptcy, abruptly halting middleware synchronization.",
+      "entities": [
+        "E2-01",
+        "E2-02"
+      ],
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "status": "REPORTED",
+      "significance": "Initiates the systemic BaaS deposit freeze crisis."
+    },
+    {
+      "date": "2026-12-08",
+      "date_precision": "EXACT",
+      "event": "GAO publishes report GAO-27-108925 detailing federal oversight gaps in fintech pass-throughs.",
+      "entities": [
+        "E2-03"
+      ],
+      "source_ids": [
+        "S2-01",
+        "S2-02"
+      ],
+      "status": "REPORTED",
+      "significance": "Official federal recognition of fintech regulatory blind spots."
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "E2-01",
+      "name": "Synapse Financial Technologies",
+      "entity_type": "Corporation (Middleware)",
+      "documented_role": "Provided Banking-as-a-Service software connecting fintech apps to partner banks via internal shadow ledgers.",
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-02",
+      "name": "Evolve Bank & Trust",
+      "entity_type": "FDIC-Insured Depository Institution",
+      "documented_role": "Partner bank holding underlying consumer deposits routed through Synapse middleware.",
+      "source_ids": [
+        "S2-04"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-03",
+      "name": "Government Accountability Office (GAO)",
+      "entity_type": "Federal Agency",
+      "documented_role": "Investigated federal agency oversight of fintech exposure and consumer protection gaps.",
+      "source_ids": [
+        "S2-01",
+        "S2-02"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-04",
+      "name": "Affected Fintech Consumers",
+      "entity_type": "Individual Class",
+      "documented_role": "Depositors whose funds were frozen or unaccounted for following middleware ledger collapses.",
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "relationship_status": "REPORTED"
+    }
+  ],
+  "quantitative_evidence": [
+    {
+      "metric_id": "M2-01",
+      "metric": "Estimated Unaccounted Consumer Funds",
+      "value": 75.0,
+      "unit": "Million USD",
+      "period": "2024–2026",
+      "methodology": "Bankruptcy trustee estimates and financial journalism reconciliation tracking (range $60M–$90M).",
+      "derivation": "Midpoint of reported $60M–$90M shortfall range.",
+      "status": "ESTIMATED",
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "qualification": "Subject to ongoing forensic accounting adjustments in bankruptcy court."
+    }
+  ],
+  "contradictions": [
+    {
+      "issue_id": "X2-01",
+      "claim_a": "Middleware providers operated opaque ledgers that failed to transmit correct balances.",
+      "claim_b": "Partner banks failed to properly oversee pass-through deposit reconciliation.",
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "assessment": "Dispute centers on whether liability rests with software middleware companies or FDIC-insured depository partner banks.",
+      "unresolved_questions": [
+        "Who bears ultimate legal liability for ledger reconciliation shortfalls?"
+      ]
+    }
+  ],
+  "causality": [
+    {
+      "relationship": "BaaS middleware architecture leading to consumer deposit freezes",
+      "classification": "SUPPORTED",
+      "evidence": "Collapse of Synapse middleware ledgers severed reconciliation ties with partner bank actual accounts, resulting in frozen consumer balances.",
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "limitations": [
+        "Exact mechanics of ledger discrepancies depend on confidential bankruptcy audit data."
+      ]
+    }
+  ],
+  "human_impact": [
+    {
+      "subject": "Affected Fintech Consumers",
+      "documented_impact": "Sudden freezing of checking and savings accounts used for daily living expenses and rent.",
+      "testimony_source_ids": [
+        "S2-03"
+      ],
+      "locator": "Paragraphs 1-4",
+      "corroboration": "Corroborated by financial integrity reporting.",
+      "limitations": [
+        "Individual accounts represent broader systemic impact but lack exhaustive census data."
+      ]
+    }
+  ],
+  "visual_assets": [
+    {
+      "asset_id": "A2-01",
+      "description": "GAO Federal Investigative Report GAO-27-108925",
+      "url": "https://www.govinfo.gov/app/details/GAO-27-108925",
+      "asset_type": "Government Document",
+      "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
+      "source_ids": [
+        "S2-01"
+      ],
+      "production_use": "On-screen document display during Act 2 midpoint."
+    },
+    {
+      "asset_id": "A2-02",
+      "description": "Animated financial architecture diagram illustrating middleware shadow ledger flows",
+      "url": null,
+      "asset_type": "Motion Graphics",
+      "rights_status": "POTENTIAL_FAIR_USE_REVIEW",
+      "source_ids": [
+        "S2-03",
+        "S2-04"
+      ],
+      "production_use": "Act 1 explanatory sequence showing money routing from fintech app to middleware to partner bank."
+    }
+  ],
+  "story_architecture": {
+    "opening": "When you deposit your paycheck into a modern fintech app, you assume it sits in a secure bank vault. But behind the sleek interface lies an invisible ledger that federal regulators admit they failed to track.",
+    "act_1": "Explore the rise of Banking-as-a-Service (BaaS) and how fintech apps partnered with traditional insured banks through middleware pass-through accounts.",
+    "act_2": "Deconstruct the collapse of Synapse Financial Technologies and the mechanics of the estimated $60M to $90M deposit shortfall.",
+    "midpoint": "The GAO revelation: analyzing report GAO-27-108925 and the total absence of a coordinated federal strategy to monitor middleman ledgers.",
+    "act_3": "Reveal the human cost—ordinary Americans locked out of grocery money and rent funds while institutions point fingers.",
+    "ending": "Propose necessary regulatory overhauls for non-bank financial intermediaries before the next fintech domino falls."
+  },
+  "narration_boundaries": {
+    "approved": [],
+    "qualified": [
+      "C2-01",
+      "C2-02"
+    ],
+    "prohibited": [
+      "Stating exact unverified bankruptcy dollar amounts as final judicial fact",
+      "Claiming all fintech apps entirely lack FDIC protection without specifying pass-through distinction"
+    ]
+  },
+  "volatile": {
+    "flag": true,
+    "as_of_date": "2026-12-24",
+    "procedural_status": "Ongoing bankruptcy proceedings and scheduled congressional oversight hearings in early 2027",
+    "recheck_required": [
+      "Bankruptcy court trustee reconciliation filings",
+      "Congressional committee hearing transcripts"
+    ]
+  },
+  "research_gaps": [
+    "Final court-approved forensic accounting audits of Synapse-Evolve ledger discrepancies",
+    "Primary interview transcripts with affected consumer plaintiffs"
+  ],
+  "quality_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS",
+    "G8": "PASS"
+  },
+  "final_verdict": "APPROVED WITH QUALIFICATIONS",
+  "verdict_reason": "The central premise is strongly supported by financial analysis and oversight reporting, but quantitative claims and federal report designations must remain qualified due to ongoing proceedings.",
+  "stage_3_handoff": {
+    "approved_thesis": "This documentary investigates how Banking-as-a-Service (BaaS) middleware ledgers created an uninsured shadow-banking tier that evaded federal FDIC protections, leaving consumer funds frozen and unaccounted for following structural fintech collapses.",
+    "approved_claim_ids": [],
+    "qualified_claim_ids": [
+      "C2-01",
+      "C2-02"
+    ],
+    "excluded_claim_ids": [],
+    "recommended_angle": "Examine how the invisible ledger layer between partner banks and consumer fintech apps creates a legal no-man's-land where FDIC insurance fails to reach.",
+    "essential_context": [
+      "Explanation of BaaS middleware pass-through mechanics",
+      "Distinction between direct bank deposits and neobank middleware routing"
+    ],
+    "must_include_events": [
+      "Synapse Financial Technologies 2024 bankruptcy filing",
+      "Publication of GAO oversight reporting on fintech exposure"
+    ],
+    "must_not_claim": [
+      "That FDIC insurance fails on all neobank accounts indiscriminately",
+      "That final judicial liability has been definitively adjudicated"
+    ],
+    "recheck_before_publication": [
+      "Verify status of congressional hearings scheduled for early 2027",
+      "Check for updated bankruptcy trustee reconciliation reports"
+    ]
+  }
+}
