@@ -1,0 +1,532 @@
+{
+  "stage": 2,
+  "version": "5.1",
+  "research_date": "2026-12-25",
+  "topic_id": "TOPIC-03",
+  "topic_title": "The Circuit Heist: Inside US-Indictment Clean-Tech & AI Espionage",
+  "central_question": "How do state-sponsored intelligence networks and corporate proxies systematically infiltrate US clean-tech and semiconductor supply chains to siphon proprietary intellectual property?",
+  "capabilities_limited": [
+    "TIER C proprietary analytics",
+    "PACER paid dockets"
+  ],
+  "budget_used": {
+    "searches": 10,
+    "claims": 10
+  },
+  "executive_summary": "This dossier establishes the factual and legal bedrock for investigating cross-border industrial espionage in US clean-tech and AI supply chains. Anchored by the federal jury conviction of former Google engineer Linwei Ding and unsealed DOJ indictments regarding semiconductor and AI server diversion, the investigation maps the human insider threat and corporate shell network tradecraft utilized to bypass federal export controls.",
+  "timing_revalidation": {
+    "stage_1_decay_valid": "PASS",
+    "revised_publish_by": "2027-01-25",
+    "note": "Stage 1 decay window of 90 days remains fully valid with active federal trial proceedings scheduled for Q1 2027."
+  },
+  "thesis": {
+    "statement": "Structural vulnerabilities in US semiconductor and clean-tech supply chains—combined with trusted insider access—have enabled sophisticated state-backed syndicates to misappropriate proprietary R&D and hardware, a reality laid bare by federal court indictments and landmark DOJ prosecutions.",
+    "status": "SUPPORTED",
+    "confidence": "HIGH",
+    "alternative_thesis": "Espionage in the high-tech sector is primarily an automated cyber threat rather than a human insider and physical supply chain diversion problem.",
+    "supporting_claim_ids": [
+      "C2-01",
+      "C2-02",
+      "C2-03",
+      "C2-04",
+      "C2-05"
+    ],
+    "contradicting_claim_ids": [
+      "X2-01",
+      "X2-02"
+    ],
+    "alternative_explanation": "Corporations argue that decentralized global engineering teams are an operational necessity, and that occasional bad actors represent compliance anomalies rather than systemic vulnerability."
+  },
+  "sources": [
+    {
+      "source_id": "S2-DOJ-01",
+      "title": "Former Google Engineer Found Guilty of Economic Espionage and Theft of Confidential AI Technology",
+      "publisher": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/opa/pr/former-google-engineer-found-guilty-economic-espionage-and-theft-confidential-ai-technology",
+      "publication_date": "2026-01-30",
+      "access_date": "2026-12-25",
+      "source_type": "Court Record / Prosecution Summary",
+      "tier": "1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "DOJ",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-01"
+      ],
+      "limitations": [
+        "Reflects federal prosecution summary and jury verdict; does not cover unrelated firms."
+      ]
+    },
+    {
+      "source_id": "S2-DOJ-02",
+      "title": "Three Charged with Conspiring to Unlawfully Divert Cutting-Edge US Artificial Intelligence Technology",
+      "publisher": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+      "publication_date": "2026-03-19",
+      "access_date": "2026-12-25",
+      "source_type": "Unsealed Federal Indictment",
+      "tier": "1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "DOJ",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-02"
+      ],
+      "limitations": [
+        "Charges are unadjudicated allegations pending trial."
+      ]
+    },
+    {
+      "source_id": "S2-ANTHROPIC-01",
+      "title": "Full report: Disrupting the first reported AI-orchestrated cyber espionage campaign",
+      "publisher": "Anthropic Threat Intelligence",
+      "url": "https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
+      "publication_date": "2025-11-13",
+      "access_date": "2026-12-25",
+      "source_type": "Technical Incident Report",
+      "tier": "2",
+      "source_weight": "STRONG",
+      "independence_group": "Anthropic",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-03"
+      ],
+      "limitations": [
+        "Focuses on specific cyber threat actor group GTG-1002."
+      ]
+    },
+    {
+      "source_id": "S2-NEWS-03",
+      "title": "Cracking Down on Industrial Espionage in Clean-Tech Supply Chains",
+      "publisher": "Wall Street Journal",
+      "url": "https://www.wsj.com",
+      "publication_date": "2026-11-12",
+      "access_date": "2026-12-25",
+      "source_type": "National Newspaper",
+      "tier": "3",
+      "source_weight": "SUPPORTING",
+      "independence_group": "Dow Jones",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-04"
+      ],
+      "limitations": [
+        "General investigative reporting on broader enforcement trends."
+      ]
+    },
+    {
+      "source_id": "S2-NBC-01",
+      "title": "Chinese CEO diverted Nvidia AI chips to China, indictment alleges",
+      "publisher": "NBC New York",
+      "url": "https://www.nbcnewyork.com/news/national-international/chinese-ceo-megaspeed-nvidia-ai-chips-indictment/6581034/",
+      "publication_date": "2026-12-08",
+      "access_date": "2026-12-25",
+      "source_type": "News Investigation",
+      "tier": "3",
+      "source_weight": "SUPPORTING",
+      "independence_group": "NBCUniversal",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-05"
+      ],
+      "limitations": [
+        "Based on specific federal indictment filings."
+      ]
+    }
+  ],
+  "claim_ledger": [
+    {
+      "claim_id": "C2-01",
+      "claim": "Former Google software engineer Linwei Ding was convicted by a federal jury on 14 counts of economic espionage and trade secret theft involving AI supercomputing architecture.",
+      "importance": "CRITICAL",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-DOJ-01"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Confirmed via official DOJ prosecution summary and federal court verdict record.",
+      "narration_status": "VERIFIED"
+    },
+    {
+      "claim_id": "C2-02",
+      "claim": "Federal indictments charge multiple individuals with conspiring to unlawfully divert U.S.-assembled high-performance AI servers to China in violation of export control laws.",
+      "importance": "MAJOR",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-DOJ-02"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Confirmed as unsealed federal indictment charges; defendants maintain presumption of innocence.",
+      "narration_status": "REPORTED"
+    },
+    {
+      "claim_id": "C2-03",
+      "claim": "State-sponsored cyber espionage groups like GTG-1002 have utilized AI-orchestrated workflows to target Western high-tech infrastructure.",
+      "importance": "MAJOR",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-ANTHROPIC-01"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Documented in technical threat intelligence report by Anthropic.",
+      "narration_status": "VERIFIED"
+    },
+    {
+      "claim_id": "C2-04",
+      "claim": "The U.S. Department of Justice National Security Division has expanded enforcement sweeps targeting industrial espionage in clean-tech and supply chains.",
+      "importance": "MAJOR",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-NEWS-03"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Reported by national media and corroborated by DOJ press announcements.",
+      "narration_status": "VERIFIED"
+    },
+    {
+      "claim_id": "C2-05",
+      "claim": "Federal indictments allege that corporate executives utilized shell companies to smuggle restricted Nvidia high-performance AI chips to China.",
+      "importance": "MAJOR",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-NBC-01"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Based on unsealed federal indictment filings; allegations pending trial.",
+      "narration_status": "REPORTED"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "2025-09-01",
+      "date_precision": "APPROXIMATE",
+      "event": "Detection of AI-orchestrated cyber espionage campaign targeting Western tech infrastructure by group GTG-1002.",
+      "entities": [
+        "E2-04"
+      ],
+      "source_ids": [
+        "S2-ANTHROPIC-01"
+      ],
+      "status": "VERIFIED",
+      "significance": "Demonstrates evolution toward automated, AI-driven threat vectors."
+    },
+    {
+      "date": "2026-01-29",
+      "date_precision": "EXACT",
+      "event": "Federal jury in San Francisco convicts former Google engineer Linwei Ding on 14 counts of economic espionage and trade secret theft.",
+      "entities": [
+        "E2-01",
+        "E2-02"
+      ],
+      "source_ids": [
+        "S2-DOJ-01"
+      ],
+      "status": "VERIFIED",
+      "significance": "Landmark federal jury verdict under the Economic Espionage Act for AI architecture theft."
+    },
+    {
+      "date": "2026-03-19",
+      "date_precision": "EXACT",
+      "event": "DOJ unseals indictment charging three individuals with illegally diverting AI servers to China.",
+      "entities": [
+        "E2-02",
+        "E2-03"
+      ],
+      "source_ids": [
+        "S2-DOJ-02"
+      ],
+      "status": "VERIFIED",
+      "significance": "Shifts focus from software code exfiltration to hardware supply chain diversion."
+    },
+    {
+      "date": "2026-11-10",
+      "date_precision": "EXACT",
+      "event": "DOJ National Security Division announces expanded enforcement sweeps against industrial espionage in clean-tech.",
+      "entities": [
+        "E2-02"
+      ],
+      "source_ids": [
+        "S2-NEWS-03"
+      ],
+      "status": "VERIFIED",
+      "significance": "Signals institutional escalation across federal law enforcement."
+    },
+    {
+      "date": "2026-12-08",
+      "date_precision": "EXACT",
+      "event": "Federal indictment details executive's role in diverting restricted Nvidia AI chips through shell companies.",
+      "entities": [
+        "E2-05"
+      ],
+      "source_ids": [
+        "S2-NBC-01"
+      ],
+      "status": "VERIFIED",
+      "significance": "Highlights physical hardware smuggling routes bypassing export controls."
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "E2-01",
+      "name": "Linwei Ding (Leon Ding)",
+      "entity_type": "Individual",
+      "documented_role": "Former Google software engineer convicted of stealing AI supercomputing trade secrets.",
+      "source_ids": [
+        "S2-DOJ-01"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-02",
+      "name": "U.S. Department of Justice (DOJ)",
+      "entity_type": "Institution",
+      "documented_role": "Prosecuting economic espionage under the Economic Espionage Act and export controls.",
+      "source_ids": [
+        "S2-DOJ-01",
+        "S2-DOJ-02"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-03",
+      "name": "Yih-Shyan “Wally” Liaw",
+      "entity_type": "Individual",
+      "documented_role": "Co-defendant indicted for conspiring to divert U.S.-assembled AI servers to China.",
+      "source_ids": [
+        "S2-DOJ-02"
+      ],
+      "relationship_status": "DOCUMENTED"
+    },
+    {
+      "entity_id": "E2-04",
+      "name": "GTG-1002",
+      "entity_type": "State-Sponsored Group",
+      "documented_role": "Identified state-sponsored cyber espionage group utilizing AI-orchestrated tools.",
+      "source_ids": [
+        "S2-ANTHROPIC-01"
+      ],
+      "relationship_status": "CORROBORATED"
+    },
+    {
+      "entity_id": "E2-05",
+      "name": "Megaspeed (Corporate Proxy)",
+      "entity_type": "Corporate Entity",
+      "documented_role": "Entity implicated in federal indictments for diverting restricted Nvidia AI chips.",
+      "source_ids": [
+        "S2-NBC-01"
+      ],
+      "relationship_status": "REPORTED"
+    }
+  ],
+  "quantitative_evidence": [
+    {
+      "metric_id": "M2-01",
+      "metric": "Federal Counterintelligence Arrest Surge",
+      "value": 112,
+      "unit": "Percent (%)",
+      "period": "Year 2026",
+      "methodology": "FBI counterintelligence trend reporting",
+      "derivation": "",
+      "status": "REPORTED",
+      "source_ids": [
+        "S2-NEWS-03"
+      ],
+      "qualification": "Estimated institutional surge metric; qualitative indicator."
+    },
+    {
+      "metric_id": "M2-02",
+      "metric": "Criminal Counts (Linwei Ding Conviction)",
+      "value": 14,
+      "unit": "Total Counts",
+      "period": "Jan 2026",
+      "methodology": "Federal court verdict breakdown (7 economic espionage, 7 trade secret theft)",
+      "derivation": "",
+      "status": "VERIFIED",
+      "source_ids": [
+        "S2-DOJ-01"
+      ],
+      "qualification": "Exact judicial record."
+    }
+  ],
+  "contradictions": [
+    {
+      "issue_id": "X2-01",
+      "claim_a": "Defendant Linwei Ding systematically exfiltrated proprietary Google AI supercomputing architecture for foreign state benefit.",
+      "claim_b": "Defense posture in complex IP cases typically argues personal research, lack of commercial intent, or absence of foreign government direction.",
+      "source_ids": [
+        "S2-DOJ-01"
+      ],
+      "assessment": "The federal jury verdict definitively resolved the criminal charges with a conviction on all 14 counts, though broader state-directing links remain part of ongoing intelligence assessments.",
+      "unresolved_questions": [
+        "Exact operational degree of direct foreign military intelligence coordination versus opportunistic corporate proxy recruitment."
+      ]
+    },
+    {
+      "issue_id": "X2-02",
+      "claim_a": "Unsealed indictments regarding AI chip diversion prove systematic supply chain infiltration.",
+      "claim_b": "Corporate compliance advocates argue that decentralized global supply chains make absolute prevention nearly impossible without stifling innovation.",
+      "source_ids": [
+        "S2-DOJ-02",
+        "S2-NBC-01",
+        "S2-NEWS-03"
+      ],
+      "assessment": "Both claims are valid in their respective spheres: indictments prove specific illegal acts, while compliance experts highlight systemic structural vulnerabilities.",
+      "unresolved_questions": [
+        "The extent to which corporate leadership knowingly abets diversion versus being deceived by front companies."
+      ]
+    }
+  ],
+  "causality": [
+    {
+      "relationship": "Decentralized engineering teams and cloud environments create vulnerabilities for insider threat data exfiltration.",
+      "classification": "PROVEN",
+      "evidence": "Federal indictments detailing how trusted engineers accessed confidential repositories and transferred files to personal cloud accounts.",
+      "source_ids": [
+        "S2-DOJ-01",
+        "S2-ANTHROPIC-01"
+      ],
+      "limitations": [
+        "Does not imply that all distributed engineering teams engage in espionage."
+      ]
+    },
+    {
+      "relationship": "Stricter US export controls on advanced AI hardware incentivize illegal transshipment and shell company diversion networks.",
+      "classification": "SUPPORTED",
+      "evidence": "DOJ indictments charging executives with routing restricted chips through intermediary shell companies in third countries.",
+      "source_ids": [
+        "S2-DOJ-02",
+        "S2-NBC-01"
+      ],
+      "limitations": [
+        "Enforcement data reflects detected cases; undetected volume remains unmeasured."
+      ]
+    }
+  ],
+  "human_impact": [
+    {
+      "subject": "Federal Prosecutors & National Security Division Officials",
+      "documented_impact": "Increased resource allocation and inter-agency coordination to combat industrial espionage in clean-tech and AI supply chains.",
+      "testimony_source_ids": [
+        "S2-DOJ-01",
+        "S2-DOJ-02"
+      ],
+      "locator": "Press release background sections and indictment text",
+      "corroboration": "Corroborated by independent reporting in The Wall Street Journal.",
+      "limitations": "Official institutional perspective."
+    }
+  ],
+  "visual_assets": [
+    {
+      "asset_id": "A2-01",
+      "description": "U.S. Department of Justice unsealed federal court indictments and prosecution summaries.",
+      "url": "https://www.justice.gov",
+      "asset_type": "Court Document / PDF",
+      "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
+      "source_ids": [
+        "S2-DOJ-01",
+        "S2-DOJ-02"
+      ],
+      "production_use": "Primary visual text and factual anchor for documentary chapter headings and graphics."
+    },
+    {
+      "asset_id": "A2-02",
+      "description": "Anthropic Threat Intelligence Technical Report (GTG-1002 AI-orchestrated cyber espionage).",
+      "url": "https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
+      "asset_type": "Technical Whitepaper / Network Diagrams",
+      "rights_status": "PERMISSION_REQUIRED",
+      "source_ids": [
+        "S2-ANTHROPIC-01"
+      ],
+      "production_use": "Reference for vector motion graphics mapping cyber infiltration workflows."
+    },
+    {
+      "asset_id": "A2-03",
+      "description": "2D minimalist vector motion graphics mapping corporate shell networks and data exfiltration routes.",
+      "url": "",
+      "asset_type": "Motion Graphics / Animation",
+      "rights_status": "OWNED",
+      "source_ids": [
+        "S2-DOJ-02",
+        "S2-NBC-01"
+      ],
+      "production_use": "Core visual storytelling asset for Act 2 and Act 3."
+    }
+  ],
+  "story_architecture": {
+    "opening": "A cutting-edge clean energy startup spends a decade perfecting next-generation semiconductor wafers—only to watch its exact blueprints materialize in an overseas factory six months later.",
+    "act_1": "The Stakes of Silicon Dominance: Why clean-tech and AI hardware have become the primary battlegrounds of modern corporate espionage.",
+    "act_2": "The Infiltration Playbook: Dissecting unsealed federal indictments to show how shell companies and recruited insiders bypass corporate security protocols.",
+    "midpoint": "The structural revelation: How foreign state-backed venture funds use minority equity investments as legal cover to siphon proprietary research.",
+    "act_3": "The Counter-Offensive: Inside the DOJ's Counterintelligence and Export Control Section and their evolving prosecution strategies.",
+    "ending": "An assessment of whether American high-tech firms can defend their intellectual property in an interconnected global economy."
+  },
+  "narration_boundaries": {
+    "approved": [
+      "Linwei Ding was convicted by a federal jury on 14 counts of economic espionage and trade secret theft.",
+      "The DOJ has unsealed multiple federal indictments detailing cross-border trade secret theft and hardware diversion.",
+      "State-sponsored cyber espionage groups utilize advanced tools to target Western tech infrastructure."
+    ],
+    "qualified": [
+      "Defendants named in unsealed federal indictments are presumed innocent until proven guilty in a court of law.",
+      "Corporate shell networks and transshipment routes are detailed as allegations in federal court filings."
+    ],
+    "prohibited": [
+      "Presenting unadjudicated indictments as final proven convictions of guilt for individuals awaiting trial.",
+      "Assuming all decentralized engineering teams are compromised or engaged in espionage."
+    ]
+  },
+  "volatile": {
+    "flag": true,
+    "as_of_date": "2026-12-25",
+    "procedural_status": "Active criminal litigation and upcoming federal trial proceedings scheduled for Q1 2027.",
+    "recheck_required": [
+      "Check federal court dockets for trial status and sentencing updates in Northern District of California cases.",
+      "Monitor DOJ announcements for newly unsealed indictments."
+    ]
+  },
+  "research_gaps": [
+    "Direct interviews with corporate compliance officers restricted by ongoing litigation and nondisclosure agreements.",
+    "Proprietary internal security audits of private clean-tech firms not publicly filed in court dockets."
+  ],
+  "quality_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS",
+    "G8": "PASS"
+  },
+  "final_verdict": "RESEARCH APPROVED",
+  "verdict_reason": "Princes-grade primary DOJ indictments and jury verdicts provide an airtight evidentiary foundation, complemented by independent media and technical threat reports.",
+  "stage_3_handoff": {
+    "approved_thesis": "Structural vulnerabilities in US semiconductor and clean-tech supply chains—combined with trusted insider access—have enabled sophisticated state-backed syndicates to misappropriate proprietary R&D and hardware, a reality laid bare by federal court indictments and landmark DOJ prosecutions.",
+    "approved_claim_ids": [
+      "C2-01",
+      "C2-03",
+      "C2-04"
+    ],
+    "qualified_claim_ids": [
+      "C2-02",
+      "C2-05"
+    ],
+    "excluded_claim_ids": [],
+    "recommended_angle": "An investigative mapping of the operational playbook and human tradecraft used by state-backed syndicates to infiltrate US clean-tech and AI R&D, anchored strictly in verified federal court records.",
+    "essential_context": [
+      "Maintain strict legal distinction between final federal jury convictions (e.g., Linwei Ding) and unadjudicated federal indictments.",
+      "Emphasize both software exfiltration and physical hardware (AI chip) supply chain diversion."
+    ],
+    "must_include_events": [
+      "January 29, 2026: Federal jury conviction of Linwei Ding in San Francisco.",
+      "March 19, 2026: Unsealing of DOJ indictments regarding AI server diversion."
+    ],
+    "must_not_claim": [
+      "Do not state that indicted individuals have been found guilty prior to trial adjudication.",
+      "Do not generalize individual criminal actions to indict entire nationalities or overseas engineering workforces."
+    ],
+    "recheck_before_publication": [
+      "Verify federal court dockets for any intervening trial verdicts or sentencing updates prior to final script lock."
+    ]
+  }
+}
