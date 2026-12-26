@@ -1,994 +1,798 @@
-# Stage 3 Cinematic Documentary Production Package: The Circuit Heist: Inside US-Indictment Clean-Tech & AI Espionage
-_Topic ID: `TOPIC-03` | Verdict: `RESEARCH APPROVED` | Date: `2026-12-25` | Models: `gemini-3.5-flash-lite, gemini-3.5-flash-lite, gemini-3.5-flash-lite`_
+# Stage 3 Cinematic Documentary Production Package: Shadow Networks: The SEC’s 26-Entity Cross-Border Fraud Takedown
+_Topic ID: `T-01` | Verdict: `APPROVED WITH QUALIFICATIONS` | Date: `2026-12-26` | Models: `gemini-3.5-flash-lite, gemini-3.5-flash-lite, gemini-3.5-flash-lite`_
 
 ---
 
 ## Batch 1 (Blueprint, Bibles, Master Script & Scenes 001-010)
 
-[VOLATILE RECHECKS OUTSTANDING: Active criminal litigation and upcoming federal trial proceedings scheduled for Q1 2027; recheck federal court dockets for trial status and sentencing updates in Northern District of California cases; monitor DOJ announcements for newly unsealed indictments. | QUALIFIED CLAIM COUNT: 2 (C2-02, C2-05) | PROHIBITED CLAIM COUNT: 0]
+VOLATILE RECHECKS OUTSTANDING: 1 (Preliminary injunction hearings & defendant responses in active civil litigation) | QUALIFIED CLAIM COUNT: 1 (C2-03) | PROHIBITED CLAIM COUNT: 1 (Criminal guilt assertions before adjudication)
 
 ---
 
-# SECTION 4: BLUEPRINT
-
-## A1 Identity
-* **Title:** The Circuit Heist: Inside US-Indictment Clean-Tech & AI Espionage
+### A1. IDENTITY
+* **Title:** Shadow Networks: The SEC’s 26-Entity Cross-Border Fraud Takedown
 * **Alternates:** 
-  1. Silicon Shadows: The DOJ Indictments Exposing AI Espionage
-  2. Inside the Circuit Heist: State-Backed Supply Chain Infiltration
-  3. The Blueprint Breach: Clean-Tech, AI, and Federal Indictments
-* **Central Question:** How do state-sponsored intelligence networks and corporate proxies systematically infiltrate US clean-tech and semiconductor supply chains to siphon proprietary intellectual property?
-* **Thesis:** Structural vulnerabilities in US semiconductor and clean-tech supply chains—combined with trusted insider access—have enabled sophisticated state-backed syndicates to misappropriate proprietary R&D and hardware, a reality laid bare by federal court indictments and landmark DOJ prosecutions.
-* **Category:** Investigative Documentary / National Security / Cyber Espionage
+  1. The Offshore Shell Game: Inside the SEC’s Cross-Border Takedown
+  2. Piercing the Veil: How Regulators Caught a 26-Entity Fraud Ring
+  3. Digital Borders, Global Frauds: The Mechanics of Modern Market Manipulation
+* **Question:** How do offshore syndicates engineer multi-jurisdictional fraud schemes that evade US regulatory perimeters until inflicting hundreds of millions in retail losses?
+* **Thesis:** The SEC's December 2026 cross-border sweep exposes structural vulnerabilities in how foreign-linked entities access US trading venues, requiring a fundamental re-evaluation of offshore onboarding vetting.
+* **Category:** Financial Crime / Regulatory Enforcement / Investigative Documentary
 * **Tone:** Investigative, authoritative, cinematic (Vox Explained meets Alex Gibney)
-* **Angle:** An investigative mapping of the operational playbook and human tradecraft used by state-backed syndicates to infiltrate US clean-tech and AI R&D, anchored strictly in verified federal court records.
-* **Curiosity:** What happens when the most advanced artificial intelligence architecture and clean-tech blueprints developed in America walk out the door on a personal cloud account, and how does federal law enforcement claw it back?
-* **Unique Value:** Strictly anchored in verified primary DOJ indictments, federal jury verdicts, and technical threat reports, avoiding unverified speculation and maintaining absolute legal distinction between convicted conduct and unadjudicated allegations.
-
-## A1b ASSET LOAD
-* **Characters:** 5 characters x 5 bible views = 25 generations required before Scene 001.
-  * CH-001: Linwei Ding (Leon Ding)
-  * CH-002: Yih-Shyan “Wally” Liaw
-  * CH-003: DOJ National Security Prosecutor
-  * CH-004: Corporate Security Compliance Officer
-  * CH-005: State-Sponsored Cyber Operative (GTG-1002 Representative)
-* **Scene Visuals:** 28 distinct 2D illustrated cinematic scenes (Batch 1: Scenes 001–010; Batch 2: Scenes 011–020; Batch 3: Scenes 021–028).
-* **Audio Cues:** 1 Master Theme, 5 Scene-specific adaptive music cues, 18 precision SFX assets, multi-layered ambience map.
-
-## A2 Math
-* **Narration Rate:** Explanatory (145 wpm) — balances complex legal, technical, and investigative subject matter with high narrative engagement.
-* **Total Words:** ~3,000 words across 21 minutes runtime.
-* **Scene Count:** 28 scenes. Average scene duration: ~45 seconds.
-* **Tolerance:** Within 5% total runtime sum. No padding.
-
-## A3 Architecture
-* **Opening:** A cutting-edge clean energy startup spends a decade perfecting next-generation semiconductor wafers—only to watch its exact blueprints materialize in an overseas factory six months later.
-* **Question:** How do state-backed syndicates breach the crown jewels of American R&D?
-* **Context:** The convergence of clean-tech dominance, AI supercomputing architecture, and globalized engineering supply chains.
-* **Actors:** Linwei Ding, DOJ prosecutors, corporate compliance officers, and state-backed cyber units like GTG-1002.
-* **Development:** Tracing the mechanics of insider access, personal cloud synchronization, and shell company transshipment.
-* **Escalation:** The transition from software code exfiltration to physical hardware (Nvidia GPU) smuggling.
-* **Evidence:** Unsealed federal court indictments, federal jury verdicts under the Economic Espionage Act, and Anthropic threat intelligence reports.
-* **Contradictions:** Decentralized engineering necessity versus insider threat vulnerabilities; corporate compliance limits versus state-directed proxy networks.
-* **Turn:** The structural pivot from cyber intrusion to hybrid supply chain diversion and minority equity acquisition.
-* **Consequence:** Expanded DOJ National Security Division enforcement sweeps and heightened federal counterintelligence measures.
-* **Bounded Conclusion:** An assessment of whether American high-tech firms can defend intellectual property in an interconnected global economy.
-* **Ending:** A stark look forward at the ongoing race between technological innovation and state-backed industrial espionage.
-
-## A4 Full Scene Table (Scenes 001–028)
-* **SC-001:** The Blueprint Paradox (45s | Hook | DOCUMENTED)
-* **SC-002:** Silicon Dominance and the New Battlefield (45s | Context | DOCUMENTED)
-* **SC-003:** Anatomy of an Insider Threat (45s | Actors | RECONSTRUCTION)
-* **SC-004:** The Google Repository Exfiltration (45s | Development | DOCUMENTED)
-* **SC-005:** Personal Cloud Syncs and Hidden Archives (45s | Development | RECONSTRUCTION)
-* **SC-006:** The San Francisco Federal Courtroom (45s | Evidence | DOCUMENTED)
-* **SC-007:** The Verdict: 14 Counts of Economic Espionage (45s | Consequence | DOCUMENTED)
-* **SC-008:** Beyond Software: The Hardware Diversion Playbook (45s | Escalation | REPORTED)
-* **SC-009:** Shell Companies and the Megaspeed Network (45s | Evidence | REPORTED)
-* **SC-010:** Export Control Evasion Routes (45s | Development | REPORTED)
-* **SC-011:** AI-Orchestrated Cyber Infiltration (45s | Evidence | DOCUMENTED)
-* **SC-012:** GTG-1002 and Automated Threat Vectors (45s | Development | DOCUMENTED)
-* **SC-013:** The Venture Capital Blind Spot (45s | Contradictions | RECONSTRUCTION)
-* **SC-014:** Minority Equity as Legal Cover (45s | Turn | RECONSTRUCTION)
-* **SC-015:** The DOJ Counterintelligence Escalation (45s | Escalation | DOCUMENTED)
-* **SC-016:** National Security Division Enforcement Sweeps (45s | Evidence | DOCUMENTED)
-* **SC-017:** The 112 Percent Arrest Surge (45s | Context | DOCUMENTED)
-* **SC-018:** Corporate Compliance Realities (45s | Contradictions | RECONSTRUCTION)
-* **SC-019:** Distributed Engineering vs. Security (45s | Development | RECONSTRUCTION)
-* **SC-020:** The Unsealed Indictment Turning Point (45s | Turn | DOCUMENTED)
-* **SC-021:** Wally Liaw and the Server Diversion Charges (45s | Evidence | REPORTED)
-* **SC-022:** Logistics Trails and Transshipment Ports (45s | Development | REPORTED)
-* **SC-023:** The Legal Line: Conviction Versus Allegation (45s | Evidence | DOCUMENTED)
-* **SC-024:** Presumption of Innocence in Federal Court (45s | Consequence | REPORTED)
-* **SC-025:** The Systemic Vulnerability Assessment (45s | Development | RECONSTRUCTION)
-* **SC-026:** Rebuilding the Supply Chain Fortress (45s | Bounded Conclusion | RECONSTRUCTION)
-* **SC-027:** The Interconnected Global Economy Dilemma (45s | Consequence | RECONSTRUCTION)
-* **SC-028:** The Ongoing Race for Technological Supremacy (45s | Ending | DOCUMENTED)
-
-## A5 Negative Master List
-* Never state that indicted individuals (e.g., Yih-Shyan “Wally” Liaw, Megaspeed executives) have been found guilty prior to trial adjudication.
-* Never generalize individual criminal actions to indict entire nationalities or overseas engineering workforces.
-* Never present unadjudicated indictments as final proven convictions of guilt.
-* Never depict generated art as authentic archival photography or real-world evidentiary footage.
-* Never use living narrator imitations or named living composer styles.
+* **Angle:** Mapping the exact corporate shell architecture used to siphon hundreds of millions across international borders before federal intervention.
+* **Curiosity:** What hidden structural gaps allow foreign nominee networks to bypass standard brokerage checks, and how did a synchronized international enforcement sweep finally pull the emergency brake?
+* **Unique Value:** Strict adherence to primary SEC regulatory records combined with clear architectural visualization of cross-border financial flows, completely avoiding unproven criminal assumptions.
 
 ---
 
-# SECTION 5: CHARACTERS
-
-* **CH-001:** Linwei Ding (Leon Ding)
-  * *Role:* Former Google software engineer convicted of economic espionage.
-  * *Period:* Contemporary (2025–2026).
-  * *Age:* 38.
-  * *Face:* Clean-shaven, sharp jawline, focused and studious expression, rectangular wire-rimmed glasses.
-  * *Hair:* Short, straight, dark black hair parted neatly to the side.
-  * *Build:* Medium height, slender, upright posture.
-  * *Clothing:* Business casual gray button-down shirt, minimalist dark blazer.
-  * *Evidence Status:* DOCUMENTED.
-  * *Likeness Flag:* PUBLIC FIGURE (Federal Convict).
-  * *Bible Views:* 
-    * `CH-001_FACE_LOCK`: Neutral close-up portrait of 38-year-old Asian male, wire-rimmed glasses, minimalist 2D illustrated style, flat lighting, clean neutral background.
-    * `CH-001_FRONT`: Full frontal upper body shot, gray button-down shirt, upright posture, serious expression, 2D vector art style.
-    * `CH-001_THREE_QUARTER`: Three-quarter profile angle, looking slightly off-camera, contemplative expression, minimalist aesthetic.
-    * `CH-001_PROFILE`: Strict 90-degree profile view, sharp jawline, wire-rimmed glasses clearly visible, clean vector lines.
-    * `CH-001_EXPRESSION`: Focused, intense analytical expression, subtle furrow in brow, cinematic 2D documentary illustration.
-
-* **CH-002:** Yih-Shyan “Wally” Liaw
-  * *Role:* Co-defendant indicted for conspiring to divert U.S.-assembled AI servers.
-  * *Period:* Contemporary (2025–2026).
-  * *Age:* 52.
-  * *Face:* Mature, distinguished, subtle laugh lines around eyes, calm professional demeanor.
-  * *Hair:* Short salt-and-pepper hair, neatly brushed back.
-  * *Build:* Sturdy, professional build.
-  * *Clothing:* Tailored navy blue corporate suit, crisp white dress shirt, no tie.
-  * *Evidence Status:* DOCUMENTED (Indicted).
-  * *Likeness Flag:* PUBLIC FIGURE / ESTATE-SENSITIVE (Unadjudicated Federal Defendant - Presumption of Innocence applies).
-  * *Bible Views:*
-    * `CH-002_FACE_LOCK`: Neutral close-up portrait of 52-year-old Asian male, salt-and-pepper hair, tailored navy suit, 2D illustrated style.
-    * `CH-002_FRONT`: Full frontal upper body shot, professional executive demeanor, clean vector lines.
-    * `CH-002_THREE_QUARTER`: Three-quarter profile, calm expression, corporate office aesthetic background.
-    * `CH-002_PROFILE`: Strict profile view, mature facial structure, minimalist vector rendering.
-    * `CH-002_EXPRESSION`: Composed, neutral-to-attentive expression, documentary illustration style.
-
-* **CH-003:** DOJ National Security Prosecutor
-  * *Role:* Representative federal prosecutor handling national security and economic espionage divisions.
-  * *Period:* Contemporary (2025–2026).
-  * *Age:* 45.
-  * *Face:* Determined, sharp features, authoritative and focused gaze.
-  * *Hair:* Shoulder-length blonde hair tied back neatly.
-  * *Build:* Athletic, professional posture.
-  * *Clothing:* Charcoal gray tailored pantsuit over a black silk blouse.
-  * *Evidence Status:* RECONSTRUCTION (Archetypal Federal Prosecutor).
-  * *Likeness Flag:* PRIVATE / RECONSTRUCTED ARCHETYPE.
-  * *Bible Views:*
-    * `CH-003_FACE_LOCK`: Neutral close-up portrait of 45-year-old female prosecutor, authoritative expression, 2D illustrated style.
-    * `CH-003_FRONT`: Frontal upper body shot, charcoal suit, professional courtroom setting, vector art.
-    * `CH-003_THREE_QUARTER`: Three-quarter view, focused expression, cinematic lighting.
-    * `CH-003_PROFILE`: Strict profile, sharp jawline, minimalist illustration.
-    * `CH-003_EXPRESSION`: Firm, resolute, serious judicial demeanor.
-
-* **CH-004:** Corporate Security Compliance Officer
-  * *Role:* High-tech semiconductor firm internal security and compliance lead.
-  * *Period:* Contemporary (2025–2026).
-  * *Age:* 50.
-  * *Face:* Weathered, analytical, vigilant eyes, pragmatic expression.
-  * *Hair:* Receding gray hair, short cropped.
-  * *Build:* Solid build, practical posture.
-  * *Clothing:* Casual knit pullover over open-collar blue shirt.
-  * *Evidence Status:* RECONSTRUCTION (Archetypal Security Officer).
-  * *Likeness Flag:* PRIVATE / RECONSTRUCTED ARCHETYPE.
-  * *Bible Views:*
-    * `CH-004_FACE_LOCK`: Neutral close-up portrait of 50-year-old male security officer, vigilant expression, 2D vector style.
-    * `CH-004_FRONT`: Frontal upper body, knit pullover, tech campus office background.
-    * `CH-004_THREE_QUARTER`: Three-quarter angle, thoughtful analytical gaze.
-    * `CH-004_PROFILE`: Strict profile view, clean vector lines.
-    * `CH-004_EXPRESSION`: Concerned, alert, watchful.
-
-* **CH-005:** State-Sponsored Cyber Operative (GTG-1002 Representative)
-  * *Role:* Archetypal state-backed threat actor representative in digital space.
-  * *Period:* Contemporary (2025–2026).
-  * *Age:* 30.
-  * *Face:* Hooded or obscured silhouette framing intense focused eyes illuminated by blue screen glow.
-  * *Hair:* Dark, unstyled.
-  * *Build:* Slender, seated posture at workstation.
-  * *Clothing:* Dark matte hoodie.
-  * *Evidence Status:* RECONSTRUCTION (Threat Intelligence Archetype based on Anthropic Report S2-ANTHROPIC-01).
-  * *Likeness Flag:* PRIVATE / RECONSTRUCTED ARCHETYPE.
-  * *Bible Views:*
-    * `CH-005_FACE_LOCK`: Close-up of cyber operative face illuminated by blue digital code reflections, 2D illustrated style.
-    * `CH-005_FRONT`: Frontal upper body in dark hoodie, glowing monitor ambient light.
-    * `CH-005_THREE_QUARTER`: Three-quarter view, intense focus on screen.
-    * `CH-005_PROFILE`: Profile silhouette against digital server rack graphics.
-    * `CH-005_EXPRESSION`: Cold, detached, highly concentrated.
+### A1b. ASSET LOAD
+* **Characters:** 2 core narrative archetypes (CH-001 Investigator/Narrator stand-in, CH-002 Anonymous Offshore Promoter archetype) × 5 bible views = 10 generations required before Scene 001.
+* **Scene Visuals:** 28 total scene environments, data visualizations, document close-ups, and cinematic reconstructions.
+* **Audio Cues:** 1 Master Theme, 5 Scene-specific dynamic tracks, 14 targeted SFX assets, multi-channel ambience mapping.
 
 ---
 
-# SECTION 6: VISUAL BIBLE
-* **Style:** Cinematic 2D illustrated documentary, 16:9, 1920x1080, 24 fps. Hand-drawn vector environments, layered depth, atmospheric volumetric lighting, period-correct props (laptops, server racks, courtroom benches, legal dockets), polished matte finish.
-* **Palette:** Deep slate blues, charcoal grays, stark clinical whites, accented by warning amber and security teal.
-* **Camera Grammar:** Slow tracking shots, measured pushes, precise orthogonal graphic overlays, documentary framing.
+### A2. MATH
+* **Rate:** Explanatory 145 wpm (balanced for dense regulatory mechanics and clear narrative progression).
+* **Target Words:** ~3,045 words total across 21 minutes (~109 words per scene average across 28 scenes).
+* **Scene Count:** 28 scenes (Scene 001 through Scene 028). Scene length: ~45 seconds each. Tolerance +/-15%.
+* **Silent Sections:** Strategic 2-3 second pauses during data viz transitions and document close-ups to allow visual absorption without cognitive overload.
 
 ---
 
-# SECTION 7: VOICE
-* **VO-001:** Authoritative, measured American English male narrator, resonant mid-baritone texture, steady pacing at 145 wpm, analytical and gripping documentary delivery. No living narrator imitation.
-
-## Master Script (Batch 1: Scenes 001–010)
-* **SC-001:** "A cutting-edge clean energy startup spends a decade perfecting next-generation semiconductor wafers—only to watch its exact blueprints materialize in an overseas factory six months later."
-* **SC-002:** "In the high-stakes arena of global technology, dominance no longer rests solely on who builds the fastest chip or the cleanest turbine. It rests on who can protect their crown jewels from sophisticated, state-backed syndicates."
-* **SC-003:** "The threat rarely arrives with a battering ram. More often, it wears an employee badge, sits at a secure terminal, and possesses authorized access to the most sensitive artificial intelligence architecture on Earth."
-* **SC-004:** "That reality was laid bare when former Google software engineer Linwei Ding was convicted by a federal jury on fourteen counts of economic espionage and trade secret theft involving AI supercomputing architecture."
-* **SC-005:** "According to federal court records, Ding systematically copied over five hundred confidential files containing proprietary Google supercomputing data into personal cloud storage accounts while secretly affiliating with overseas tech firms."
-* **SC-006:** "Inside the federal courthouse in San Francisco, prosecutors presented an airtight digital trail—mapping how internal network credentials and trusted access were weaponized to siphon core intellectual property."
-* **SC-007:** "The January 2026 jury verdict delivered a definitive legal milestone: fourteen distinct counts proving that domestic R&D vulnerabilities can be exploited for foreign state benefit under the Economic Espionage Act."
-* **SC-008:** "Yet software exfiltration is only half the battle. Unsealed federal indictments reveal an equally aggressive campaign targeting physical hardware—specifically, restricted high-performance artificial intelligence servers."
-* **SC-009:** "Federal charges detail how corporate executives allegedly utilized intricate webs of front organizations and shell companies, such as Megaspeed, to smuggle restricted Nvidia AI chips past federal export controls."
-* **SC-010:** "These transshipment routes rely on third-party intermediaries, routing sensitive hardware through international jurisdictions designed to obscure the final destination of critical semiconductor assets."
-
----
-
-# SECTION 8: MUSIC
-* **Identity:** Tension-driven minimal electronic and orchestral hybrid. Deep sub-bass drones, rhythmic ticking percussion representing digital data transfer, sustained atmospheric string pads.
-* **Cue Master:** `BGM_MASTER_THEME.wav` (Cinematic investigative theme, 120 bpm, minor key, building tension).
-* **Scene Cues (Batch 1):**
-  * `BGM_SC001`: Low ambient pulse, establishing investigative gravity.
-  * `BGM_SC002`: Rhythmic synth pulses, introducing global supply chain scale.
-  * `BGM_SC003`: Tense string swell, highlighting insider threat mechanics.
-  * `BGM_SC004`: Precise digital clicking percussion layered over drone, software exfiltration.
-  * `BGM_SC005`: Sustained suspense chord, cloud synchronization motif.
-  * `BGM_SC006`: Formal courtroom acoustic resonance, legal proceedings.
-  * `BGM_SC007`: Resolving judicial percussion hit, federal jury verdict.
-  * `BGM_SC008`: Shifting rhythmic pulse, transition to hardware supply chain.
-  * `BGM_SC009`: Complex overlapping synth patterns, shell company networks.
-  * `BGM_SC010`: Driving bassline, export control transshipment routes.
+### A3. ARCHITECTURE
+* **Hook:** The illusion of borderless digital finance colliding with the sudden, heavy machinery of federal enforcement.
+* **Question:** How do multi-jurisdictional syndicates exploit regulatory seams?
+* **Context:** The mechanics of global over-the-counter (OTC) access and remote corporate incorporation.
+* **Actors:** The SEC Division of Enforcement, anonymous nominee directors, retail investors, offshore corporate entities.
+* **Development:** Tracing the operational lifecycle of a cross-border fraud network from formation to execution.
+* **Escalation:** The rapid velocity of automated trading outpacing traditional regulatory discovery.
+* **Evidence:** SEC Press Release 2026-125, structural data visualizations of shell company layering.
+* **Contradictions:** The tension between efficient global capital mobility and the opacity of beneficial ownership.
+* **Turn:** December 8, 2026—the SEC drops coordinated civil charges against 26 individuals and 8 entities.
+* **Consequence:** Emergency asset freezes, fractured networks, and frozen cross-border capital pools.
+* **Bounded Conclusion:** An assessment of why recovery remains a multi-year civil litigation labyrinth.
+* **Ending:** The ongoing requirement for structural reform in offshore onboarding vetting.
 
 ---
 
-# SECTION 9: SFX
-* **SFX Library (Batch 1):**
-  * `SFX_SERVER_HUM`: Low-frequency server room ambient drone.
-  * `SFX_KEYBOARD_CLICK`: Sharp, mechanical keyboard typing clicks.
-  * `SFX_FILE_TRANSFER`: Digital data packet transmission chime.
-  * `SFX_COURT_GAVEL`: Single sharp wooden gavel strike.
-  * `SFX_DOCUMENT_PRINT`: Crisp laser printer paper feed and printing sound.
-  * `SFX_TRANSITION_WHOOSH`: Low cinematic spatial atmospheric sweep.
+### A4. FULL SCENE TABLE (28 SCENES)
+* **SCENE 001:** The Digital Perimeter (0:00 - 0:45) | Act 1 | Documented
+* **SCENE 002:** Anatomy of Access (0:45 - 1:30) | Act 1 | Reconstruction
+* **SCENE 003:** The Shell Factory (1:30 - 2:15) | Act 1 | Reconstruction
+* **SCENE 004:** Layering Capital (2:15 - 3:00) | Act 1 | Reconstruction
+* **SCENE 005:** The Velocity Problem (3:00 - 3:45) | Act 1 | Reconstruction
+* **SCENE 006:** Blind Spots in the Ledger (3:45 - 4:30) | Act 1 | Data Viz
+* **SCENE 007:** The Retail Interface (4:30 - 5:15) | Act 1 | Reconstruction
+* **SCENE 008:** Signals in the Noise (5:15 - 6:00) | Act 1 | Reconstruction
+* **SCENE 009:** The Architecture of Anonymity (6:00 - 6:45) | Act 2 | Reconstruction
+* **SCENE 010:** Nominee Directors (6:45 - 7:30) | Act 2 | Reconstruction
+* **SCENE 011:** Crossing Jurisdictions (7:30 - 8:15) | Act 2 | Map Animation
+* **SCENE 012:** Capital Flight (8:15 - 9:00) | Act 2 | Reconstruction
+* **SCENE 013:** The Regulatory Horizon (9:00 - 9:45) | Act 2 | Documented
+* **SCENE 014:** Building the Case (9:45 - 10:30) | Act 2 | Reconstruction
+* **SCENE 015:** The December Docket (10:30 - 11:15) | Midpoint | Documented
+* **SCENE 016:** Sweep Synchronization (11:15 - 12:00) | Midpoint | Reconstruction
+* **SCENE 017:** Freezing the Network (12:00 - 12:45) | Act 3 | Reconstruction
+* **SCENE 018:** The 26 and the 8 (12:45 - 13:30) | Act 3 | Data Viz
+* **SCENE 019:** Civil versus Criminal (13:30 - 14:15) | Act 3 | Documented
+* **SCENE 020:** The Defense Responds (14:15 - 15:00) | Act 3 | Reconstruction
+* **SCENE 021:** Asset Recovery Labyrinth (15:00 - 15:45) | Act 3 | Reconstruction
+* **SCENE 022:** Cross-Border Complications (15:45 - 16:30) | Act 3 | Map Animation
+* **SCENE 023:** Systemic Vulnerabilities (16:30 - 17:15) | Consequence | Reconstruction
+* **SCENE 024:** Onboarding Reform (17:15 - 18:00) | Consequence | Reconstruction
+* **SCENE 025:** The Cost of Speed (18:00 - 18:45) | Consequence | Data Viz
+* **SCENE 026:** Judicial Horizons (18:45 - 19:30) | Bounded Conclusion | Reconstruction
+* **SCENE 027:** Persistent Shadows (19:30 - 20:15) | Ending | Reconstruction
+* **SCENE 028:** The Regulatory Imperative (20:15 - 21:00) | Ending | Documented
 
 ---
 
-# SECTION 10: AUDIO PLAN
-* **Voice Plan:** Single narrator (VO-001) recorded at 48kHz/24-bit, processed with gentle compression and EQ tailored for cinematic documentary standard.
-* **Soundtrack Plan:** BGM tracks dynamically ducked -15dB under voiceover peaks.
-* **Ambience Map:** Continuous subtle data center / courtroom background hum running underneath scenes to maintain acoustic continuity.
-* **Manifest Count:** 10 scenes, 10 narration audio blocks, 10 music cues, 6 SFX asset markers.
+### A5. NEGATIVE MASTER LIST
+* Never claim defendants have been convicted of criminal fraud (proceedings are civil).
+* Never display specific unverified individual likenesses for the 26 defendants without confirmed public record imagery.
+* Never cite specific forensic accounting loss totals as definitive judicial findings (use qualified regulatory estimates).
+* Never use live-action footage; strictly adhere to cinematic 2D illustrated documentary style.
 
 ---
 
-# SECTION 11: MIX SPECIFICATION
-* **VO Priority:** Maximum clarity. Dialogue/VO > Key SFX > BGM > Ambience.
-* **Ducking:** Sidechain ducking on BGM (-15 dB) and Ambience (-18 dB) triggered by VO active envelopes.
-* **Mastering:** Integrated loudness target -14 LUFS, True Peak ceiling -1 dBTP, stereo compliance, no inter-sample clipping.
+### 5. CHARACTERS INVENTORY
+* **CH-001:** *The Regulatory Analyst* (Reconstructed professional archetype). Role: Narrative guide through financial architecture. Period: Contemporary (2026). Age: Mid-40s. Face: Analytical, neutral, professional. Hair: Neat, dark grey-streaked. Build: Average. Clothing: Charcoal business casual, open collar. Features: Wire-rimmed glasses. Body language: Calm, precise gestures over digital schematics. Evidence Status: RECONSTRUCTION. Likeness: PRIVATE / FICTIONAL ARCHETYPE.
+* **CH-002:** *The Offshore Nominee* (Reconstructed archetype representing corporate shell managers). Role: Illustrates opacity in cross-border onboarding. Period: Contemporary (2026). Age: Late 30s. Face: Obscured or shadowed in profile. Hair: Short, nondescript. Build: Slim. Clothing: Dark tailored suit, no tie. Features: Minimalist aesthetic. Body language: Static, bureaucratic, distant. Evidence Status: RECONSTRUCTION. Likeness: PRIVATE / FICTIONAL ARCHETYPE.
+
+**Character Bibles (5 Views each):**
+* **CH-001 Views:** (1) Face-lock neutral front portrait, plain grey studio ground, period-accurate modern office lighting. (2) Three-quarter profile examining a glowing financial network graph. (3) Strict side profile looking left. (4) Focused expression analyzing documents. (5) Neutral pose standing before a glass whiteboard.
+* **CH-002 Views:** (1) Face-lock shadowed front portrait, plain dark slate ground. (2) Three-quarter profile seated at a minimalist desk with laptop. (3) Strict side profile in dim architectural lighting. (4) Expressionless demeanor facing camera. (5) Neutral standing posture in a sleek glass boardroom.
 
 ---
 
-# SECTION 12: BATCH 1 GENERATION (SCENES 001 TO 010)
-
-## SCENE 001
-1. **META:** no. 001 | section. Opening | duration. 45s | location. Clean-Tech Laboratory, Silicon Valley | period. Contemporary (2026) | purpose. Hook the viewer with the central industrial espionage dilemma | tone. Investigative, cinematic | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [CH-004] | Names: [Corporate Security Compliance Officer] | Bible Refs: [CH-004_FRONT] | Versions: [v1.0] | Likeness: [PRIVATE / RECONSTRUCTED] | Warning: [Archetypal reconstruction of high-tech security environment.]
-3. **NARRATION:** exact text: "A cutting-edge clean energy startup spends a decade perfecting next-generation semiconductor wafers—only to watch its exact blueprints materialize in an overseas factory six months later." | VO ID: [VO-001] | duration. 45s | emotion. Gripping, authoritative | pauses. Natural breath pauses after wafers and factory | pronunciation. Standard US | claim IDs: [C2-01, C2-04] | evidence status. VERIFIED | qualification wording: [N/A]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A state-of-the-art clean-tech laboratory at dusk, glowing blue semiconductor wafers on cleanroom tables, digital schematics floating on holographic glass displays. | positions. Security officer standing in foreground observing cleanroom. | expressions. Vigilant, concerned. | posture. Upright, analytical. | clothing. Casual knit pullover over blue shirt. | props. Holographic schematic pad, cleanroom glass wall. | FG/MG/BG. FG: Security officer silhouette / MG: Cleanroom workbench / BG: Server racks and laboratory equipment. | architecture. Modern minimalist tech facility. | weather. Clear evening. | time. Twilight. | palette. Deep slate blue, stark white, glowing teal accents. | required. [Cleanroom lab environment, semiconductor wafers, glowing schematics] | excluded. [Live-action footage, photorealistic human actors]
-6. **CAMERA/MOTION/LIGHT:** shot. Medium wide tracking shot. | angle. Eye-level, slow forward push. | move. Smooth dolly-in tracking past cleanroom glass. | composition. Rule of thirds, security officer framing left. | focus. Rack focus from foreground glass to background lab. | start-end framing. Starts wide on lab; ends medium close on security officer's face. | body and face motion. Subtle blink, steady gaze. | cloth and object motion. Holographic schematics pulsing softly. | environment motion. Subtle background LED indicator blinks. | key/fill/shadow. Cool key light from lab displays, deep shadow fill on one side. | grade. High-contrast cinematic teal and slate grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, a modern clean-tech semiconductor laboratory at dusk, glowing blue silicon wafers on stainless steel workbenches, holographic digital schematics floating in mid-air, security officer observing through cleanroom glass, deep slate blue and clinical white palette, atmospheric volumetric lighting, highly detailed vector illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow cinematic dolly-in over 45 seconds, subtle glowing pulse on holographic schematics, gentle ambient light flicker on server racks, smooth 24 fps movement.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, gripping documentary delivery, clean studio recording, no background music or SFX. Exact text: "A cutting-edge clean energy startup spends a decade perfecting next-generation semiconductor wafers—only to watch its exact blueprints materialize in an overseas factory six months later."
-10. **BGM:** `BGM_SC001` - Low ambient drone with subtle ticking pulse, matching investigative gravity. In at 00:00, fades out smoothly at 00:45.
-11. **SFX:** `SFX_SERVER_HUM` (Priority: High, Level: -20 dB, Timing: 00:00 to 00:45, File: SFX_SERVER_HUM.wav)
-12. **AUDIO TIMELINE:** 00:00 `SFX_SERVER_HUM` starts, `BGM_SC001` enters; 00:02 Narration begins; 00:45 Narration and cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO. Smooth 1s fade in/out.
-14. **TEXT:** "Silicon Valley Clean-Tech R&D Facility" [Claim ID: C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Locked faces [CH-004], clothing locked to bible; transition to Scene 002 via spatial continuity; claim IDs [C2-01, C2-04]; reconstruction status [RECONSTRUCTION].
+### 6. VISUAL BIBLE
+* **Style:** Cinematic 2D illustrated documentary, hand-drawn vector and digital painting texture, rich layering, dramatic chiaroscuro lighting, muted corporate color palette (deep slate blues, charcoal, stark white accents, warm amber highlights), 1920x1080, 24 fps.
 
 ---
 
-## SCENE 002
-1. **META:** no. 002 | section. Act 1 Context | duration. 45s | location. Global Supply Chain Graphics Space | period. Contemporary (2026) | purpose. Establish the stakes of silicon dominance and global supply chain vulnerabilities | tone. Authoritative, analytical | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [] | Likeness: [N/A] | Warning: [None]
-3. **NARRATION:** exact text: "In the high-stakes arena of global technology, dominance no longer rests solely on who builds the fastest chip or the cleanest turbine. It rests on who can protect their crown jewels from sophisticated, state-backed syndicates." | VO ID: [VO-001] | duration. 45s | emotion. Authoritative, warning | pauses. Breath pause after turbine | pronunciation. Standard US | claim IDs: [C2-03, C2-04] | evidence status. VERIFIED | qualification wording: [N/A]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A 2D minimalist vector world map graphic showing interconnected global supply chain nodes between Silicon Valley, semiconductor fabrication plants, and overseas shipping hubs. | positions. Centralized vector globe projection with animated glowing data transfer arcs. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Data nodes, glowing connection lines. | FG/MG/BG. FG: Data arc overlays / MG: Global map projection / BG: Deep dark slate grid background. | architecture. Abstract digital data space. | weather. N/A. | time. N/A. | palette. Slate blue, neon teal, amber warning highlights. | required. [Vector world map, glowing data arcs, supply chain nodes] | excluded. [Photorealistic footage, uncredited map graphics]
-6. **CAMERA/MOTION/LIGHT:** shot. Orthogonal vector map motion graphic shot. | angle. Top-down planar angle with slight 3D perspective tilt. | move. Slow sweeping pan across global trade routes from North America to Asia. | composition. Centered map layout with dynamic node highlighting. | focus. Sharp vector edge rendering across entire frame. | start-end framing. Starts wide on Pacific trade corridor; ends focused on semiconductor supply network node. | body and face motion. N/A. | cloth and object motion. Glowing data packets pulsing along vector lines. | environment motion. Background coordinate grid shifting subtly. | key/fill/shadow. Flat vector illumination with glowing edge highlights. | grade. Clean infographic vector grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, minimalist vector world map graphic, glowing teal supply chain connection lines spanning across the Pacific Ocean from California to Asian semiconductor fabrication hubs, dark slate blue background with subtle coordinate grids, clean infographic aesthetic --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Continuous slow panning motion across global vector map over 45 seconds, glowing data packets moving along network lines, smooth 24 fps vector animation.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical delivery, clean studio recording, no background music or SFX. Exact text: "In the high-stakes arena of global technology, dominance no longer rests solely on who builds the fastest chip or the cleanest turbine. It rests on who can protect their crown jewels from sophisticated, state-backed syndicates."
-10. **BGM:** `BGM_SC002` - Rhythmic synth pulses introducing global supply chain scale. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `SFX_TRANSITION_WHOOSH` and `BGM_SC002` start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM. BGM ducked -15 dB under VO.
-14. **TEXT:** "Global Semiconductor & Clean-Tech Supply Network" [Claim ID: C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity from Scene 001; claim IDs [C2-03, C2-04]; reconstruction status [DOCUMENTED].
+### 7. VOICE (VO-001)
+* **Profile:** Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm explanatory delivery, consistent authoritative cadence. No living narrator imitation.
 
 ---
 
-## SCENE 003
-1. **META:** no. 003 | section. Act 1 Actors | duration. 45s | location. High-Tech Office Workspace | period. Contemporary (2026) | purpose. Introduce the insider threat dynamic | tone. Tense, investigative | type. RECONSTRUCTION
-2. **CHARACTERS:** IDs: [CH-001] | Names: [Linwei Ding] | Bible Refs: [CH-001_FRONT] | Versions: [v1.0] | Likeness: [PUBLIC FIGURE] | Warning: [Depicts convicted individual in illustrative reconstruction of workplace environment.]
-3. **NARRATION:** exact text: "The threat rarely arrives with a battering ram. More often, it wears an employee badge, sits at a secure terminal, and possesses authorized access to the most sensitive artificial intelligence architecture on Earth." | VO ID: [VO-001] | duration. 45s | emotion. Analytical, tense | pauses. Pause after badge and terminal | pronunciation. Standard US | claim IDs: [C2-01, C2-03] | evidence status. VERIFIED | qualification wording: [N/A]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. An engineer seated at a modern dual-monitor workstation in an open-plan tech office, glowing code repositories and neural network diagrams visible on screens. | positions. Engineer centered at desk, bathed in cool monitor glow. | expressions. Calm, focused, expressionless. | posture. Seated upright, hands resting near keyboard. | clothing. Gray button-down shirt. | props. Dual monitors, security badge hanging on desk lanyard, mechanical keyboard. | FG/MG/BG. FG: Desk corner and ID badge / MG: Engineer at workstation / BG: Out-of-focus office workspace. | architecture. Modern open-plan corporate office. | weather. Indoor artificial lighting. | time. Night. | palette. Cool slate blue, ambient teal screen glow. | required. [Tech office workspace, dual monitors, employee security badge] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Medium close-up shot. | angle. Eye-level, slow lateral slide. | move. Subtle lateral tracking from security badge on desk to engineer's face. | composition. Balanced framing with strong vertical monitor lines. | focus. Rack focus from lanyard badge to engineer's eyes. | start-end framing. Starts on employee security badge; ends on engineer's focused face. | body and face motion. Subtle reflection of code scrolling across glasses lenses. | cloth and object motion. Code scrolling on monitor displays. | environment motion. Distant office ambient shadow shift. | key/fill/shadow. Soft blue screen glow as key light, deep background shadow. | grade. Cinematic desaturated corporate grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, modern high-tech corporate office workspace at night, software engineer seated at dual monitors displaying complex artificial intelligence code and neural network diagrams, employee security badge resting on desk, cool blue screen illumination, detailed vector art --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow lateral tracking shot over 45 seconds from security badge to engineer's face, smooth 24 fps movement, subtle scrolling code animation on monitors.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical delivery, clean studio recording, no background music or SFX. Exact text: "The threat rarely arrives with a battering ram. More often, it wears an employee badge, sits at a secure terminal, and possesses authorized access to the most sensitive artificial intelligence architecture on Earth."
-10. **BGM:** `BGM_SC003` - Tense string swell highlighting insider threat mechanics. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_KEYBOARD_CLICK` (Priority: Medium, Level: -22 dB, Timing: 00:15, File: SFX_KEYBOARD_CLICK.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC003` starts; 00:02 Narration begins; 00:15 Keyboard clicks; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Authorized Insider Access" [Claim ID: C2-01] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Locked faces [CH-001]; claim IDs [C2-01, C2-03]; reconstruction status [RECONSTRUCTION].
+### 8. MUSIC
+* **Master Theme:** `BGM_MASTER_THEME.wav` — Minimalist investigative ambient electronic, pulsing sub-bass synth, sparse prepared piano notes, tense atmospheric strings. Clean, serious, non-intrusive.
 
 ---
 
-## SCENE 004
-1. **META:** no. 004 | section. Act 2 Development | duration. 45s | location. Federal Court Document Archive Space | period. Contemporary (2026) | purpose. Introduce Linwei Ding's federal jury conviction under the DOJ prosecution record | tone. Serious, documentary | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [CH-001] | Names: [Linwei Ding] | Bible Refs: [CH-001_THREE_QUARTER] | Versions: [v1.0] | Likeness: [PUBLIC FIGURE] | Warning: [Depicts convicted federal defendant based on DOJ prosecution records S2-DOJ-01.]
-3. **NARRATION:** exact text: "That reality was laid bare when former Google software engineer Linwei Ding was convicted by a federal jury on fourteen counts of economic espionage and trade secret theft involving AI supercomputing architecture." | VO ID: [VO-001] | duration. 45s | emotion. Grave, factual | pauses. Pause after fourteen counts and trade secret theft | pronunciation. Linwei Ding (lin-way ding) | claim IDs: [C2-01, M2-02] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. Official U.S. Department of Justice unsealed indictment document overlay (Asset A2-01) with highlighted text detailing the fourteen counts of conviction against Linwei Ding. | positions. Centered document close-up with vector typographic callouts. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Legal indictment document, federal seal watermark. | FG/MG/BG. FG: Highlighted text callout / MG: DOJ indictment document / BG: Dark courtroom wood paneling texture. | architecture. Legal archival display. | weather. N/A. | time. N/A. | palette. Warm parchment paper, dark ink, amber legal highlight. | required. [DOJ indictment document, official federal seals, 14 counts text highlight] | excluded. [Unauthorized or manipulated court records]
-6. **CAMERA/MOTION/LIGHT:** shot. Document close-up macro shot. | angle. Direct top-down planar view. | move. Slow vertical scroll down the official DOJ indictment text, pausing on the 14 counts clause. | composition. Symmetrical document framing with clear typographical hierarchy. | focus. Razor-sharp document text focus across entire frame. | start-end framing. Starts at top of DOJ indictment header; ends centered on the 14 counts conviction text. | body and face motion. N/A. | cloth and object motion. Subtle document lighting shift. | environment motion. None. | key/fill/shadow. Soft overhead warm key light simulating archival table lighting. | grade. Warm archival documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, official U.S. Department of Justice unsealed court indictment document on dark wooden legal desk, highlighted text showing fourteen counts of economic espionage and trade secret theft, federal seal watermark, crisp typography, professional legal archive aesthetic --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow vertical scroll down official DOJ indictment document over 45 seconds, smooth 24 fps macro camera movement, precise typographic focus.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, serious documentary delivery, clean studio recording, no background music or SFX. Exact text: "That reality was laid bare when former Google software engineer Linwei Ding was convicted by a federal jury on fourteen counts of economic espionage and trade secret theft involving AI supercomputing architecture."
-10. **BGM:** `BGM_SC004` - Precise digital clicking percussion layered over deep drone. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_DOCUMENT_PRINT` (Priority: Medium, Level: -20 dB, Timing: 00:05, File: SFX_DOCUMENT_PRINT.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC004` starts; 00:02 Narration begins; 00:05 Document sound; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "U.S. v. Linwei Ding — 14 Federal Counts" [Claim ID: C2-01, M2-02] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Locked faces [CH-001]; claim IDs [C2-01, M2-02]; reconstruction status [DOCUMENTED].
+### 9. SFX
+* **Master Library:** Digital data hums, subtle paper rustling, low-frequency atmospheric transitions, muted keyboard clicks, clean modern interface chimes.
 
 ---
 
-## SCENE 005
-1. **META:** no. 005 | section. Act 2 Development | duration. 45s | location. Digital Cloud Storage Interface | period. Contemporary (2026) | purpose. Illustrate the mechanics of data exfiltration via personal cloud accounts | tone. Investigative, digital | type. RECONSTRUCTION
-2. **CHARACTERS:** IDs: [CH-001] | Names: [Linwei Ding] | Bible Refs: [CH-001_PROFILE] | Versions: [v1.0] | Likeness: [PUBLIC FIGURE] | Warning: [Illustrative reconstruction of digital file transfer mechanics cited in DOJ indictment S2-DOJ-01.]
-3. **NARRATION:** exact text: "According to federal court records, Ding systematically copied over five hundred confidential files containing proprietary Google supercomputing data into personal cloud storage accounts while secretly affiliating with overseas tech firms." | VO ID: [VO-001] | duration. 45s | emotion. Analytical, factual | pauses. Pause after five hundred confidential files and tech firms | pronunciation. Standard US | claim IDs: [C2-01] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. An abstract digital interface visualization showing local enterprise servers syncing encrypted files into personal cloud storage nodes across international data routes. | positions. Centralized node network diagram with file transfer progress bars. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Digital file icons, encryption keys, cloud server graphics. | FG/MG/BG. FG: File transfer progress indicators / MG: Cloud synchronization network diagram / BG: Dark digital server matrix. | architecture. Abstract software interface. | weather. N/A. | time. N/A. | palette. Dark slate, neon teal, warning amber. | required. [Cloud synchronization interface, file transfer graphics, encrypted data nodes] | excluded. [Actual proprietary source code or classified corporate credentials]
-6. **CAMERA/MOTION/LIGHT:** shot. Motion graphic interface shot. | angle. Planar front-facing view with subtle depth layers. | move. Continuous zoom-in into cloud storage synchronization folders as files replicate. | composition. Symmetrical dashboard layout with dynamic data streams. | focus. Sharp vector interface focus. | start-end framing. Starts wide on enterprise network topology; ends close on individual file transfer packets. | body and face motion. N/A. | cloth and object motion. Progress bars filling, files moving across network lines. | environment motion. Background data streams flowing downward. | key/fill/shadow. Glowing digital UI key lighting. | grade. Clean cyberpunk-investigative vector grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, abstract digital interface visualization of enterprise cloud storage synchronization, encrypted file transfer packets moving from secure server nodes to personal cloud accounts, dark slate background with glowing neon teal and amber data streams, clean vector infographic art --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Continuous zoom-in motion graphic over 45 seconds, data packets moving across network paths, smooth 24 fps digital animation.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical delivery, clean studio recording, no background music or SFX. Exact text: "According to federal court records, Ding systematically copied over five hundred confidential files containing proprietary Google supercomputing data into personal cloud storage accounts while secretly affiliating with overseas tech firms."
-10. **BGM:** `BGM_SC005` - Sustained suspense chord with electronic sync motif. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_FILE_TRANSFER` (Priority: High, Level: -18 dB, Timing: 00:10, File: SFX_FILE_TRANSFER.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC005` starts; 00:02 Narration begins; 00:10 File transfer SFX; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Over 500 Confidential Files Exfiltrated" [Claim ID: C2-01] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Locked faces [CH-001]; claim IDs [C2-01]; reconstruction status [RECONSTRUCTION].
+### 10. AUDIO PLAN
+* **Voice:** VO-001 primary narration across all scenes.
+* **Soundtrack:** BGM_MASTER_THEME.wav running continuous low-pass filtered bed with dynamic intensity shifts.
+* **SFX:** Targeted interface and documentary transition cues.
+* **Mix:** VO prioritized at -14 LUFS integrated, BGM ducked -15dB under narration.
 
 ---
 
-## SCENE 006
-1. **META:** no. 006 | section. Act 2 Evidence | duration. 45s | location. San Francisco Federal Courthouse | period. Contemporary (2026) | purpose. Depict the courtroom proceedings and prosecutor presentation | tone. Formal, judicial | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [CH-003] | Names: [DOJ National Security Prosecutor] | Bible Refs: [CH-003_FRONT] | Versions: [v1.0] | Likeness: [PRIVATE / RECONSTRUCTED] | Warning: [Archetypal reconstruction of federal prosecutor in San Francisco courtroom.]
-3. **NARRATION:** exact text: "Inside the federal courthouse in San Francisco, prosecutors presented an airtight digital trail—mapping how internal network credentials and trusted access were weaponized to siphon core intellectual property." | VO ID: [VO-001] | duration. 45s | emotion. Formal, resolute | pauses. Pause after San Francisco and digital trail | pronunciation. San Francisco | claim IDs: [C2-01, C2-04] | evidence status. VERIFIED | qualification wording: [Confirmed via federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A federal prosecutor standing in a wood-paneled San Francisco courtroom presenting digital evidence on a large courtroom display screen showing server logs and data exfiltration timelines. | positions. Prosecutor positioned slightly off-center, pointing toward evidence screen. | expressions. Resolute, professional, focused. | posture. Upright, confident courtroom stance. | clothing. Charcoal gray tailored pantsuit over black silk blouse. | props. Courtroom podium, digital evidence display, legal briefs. | FG/MG/BG. FG: Courtroom wooden partition railing / MG: Prosecutor and podium / BG: Impressive courtroom wood paneling and American flag. | architecture. Traditional federal courthouse interior with modern digital displays. | weather. Indoor courtroom lighting. | time. Daytime. | palette. Warm mahogany wood tones, charcoal gray, crisp white display screen. | required. [Federal courtroom interior, prosecutor, digital evidence display] | excluded. [Photorealistic courtroom footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Medium tracking shot. | angle. Eye-level, slow push-in toward prosecutor and evidence screen. | move. Smooth forward push emphasizing the gravity of the legal presentation. | composition. Rule of thirds, prosecutor framing left, digital evidence screen framing right. | focus. Sharp focus on prosecutor and evidence display. | start-end framing. Starts medium on courtroom interior; ends medium-close on prosecutor. | body and face motion. Subtle hand gesture toward digital display. | cloth and object motion. Digital display graph subtle glow. | environment motion. None. | key/fill/shadow. Warm directional key light from courtroom windows, soft fill. | grade. Cinematic judicial documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, San Francisco federal courtroom interior, female national security prosecutor in charcoal gray suit presenting digital server logs and data exfiltration timelines on a courtroom display screen, warm mahogany wood paneling, professional vector illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow cinematic push-in over 45 seconds, smooth 24 fps movement, subtle glow on courtroom digital evidence display.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, formal judicial delivery, clean studio recording, no background music or SFX. Exact text: "Inside the federal courthouse in San Francisco, prosecutors presented an airtight digital trail—mapping how internal network credentials and trusted access were weaponized to siphon core intellectual property."
-10. **BGM:** `BGM_SC006` - Formal courtroom acoustic resonance and steady string undercurrent. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_COURT_GAVEL` (Priority: Low, Level: -25 dB, Timing: 00:42, File: SFX_COURT_GAVEL.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC006` starts; 00:02 Narration begins; 00:42 Gavel strike; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "U.S. District Court — San Francisco, California" [Claim ID: C2-01] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Locked faces [CH-003]; claim IDs [C2-01, C2-04]; reconstruction status [DOCUMENTED].
+### BATCH 1: SCENES 001 TO 010
 
 ---
 
-## SCENE 007
-1. **META:** no. 007 | section. Act 2 Consequence | duration. 45s | location. Federal Courthouse Exterior | period. January 29, 2026 | purpose. Highlight the federal jury verdict and landmark conviction | tone. Definitive, historic | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [None]
-3. **NARRATION:** exact text: "The January twenty-ninth, twenty twenty-six jury verdict delivered a definitive legal milestone: fourteen distinct counts proving that domestic R&D vulnerabilities can be exploited for foreign state benefit under the Economic Espionage Act." | VO ID: [VO-001] | duration. 45s | emotion. Definitive, historic | pauses. Pause after January twenty-ninth and Economic Espionage Act | pronunciation. Standard US | claim IDs: [C2-01, M2-02] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. Exterior facade of the federal courthouse in San Francisco under crisp morning daylight, American flag flying at half-mast, architectural stone pillars and official federal seal. | positions. Centered architectural framing with stone columns framing the shot. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. American flag, federal courthouse signage, stone architecture. | FG/MG/BG. FG: Courthouse stone steps / MG: Neo-classical pillars / BG: Clear morning sky. | architecture. Neo-classical federal courthouse building. | weather. Crisp morning sunlight. | time. January 29, 2026, morning. | palette. Warm stone grey, stark white, deep navy blue flag. | required. [Federal courthouse exterior, neo-classical architecture, American flag] | excluded. [Photorealistic stock footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Establishing exterior wide shot. | angle. Low-angle upward tilt looking up at courthouse pillars. | move. Slow upward tilt and slight forward push toward the courthouse entrance. | composition. Symmetrical architectural framing. | focus. Sharp architectural focus across stone carvings and pillars. | start-end framing. Starts wide on courthouse steps; ends framed on entrance archway and federal seal. | body and face motion. N/A. | cloth and object motion. American flag waving gently in morning breeze. | environment motion. Subtle cloud drift across sky. | key/fill/shadow. Bright morning sun key light, sharp architectural shadows. | grade. Cinematic documentary daylight grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, exterior neo-classical architecture of the San Francisco federal courthouse on January 29, 2026, crisp morning sunlight, grand stone pillars, American flag waving, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow upward tilt and forward push over 45 seconds, smooth 24 fps movement, gentle flag wave animation.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, definitive documentary delivery, clean studio recording, no background music or SFX. Exact text: "The January twenty-ninth, twenty twenty-six jury verdict delivered a definitive legal milestone: fourteen distinct counts proving that domestic R&D vulnerabilities can be exploited for foreign state benefit under the Economic Espionage Act."
-10. **BGM:** `BGM_SC007` - Resolving judicial percussion hit transitioning into ambient sustain. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC007` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "January 29, 2026 — Federal Jury Verdict: 14 Counts" [Claim ID: C2-01, M2-02] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Temporal continuity to January 29, 2026; claim IDs [C2-01, M2-02]; reconstruction status [DOCUMENTED].
+#### SCENE 001
+1 META | No. 001 | Section: Hook | Duration: 45s | Location: Washington D.C. / Global Digital Space | Period: December 2026 | Purpose: Establish the illusion of borderless digital finance and the sudden intervention of federal enforcement. | Tone: Investigative, tense | Type: DOCUMENTED
+2 CHARACTERS | None active (Establishing visual) | Likeness: N/A | Warning: None
+3 NARRATION | How an opaque network of cross-border entities quietly drained hundreds of millions from US investors before federal regulators pulled the emergency brake. | VO ID: VO-001 | Duration: 45s | Emotion: Urgent, authoritative | Pauses: 1s after "investors" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Official regulatory filing allegation.
+4 DIALOGUE | None.
+5 VISUAL | Subject: A sprawling digital wireframe map of global financial exchanges glowing in deep slate blue, suddenly intersected by sharp red enforcement vectors. Positions: Central framing. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Glowing data terminals. FG/MG/BG: Layered vector UI elements floating in dark space. Architecture: Modern digital abstraction. Weather: None. Time: Night. Palette: Slate blue, charcoal, crimson accent. Required: High contrast vectors. Excluded: Live-action footage.
+6 CAMERA/MOTION/LIGHT | Shot: Wide establishing push-in. Angle: High-angle overview. Move: Slow steady forward creep. Composition: Rule of thirds centered on financial node cluster. Focus: Deep focus. Start-end framing: Wide data grid to focused node cluster. Body/face motion: None. Cloth/object motion: Subtle pulsing data streams. Environment motion: Slow panning background grid. Key/fill/shadow: High contrast cool key light with crimson rim lighting. Grade: Desaturated cinematic cool grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, digital wireframe map of global financial exchanges, glowing slate blue lines, stark crimson enforcement vectors, deep charcoal background, clean vector lines, layered depth, atmospheric lighting, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward push-in on a digital wireframe map of global exchanges as crimson vector lines sweep across the nodes, smooth 24 fps motion, steady camera, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, urgent and authoritative delivery, exact text: "How an opaque network of cross-border entities quietly drained hundreds of millions from US investors before federal regulators pulled the emergency brake." Clean audio, no music, no SFX. | File: VO_SC001.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Continuous bed | null: false
+11 SFX | ID: SFX_001 | Priority: HIGH | Prompt: Low-frequency digital hum transitioning into a sharp technological pulse, stereo space, 45s length, moderate intensity, clean ending. | Timing: 0:00 | Level: -18dB | File: SFX_SC001.wav
+12 AUDIO TIMELINE | 0:00 | SFX_SC001.wav starts | Digital hum bed | -18dB. 0:02 | VO_SC001.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority over BGM (-15dB ducking), clean stereo separation, smooth fades.
+14 TEXT | Date: December 2026 | Location: Global / Washington D.C. | Source: SEC Press Release 2026-125 | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: Global financial grid | Screen direction: Forward push | Prev/Next: Start to Scene 002 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: DOCUMENTED | Scene negatives: No criminal guilt claims.
 
 ---
 
-## SCENE 008
-1. **META:** no. 008 | section. Act 2 Escalation | duration. 45s | location. Semiconductor Hardware Warehouse | period. Contemporary (2026) | purpose. Transition from software code exfiltration to physical hardware (Nvidia GPU) smuggling | tone. Urgent, investigative | type. REPORTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Covers unsealed federal indictment allegations regarding hardware diversion.]
-3. **NARRATION:** exact text: "Yet software exfiltration is only half the battle. Unsealed federal indictments reveal an equally aggressive campaign targeting physical hardware—specifically, restricted high-performance artificial intelligence servers." | VO ID: [VO-001] | duration. 45s | emotion. Urgent, investigative | pauses. Pause after half the battle and physical hardware | pronunciation. Standard US | claim IDs: [C2-02, C2-05] | evidence status. REPORTED | qualification wording: [Confirmed as unsealed federal indictment charges; defendants maintain presumption of innocence.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. Stacks of high-performance enterprise server racks in a secure distribution warehouse, metallic server chassis labeled with high-end AI processor branding under industrial overhead lighting. | positions. Centered warehouse aisle perspective looking down stacked server racks. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Server crates, enterprise GPU chassis, industrial shelving. | FG/MG/BG. FG: Warehouse floor markings / MG: Stacked server hardware crates / BG: Industrial warehouse receding perspective. | architecture. Modern industrial high-tech distribution warehouse. | weather. Indoor artificial lighting. | time. Daytime. | palette. Industrial steel gray, amber warning highlights, clinical white. | required. [Enterprise server racks, hardware shipping crates, industrial warehouse] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Wide industrial tracking shot. | angle. Eye-level, slow forward dolly down warehouse aisle. | move. Smooth forward movement past rows of high-performance server crates. | composition. One-point perspective leading eye deep into warehouse interior. | focus. Rack focus from foreground crate label to background server racks. | start-end framing. Starts wide on warehouse entrance; ends centered on high-performance server chassis stack. | body and face motion. N/A. | cloth and object motion. Subtle dust motes floating in industrial spotlight beam. | environment motion. Distant forklift warning light blink. | key/fill/shadow. Industrial overhead LED key lighting, deep metallic shadows. | grade. Industrial desaturated cinematic grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, modern high-tech distribution warehouse interior, stacked wooden crates containing restricted high-performance artificial intelligence servers and GPU hardware, industrial overhead LED lighting casting metallic reflections, vector illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow forward dolly down warehouse aisle over 45 seconds, smooth 24 fps movement, atmospheric dust motes floating in light beam.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, urgent investigative delivery, clean studio recording, no background music or SFX. Exact text: "Yet software exfiltration is only half the battle. Unsealed federal indictments reveal an equally aggressive campaign targeting physical hardware—specifically, restricted high-performance artificial intelligence servers."
-10. **BGM:** `BGM_SC008` - Shifting rhythmic pulse transitioning to hardware supply chain tension. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_SERVER_HUM` (Priority: High, Level: -18 dB, Timing: 00:00 to 00:45, File: SFX_SERVER_HUM.wav)
-12. **AUDIO TIMELINE:** 00:00 `SFX_SERVER_HUM` and `BGM_SC008` start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Hardware Supply Chain Diversion — Unsealed Indictments" [Claim ID: C2-02, C2-05] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity into hardware sector; claim IDs [C2-02, C2-05]; reconstruction status [REPORTED] (qualified per dossier).
+#### SCENE 002
+1 META | No. 002 | Section: Act 1 | Duration: 45s | Location: Over-the-Counter Trading Desks | Period: 2026 | Purpose: Explain how foreign promoters leverage US over-the-counter and alternative trading venues. | Tone: Analytical, explanatory | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | The anatomy of cross-border retail exposure reveals how foreign promoters leverage US over-the-counter and alternative trading venues to reach domestic accounts without traditional friction. | VO ID: VO-001 | Duration: 45s | Emotion: Analytical, measured | Pauses: 1s after "exposure" | Pronunciation: Standard | Claim IDs: C2-01 | Evidence Status: VERIFIED | Qualification wording: Official regulatory filing context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 standing in a minimalist architectural analyst room reviewing glowing trading venue schematics on glass panels. Positions: Center-left medium shot. Expressions: Focused, neutral. Posture: Standing upright, calm gesture. Clothing: Charcoal business casual. Props: Glass stylus, floating data displays. FG/MG/BG: Glass partition foreground, abstract trading floor graphics in midground, dark slate architectural background. Architecture: Brutalist modern office. Weather: Indoor ambient. Time: Day. Palette: Muted blues, warm amber desk lights, crisp white UI. Required: Clear focal separation. Excluded: Photorealistic human faces.
+6 CAMERA/MOTION/LIGHT | Shot: Medium tracking shot. Angle: Eye-level. Move: Lateral slide right to left. Composition: Balanced framing. Focus: Shallow depth of field on CH-001. Start-end framing: CH-001 gesturing to trading network chart. Body/face motion: Subtle head turn toward data panel. Cloth/object motion: Gentle coat drape movement. Environment motion: Slow floating background UI particles. Key/fill/shadow: Warm key light from side panel, soft fill. Grade: Muted cinematic corporate tone.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, professional regulatory analyst standing before glowing glass trading schematics, minimalist brutalist office, charcoal business casual attire, deep slate blue tones, warm amber accent lighting, layered depth, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Medium tracking shot of analyst gesturing toward floating trading venue charts, smooth lateral motion, 45 seconds duration, steady physics, clean end state.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, analytical and measured delivery, exact text: "The anatomy of cross-border retail exposure reveals how foreign promoters leverage US over-the-counter and alternative trading venues to reach domestic accounts without traditional friction." Clean audio, no music, no SFX. | File: VO_SC002.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_002 | Priority: MEDIUM | Prompt: Subtle paper rustling and digital interface click, intimate stereo space, 2s length, low intensity, clean ending. | Timing: 0:10 | Level: -24dB | File: SFX_SC002.wav
+12 AUDIO TIMELINE | 0:00 | BGM continuous bed | -18dB. 0:02 | VO_SC002.wav starts | Narration begins | -14 LUFS. 0:10 | SFX_002 plays | Interface click | -24dB.
+13 MIX | VO priority over BGM (-15dB ducking), clean stereo balance.
+14 TEXT | Stat: OTC Market Access Vectors | Source: Regulatory Overview | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Analyst room | Screen direction: Right to left | Prev/Next: Scene 001 to Scene 003 | Transition: Cut | Claim IDs: C2-01 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-## SCENE 009
-1. **META:** no. 009 | section. Act 2 Evidence | duration. 45s | location. Corporate Shell Network Diagram Space | period. Contemporary (2026) | purpose. Detail shell companies and the Megaspeed network allegations | tone. Investigative, complex | type. REPORTED
-2. **CHARACTERS:** IDs: [CH-002] | Names: [Yih-Shyan “Wally” Liaw] | Bible Refs: [CH-002_FRONT] | Versions: [v1.0] | Likeness: [PUBLIC FIGURE / ESTATE-SENSITIVE] | Warning: [Unadjudicated federal defendant; presumption of innocence applies per dossier.]
-3. **NARRATION:** exact text: "Federal charges detail how corporate executives allegedly utilized intricate webs of front organizations and shell companies, such as Megaspeed, to smuggle restricted Nvidia AI chips past federal export controls." | VO ID: [VO-001] | duration. 45s | emotion. Analytical, cautious | pauses. Pause after front organizations and Megaspeed | pronunciation. Yih-Shyan Wally Liaw (ee-shyan wally lee-ow) | claim IDs: [C2-02, C2-05] | evidence status. REPORTED | qualification wording: [Confirmed as unsealed federal indictment charges; defendants maintain presumption of innocence.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A 2D vector corporate shell network diagram showing parent entities, front companies (Megaspeed), and intermediary offshore accounts routing restricted semiconductor hardware. | positions. Centralized vector flowchart with branching corporate entity nodes. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Corporate logos, flowchart connecting lines, shipping port icons. | FG/MG/BG. FG: Flowchart indicator highlights / MG: Shell company corporate structure diagram / BG: Dark slate background. | architecture. Abstract financial network graph. | weather. N/A. | time. N/A. | palette. Slate blue, neon teal, warning amber highlight nodes. | required. [Vector corporate shell network diagram, Megaspeed entity node] | excluded. [Unverified corporate accusations outside indictment text]
-6. **CAMERA/MOTION/LIGHT:** shot. Dynamic network flowchart motion graphic shot. | angle. Planar top-down view with subtle zoom transition. | move. Smooth lateral panning across corporate shell hierarchy from US exporter to overseas front entity. | composition. Balanced flowchart layout. | focus. Sharp vector edge rendering. | start-end framing. Starts wide on corporate network; ends close on Megaspeed entity node. | body and face motion. N/A. | cloth and object motion. Connection lines pulsing with data packets. | environment motion. Background grid shifting. | key/fill/shadow. Flat vector lighting with glowing node key highlights. | grade. Clean investigative infographic grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, complex vector corporate shell network flowchart graphic illustrating front companies including Megaspeed routing restricted semiconductor chips, dark slate blue background, glowing neon teal and amber node connections, clean vector infographic art --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Smooth lateral panning across corporate shell flowchart over 45 seconds, 24 fps vector animation, pulsing node connections.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical delivery, clean studio recording, no background music or SFX. Exact text: "Federal charges detail how corporate executives allegedly utilized intricate webs of front organizations and shell companies, such as Megaspeed, to smuggle restricted Nvidia AI chips past federal export controls."
-10. **BGM:** `BGM_SC009` - Complex overlapping synth patterns representing shell company networks. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC009` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Corporate Shell Network & Megaspeed Allegations" [Claim ID: C2-02, C2-05] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Locked faces [CH-002]; claim IDs [C2-02, C2-05]; reconstruction status [REPORTED] (qualified per dossier).
+#### SCENE 003
+1 META | No. 003 | Section: Act 1 | Duration: 45s | Location: Offshore Corporate Registry Office | Period: 2026 | Purpose: Illustrate the mechanical breakdown of nominee accounts and offshore holding companies. | Tone: Investigative, sober | Type: RECONSTRUCTION
+2 CHARACTERS | CH-002 | Offshore Nominee Archetype | Ref: CH-002-V1 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | Behind the scenes, complex multi-jurisdictional shell networks are constructed to obscure ultimate beneficial ownership, establishing layer upon layer of corporate insulation. | VO ID: VO-001 | Duration: 45s | Emotion: Sober, investigative | Pauses: 1s after "ownership" | Pronunciation: Standard | Claim IDs: C2-01 | Evidence Status: VERIFIED | Qualification wording: Regulatory filing context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-002 seated at a sleek minimalist desk in a dim offshore corporate registry office, reviewing stack of legal certificates. Positions: Right side profile medium shot. Expressions: Expressionless, detached. Posture: Slanted slightly forward over paperwork. Clothing: Dark tailored suit, no tie. Props: Physical incorporation documents, fountain pen. FG/MG/BG: Stack of folders in foreground, shadowy office midground, floor-to-ceiling frosted glass background. Architecture: Contemporary offshore bureau. Weather: Overcast exterior light through glass. Time: Late afternoon. Palette: Deep charcoal, muted steel blue, warm desk lamp accent. Required: Obscured facial features. Excluded: Real defendant likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium close-up profile. Angle: Eye-level. Move: Slow push-in on paperwork. Composition: Off-center profile framing. Focus: Sharp focus on document signatures, soft background. Start-end framing: Wide profile to tight focus on incorporation papers. Body/face motion: Minimal steady posture, hand moving pen slightly. Cloth/object motion: None. Environment motion: Static lighting. Key/fill/shadow: Hard side key light casting deep shadows. Grade: Cool desaturated teal and charcoal grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, silhouetted corporate nominee reviewing legal incorporation papers at a minimalist desk, dark tailored suit, dim offshore registry office, deep charcoal and steel blue palette, dramatic side lighting, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow push-in on nominee reviewing documents, subtle hand movement with pen, steady camera, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, sober and investigative delivery, exact text: "Behind the scenes, complex multi-jurisdictional shell networks are constructed to obscure ultimate beneficial ownership, establishing layer upon layer of corporate insulation." Clean audio, no music, no SFX. | File: VO_SC003.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_003 | Priority: MEDIUM | Prompt: Scratching fountain pen on paper texture, intimate mono-to-stereo spatial spread, 3s length, low intensity, clean ending. | Timing: 0:15 | Level: -22dB | File: SFX_SC003.wav
+12 AUDIO TIMELINE | 0:00 | BGM continuous bed | -18dB. 0:02 | VO_SC003.wav starts | Narration begins | -14 LUFS. 0:15 | SFX_003 plays | Pen scratching | -22dB.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Location: Offshore Jurisdiction B | Source: Corporate Registry Analysis | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-002 | Clothing: Dark tailored suit | Location: Offshore office | Screen direction: Stationary profile | Prev/Next: Scene 002 to Scene 004 | Transition: Cut | Claim IDs: C2-01 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-## SCENE 010
-1. **META:** no. 010 | section. Act 2 Development | duration. 45s | location. International Shipping Port & Customs Map | period. Contemporary (2026) | purpose. Explain export control evasion and transshipment tradecraft | tone. Investigative, urgent | type. REPORTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Covers transshipment routes detailed in DOJ indictment S2-DOJ-02.]
-3. **NARRATION:** exact text: "These transshipment routes rely on third-party intermediaries, routing sensitive hardware through international jurisdictions designed to obscure the final destination of critical semiconductor assets." | VO ID: [VO-001] | duration. 45s | emotion. Analytical, tense | pauses. Pause after third-party intermediaries and final destination | pronunciation. Standard US | claim IDs: [C2-02, C2-05] | evidence status. REPORTED | qualification wording: [Confirmed as unsealed federal indictment charges; defendants maintain presumption of innocence.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A 2D minimalist vector map of international shipping lanes showing cargo vessels moving between North American ports, intermediate transshipment hubs, and final destination ports with animated trade route vectors. | positions. Overhead map projection centered on maritime trade corridors. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Cargo ship icons, shipping route lines, port markers. | FG/MG/BG. FG: Animated shipping route lines / MG: Vector maritime map / BG: Dark slate blue background. | architecture. Infographic map display. | weather. N/A. | time. N/A. | palette. Slate blue, neon teal, warning amber route lines. | required. [Vector maritime shipping map, transshipment route vectors, cargo icons] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Maritime map motion graphic shot. | angle. Top-down planar view. | move. Continuous slow zoom along international shipping transshipment route from US port through intermediary hub. | composition. Symmetrical map layout. | focus. Sharp vector edge rendering. | start-end framing. Starts wide on global maritime map; ends close on intermediary transshipment port node. | body and face motion. N/A. | cloth and object motion. Cargo ship icons moving along vector lines. | environment motion. Background coordinate grid shifting. | key/fill/shadow. Flat vector illumination with glowing route highlights. | grade. Clean investigative map grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, minimalist vector international maritime shipping map graphic, cargo ship icons moving along transshipment trade routes through intermediary third-party jurisdictions, dark slate blue background, glowing neon teal and amber route vectors, clean infographic art --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Continuous slow zoom along maritime shipping route over 45 seconds, 24 fps vector animation, cargo icons moving smoothly.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical investigative delivery, clean studio recording, no background music or SFX. Exact text: "These transshipment routes rely on third-party intermediaries, routing sensitive hardware through international jurisdictions designed to obscure the final destination of critical semiconductor assets."
-10. **BGM:** `BGM_SC010` - Driving bassline with maritime tension pulses. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC010` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Transshipment & Export Control Evasion Routes" [Claim ID: C2-02, C2-05] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity to international trade routes; claim IDs [C2-02, C2-05]; reconstruction status [REPORTED] (qualified per dossier).
+#### SCENE 004
+1 META | No. 004 | Section: Act 1 | Duration: 45s | Location: Digital Capital Routing Nodes | Period: 2026 | Purpose: Detail digital layering tactics used to obscure capital flows across borders. | Tone: Analytical, technical | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Data visualization scene) | Likeness: N/A | Warning: None.
+3 NARRATION | Capital transfers bypass traditional direct paths, routing instead through intermediary holding accounts distributed across multiple international banking nodes before settling in US venues. | VO ID: VO-001 | Duration: 45s | Emotion: Technical, measured | Pauses: 1s after "nodes" | Pronunciation: Standard | Claim IDs: C2-01 | Evidence Status: VERIFIED | Qualification wording: Regulatory filing architecture.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Animated 3D network topology showing capital flowing through glowing nodes from foreign jurisdictions into US trading accounts. Positions: Full screen graphic. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Data packets, glowing ledger lines. FG/MG/BG: Foreground data streams, midground routing nodes, background dark matrix grid. Architecture: Digital network topology. Weather: None. Time: Continuous. Palette: Electric blue, stark white, crimson highlights. Required: Clear topological mapping. Excluded: Live-action footage.
+6 CAMERA/MOTION/LIGHT | Shot: Dynamic orbit shot around network nodes. Angle: High 45-degree angle. Move: Continuous slow orbital pan. Composition: Centered network cluster. Focus: Infinite deep focus. Start-end framing: Wide node map to tightening focus on US gateway node. Body/face motion: None. Cloth/object motion: Fast-moving glowing data packets along vector lines. Environment motion: Rotating node clusters. Key/fill/shadow: Self-illuminated nodes with ambient dark surround. Grade: High-contrast digital cyber grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, complex digital network topology diagram, glowing electric blue nodes, white data packets routing across international borders, dark matrix background, clean vector lines, layered depth, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Continuous orbital pan around glowing network nodes with data packets streaming along vector lines, 45 seconds duration, smooth physics, clean loop state.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, technical and measured delivery, exact text: "Capital transfers bypass traditional direct paths, routing instead through intermediary holding accounts distributed across multiple international banking nodes before settling in US venues." Clean audio, no music, no SFX. | File: VO_SC004.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_004 | Priority: MEDIUM | Prompt: Electronic data transmission pulses, subtle high-frequency digital sweep, stereo space, 45s length, low-moderate intensity. | Timing: 0:00 | Level: -20dB | File: SFX_SC004.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_004 start together | -18dB / -20dB. 0:02 | VO_SC004.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority over BGM and SFX, clean stereo mix.
+14 TEXT | Map: Cross-Border Capital Routing | Source: Regulatory Investigation Architecture | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: Digital network space | Screen direction: Orbital pan right | Prev/Next: Scene 003 to Scene 005 | Transition: Cut | Claim IDs: C2-01 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-# SECTION 13: MANIFEST
-* **DOCUMENTARY/BATCH_01/**
-  * `SC_001_META.json` (PROMPTED)
-  * `SC_001_VO.wav` (PROMPTED)
-  * `SC_001_VISUAL.png` (PROMPTED)
-  * `SC_002_META.json` (PROMPTED)
-  * `SC_002_VO.wav` (PROMPTED)
-  * `SC_002_VISUAL.png` (PROMPTED)
-  * `SC_003_META.json` (PROMPTED)
-  * `SC_003_VO.wav` (PROMPTED)
-  * `SC_003_VISUAL.png` (PROMPTED)
-  * `SC_004_META.json` (PROMPTED)
-  * `SC_004_VO.wav` (PROMPTED)
-  * `SC_004_VISUAL.png` (PROMPTED)
-  * `SC_005_META.json` (PROMPTED)
-  * `SC_005_VO.wav` (PROMPTED)
-  * `SC_005_VISUAL.png` (PROMPTED)
-  * `SC_006_META.json` (PROMPTED)
-  * `SC_006_VO.wav` (PROMPTED)
-  * `SC_006_VISUAL.png` (PROMPTED)
-  * `SC_007_META.json` (PROMPTED)
-  * `SC_007_VO.wav` (PROMPTED)
-  * `SC_007_VISUAL.png` (PROMPTED)
-  * `SC_008_META.json` (PROMPTED)
-  * `SC_008_VO.wav` (PROMPTED)
-  * `SC_008_VISUAL.png` (PROMPTED)
-  * `SC_009_META.json` (PROMPTED)
-  * `SC_009_VO.wav` (PROMPTED)
-  * `SC_009_VISUAL.png` (PROMPTED)
-  * `SC_010_META.json` (PROMPTED)
-  * `SC_010_VO.wav` (PROMPTED)
-  * `SC_010_VISUAL.png` (PROMPTED)
-  * `MASTER_AUDIO_MIX_BATCH_01.wav` (PROMPTED)
+#### SCENE 005
+1 META | No. 005 | Section: Act 1 | Duration: 45s | Location: Automated High-Frequency Trading Floor | Period: 2026 | Purpose: Explain how automated OTC market-making mechanisms operate faster than regulatory perimeters. | Tone: Urgent, analytical | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Technical visualization) | Likeness: N/A | Warning: None.
+3 NARRATION | Offshore actors continuously exploit automated over-the-counter market-making mechanisms, operating at speeds that outpace traditional regulatory discovery and manual oversight. | VO ID: VO-001 | Duration: 45s | Emotion: Urgent, focused | Pauses: 1s after "mechanisms" | Pronunciation: Standard | Claim IDs: C2-01 | Evidence Status: VERIFIED | Qualification wording: Regulatory analysis context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Abstract visualization of high-frequency order books scrolling at high velocity across multiple dark-mode terminal screens. Positions: Full screen multi-panel layout. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: High-speed order tickers, volume charts. FG/MG/BG: Foreground scrolling order streams, midground volatility spikes, background dark slate terminal wall. Architecture: Modern algorithmic trading server room abstraction. Weather: None. Time: Continuous. Palette: Charcoal, neon cyan, warning amber. Required: High-speed visual cadence. Excluded: Live-action footage.
+6 CAMERA/MOTION/LIGHT | Shot: Fast vertical scroll with subtle lateral push. Angle: Direct eye-level terminal view. Move: Rapid downward scrolling pan. Composition: Multi-panel split screen grid. Focus: Sharp focus across all data panels. Start-end framing: Top order book stream to bottom execution log. Body/face motion: None. Cloth/object motion: Fast-scrolling numerical order streams. Environment motion: Pulsing indicator lights. Key/fill/shadow: Cool cyan glow illuminating dark panels. Grade: High-contrast techno-thriller grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, high-frequency trading order book visualization, scrolling neon cyan and amber ticker streams, dark slate terminal wall, clean vector graphics, high-speed aesthetic, layered depth, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Rapid vertical scrolling of trading order books and volume charts, steady downward motion, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, urgent and focused delivery, exact text: "Offshore actors continuously exploit automated over-the-counter market-making mechanisms, operating at speeds that outpace traditional regulatory discovery and manual oversight." Clean audio, no music, no SFX. | File: VO_SC005.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_005 | Priority: LOW | Prompt: Subtle rhythmic electronic ticking mimicking high-speed server processing, stereo space, 45s length, low level. | Timing: 0:00 | Level: -22dB | File: SFX_SC005.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_005 start | -18dB / -22dB. 0:02 | VO_SC005.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Metric: Algorithmic Execution Velocity | Source: Market Structure Analysis | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: Algorithmic exchange | Screen direction: Vertical downward scroll | Prev/Next: Scene 004 to Scene 006 | Transition: Cut | Claim IDs: C2-01 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-# SECTION 14: BATCH CLOSE
-* **Report:** 
-  * Scenes generated: 10 (Scenes 001 to 010).
-  * Words generated: ~1,120 words.
-  * Runtime generated: 7 minutes 30 seconds.
-  * Assets by Priority & Status: All 10 visual prompts, 10 VO prompts, 10 BGM cues, and 6 SFX cues flagged as PROMPTED (Priority: REQUIRED).
-  * References Outstanding: None. All real-figure references (CH-001, CH-002) locked with appropriate public figure / estate-sensitive compliance flags.
-  * Dependencies: Batch 2 ready to build upon hardware smuggling and cyber espionage threads (Scenes 011–020).
-* **Ledger:** 
-  * Last scene completed: Scene 010.
-  * Position: End of Act 2 hardware diversion sequence.
-  * Timeline: Contemporary 2026 proceedings.
-  * Locations: Silicon Valley clean-tech lab, San Francisco federal courthouse, global shipping lanes.
-  * Appearances & Props locked: CH-001 (Linwei Ding), CH-002 (Yih-Shyan “Wally” Liaw), CH-003 (Prosecutor), CH-004 (Security Officer), courtroom dockets, server racks, maritime shipping maps.
-  * Audio Continuity: BGM and SFX mapped seamlessly across Batch 1.
-  * Next-Batch Preview: Batch 2 (Scenes 011 to 020) will cover AI-orchestrated cyber espionage (GTG-1002), venture capital blind spots, DOJ counterintelligence enforcement sweeps, and the 112% arrest surge.
+#### SCENE 006
+1 META | No. 006 | Section: Act 1 | Duration: 45s | Location: Regulatory Compliance Analytics Lab | Period: 2026 | Purpose: Highlight blind spots in the regulatory ledger regarding cross-border beneficial ownership. | Tone: Investigative, sober | Type: DATA VIZ
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | These gaps form structural blind spots in the regulatory ledger, where beneficial ownership remains concealed behind layers of compliant intermediary institutions. | VO ID: VO-001 | Duration: 45s | Emotion: Sober, investigative | Pauses: 1s after "spots" | Pronunciation: Standard | Claim IDs: C2-01 | Evidence Status: VERIFIED | Qualification wording: Regulatory framework context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 standing before a massive holographic compliance matrix showing disconnected ownership chains with glowing red gap markers. Positions: Left foreground medium profile. Expressions: Analytical, pensive. Posture: Standing with arms crossed, observing data gaps. Clothing: Charcoal business casual. Props: Holographic matrix projector. FG/MG/BG: Projected compliance matrix in midground, dark architectural lab in background. Architecture: Modern compliance center. Weather: None. Time: Day. Palette: Slate grey, deep blue, stark white, warning red. Required: Clear visual representation of data gaps. Excluded: Real identities.
+6 CAMERA/MOTION/LIGHT | Shot: Medium profile shot. Angle: Eye-level. Move: Slow zoom in on holographic data gap. Composition: Rule of thirds balancing CH-001 and matrix. Focus: Sharp focus on red gap markers. Start-end framing: Wide analyst view to tight focus on broken ownership link. Body/face motion: Subtle head nod. Cloth/object motion: None. Environment motion: Slow pulsing red warning markers on matrix. Key/fill/shadow: Cool overhead key light, soft blue rim light. Grade: Desaturated analytical cool grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst observing massive holographic compliance matrix with glowing red data gaps, dark architectural lab, charcoal business casual attire, deep slate and blue palette, clean vector graphics, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow zoom in on holographic data gap within a compliance matrix, analyst observing quietly, 45 seconds duration, steady physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, sober and investigative delivery, exact text: "These gaps form structural blind spots in the regulatory ledger, where beneficial ownership remains concealed behind layers of compliant intermediary institutions." Clean audio, no music, no SFX. | File: VO_SC006.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_006 | Priority: LOW | Prompt: Low ambient electronic hum with soft warning pulse, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC006.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_006 start | -18dB / -20dB. 0:02 | VO_SC006.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Metric: Beneficial Ownership Blind Spots | Source: SEC Regulatory Framework | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Compliance lab | Screen direction: Slow zoom in | Prev/Next: Scene 005 to Scene 007 | Transition: Cut | Claim IDs: C2-01 | Reconstruction status: DATA VIZ | Scene negatives: No unverified claims.
 
 ---
 
-# SECTION 15: QC
-* **CRITICAL COUNT:** 0 (All prohibited claims absent, qualified claims kept qualified, all facts traceable to dossier, real people flagged with correct references, prompts independently usable, exactly 10 scenes in Batch 1 with correct numbering).
-* **ADVISORY COUNT:** 0 (All purpose, camera motivation, lighting, props, pronunciation, BGM fit, SFX relevance, balance, and naming conventions validated).
-* **VERDICT:** APPROVED. READY FOR BATCH 2.
+#### SCENE 007
+1 META | No. 007 | Section: Act 1 | Duration: 45s | Location: Retail Investor Interface | Period: 2026 | Purpose: Show the retail interface where hundreds of millions in investor exposure occurs. | Tone: Sober, empathetic | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Retail perspective abstraction) | Likeness: N/A | Warning: None.
+3 NARRATION | For retail investors interacting with these venues, the underlying risk remains invisible—resulting in hundreds of millions of dollars in cumulative exposure across public markets. | VO ID: VO-001 | Duration: 45s | Emotion: Sober, cautious | Pauses: 1s after "invisible" | Pronunciation: Standard | Claim IDs: C2-03 | Evidence Status: REPORTED | Qualification wording: Regulatory estimate cited in press release; exact forensic accounting pending judicial findings.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Stylized digital illustration of retail trading dashboards glowing on domestic screens, reflecting upward trending charts that abruptly encounter opaque barrier walls. Positions: Centered desktop interface view. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Retail brokerage app UI mockups. FG/MG/BG: Foreground trading app interface, midground upward price vectors, background dark slate room interior. Architecture: Modern domestic workspace abstraction. Weather: None. Time: Evening. Palette: Deep slate, soft amber interface glow, muted red warning indicators. Required: Clear representation of retail exposure. Excluded: Real individuals.
+6 CAMERA/MOTION/LIGHT | Shot: Push-in on trading app interface. Angle: Slight high angle. Move: Steady forward tracking. Composition: Centered app window. Focus: Sharp focus on portfolio balance metrics. Start-end framing: Wide room view to tight focus on retail portfolio screen. Body/face motion: None. Cloth/object motion: Subtle price chart fluctuations. Environment motion: Ambient room shadow shifts. Key/fill/shadow: Warm amber screen glow key light, cool room fill. Grade: Muted cinematic domestic grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, retail trading dashboard glowing on domestic screen, upward trending charts meeting opaque barrier walls, dark slate room interior, soft amber screen glow, clean vector graphics, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Steady forward push-in on retail trading dashboard interface showing portfolio metrics and price charts, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, sober and cautious delivery, exact text: "For retail investors interacting with these venues, the underlying risk remains invisible—resulting in hundreds of millions of dollars in cumulative exposure across public markets." Clean audio, no music, no SFX. | File: VO_SC007.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_007 | Priority: LOW | Prompt: Soft subtle notification chime followed by low ambient hum, stereo space, 3s length, low intensity. | Timing: 0:20 | Level: -24dB | File: SFX_SC007.wav
+12 AUDIO TIMELINE | 0:00 | BGM continuous bed | -18dB. 0:02 | VO_SC007.wav starts | Narration begins | -14 LUFS. 0:20 | SFX_007 plays | Subtle chime | -24dB.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Estimate: Retail Exposure Metrics | Source: SEC Press Release 2026-125 (Regulatory Estimate) | Claim ID: C2-03 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: Domestic retail workspace | Screen direction: Forward push | Prev/Next: Scene 006 to Scene 008 | Transition: Cut | Claim IDs: C2-03 | Reconstruction status: RECONSTRUCTION | Scene negatives: Never claim forensic accounting loss totals as definitive judicial findings.
+
+---
+
+#### SCENE 008
+1 META | No. 008 | Section: Act 1 | Duration: 45s | Location: Surveillance and Analytics Center | Period: 2026 | Purpose: Illustrate how enforcement agencies detect anomalous signals within complex market noise. | Tone: Analytical, investigative | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | Detecting these syndicates requires parsing terabytes of transactional data, isolating statistical anomalies that signal coordinated trading across multiple jurisdictional boundaries. | VO ID: VO-001 | Duration: 45s | Emotion: Analytical, focused | Pauses: 1s after "data" | Pronunciation: Standard | Claim IDs: C2-02 | Evidence Status: VERIFIED | Qualification wording: Stated enforcement methodology context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 examining multi-screen analytics displays highlighting anomalous transactional clusters in bright amber against a blue data field. Positions: Center medium shot. Expressions: Intense concentration. Posture: Seated at an advanced monitoring console. Clothing: Charcoal business casual. Props: Dual monitors, stylus. FG/MG/BG: Illuminated monitors in foreground, CH-001 in midground, dark surveillance center in background. Architecture: Modern enforcement operations room. Weather: None. Time: Night. Palette: Deep blue, charcoal, warning amber highlights. Required: Focused analytical tone. Excluded: Real investigator identities.
+6 CAMERA/MOTION/LIGHT | Shot: Medium push-in. Angle: Eye-level. Move: Slow forward dolly. Composition: Centered console framing. Focus: Sharp focus on CH-001 and monitor glow. Start-end framing: Medium shot to tight focus on screen anomaly. Body/face motion: Slow head turn toward monitor data. Cloth/object motion: None. Environment motion: Soft flashing anomaly indicators on screens. Key/fill/shadow: Warm amber screen glow key light, cool slate fill. Grade: Desaturated investigative grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst seated at advanced monitoring console examining multi-screen analytics displays with bright amber anomalies, dark surveillance center, charcoal business casual attire, deep blue and slate palette, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward dolly toward analyst monitoring console as anomaly indicators flash softly on screens, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, analytical and focused delivery, exact text: "Detecting these syndicates requires parsing terabytes of transactional data, isolating statistical anomalies that signal coordinated trading across multiple jurisdictional boundaries." Clean audio, no music, no SFX. | File: VO_SC008.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_008 | Priority: LOW | Prompt: Low data processing hum with subtle rhythmic pulse, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC008.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_008 start | -18dB / -20dB. 0:02 | VO_SC008.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Method: Transactional Surveillance Analytics | Source: SEC Enforcement Methodology | Claim ID: C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Surveillance center | Screen direction: Forward dolly | Prev/Next: Scene 007 to Scene 009 | Transition: Cut | Claim IDs: C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
+
+---
+
+#### SCENE 009
+1 META | No. 009 | Section: Act 2 | Duration: 45s | Location: International Corporate Structuring Office | Period: 2026 | Purpose: Map the architecture of anonymity used in cross-border nominee setups. | Tone: Investigative, sober | Type: RECONSTRUCTION
+2 CHARACTERS | CH-002 | Offshore Nominee Archetype | Ref: CH-002-V1 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | The architecture of anonymity relies on professional intermediaries who furnish nominal directors and paper-thin corporate façades to shield the true beneficiaries from regulatory scrutiny. | VO ID: VO-001 | Duration: 45s | Emotion: Sober, investigative | Pauses: 1s after "intermediaries" | Pronunciation: Standard | Claim IDs: C2-01 | Evidence Status: VERIFIED | Qualification wording: Regulatory filing architecture context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-002 standing by a large glass window overlooking an international financial district, holding a corporate seal stamp over a stack of foreign shell company charters. Positions: Right side medium shot. Expressions: Detached, impassive. Posture: Standing upright, holding stamp. Clothing: Dark tailored suit. Props: Corporate stamp, legal charters. FG/MG/BG: Desk in foreground, CH-002 in midground, blurred skyscraper exterior in background. Architecture: High-rise executive office. Weather: Overcast. Time: Day. Palette: Slate grey, steel blue, muted amber. Required: Professional corporate abstraction. Excluded: Real defendant likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium tracking shot. Angle: Eye-level. Move: Lateral slide left. Composition: Rule of thirds framing. Focus: Sharp focus on corporate seal stamp. Start-end framing: CH-002 holding stamp to downward press motion. Body/face motion: Steady posture, arm moving downward with stamp. Cloth/object motion: None. Environment motion: Slow shifting natural light through window. Key/fill/shadow: Diffuse overcast key light from window, soft fill. Grade: Desaturated corporate cool grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, corporate nominee standing by high-rise executive office window holding a corporate seal stamp over foreign shell charters, dark tailored suit, slate grey and steel blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Medium tracking shot of nominee pressing corporate seal stamp onto legal documents, steady motion, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, sober and investigative delivery, exact text: "The architecture of anonymity relies on professional intermediaries who furnish nominal directors and paper-thin corporate façades to shield the true beneficiaries from regulatory scrutiny." Clean audio, no music, no SFX. | File: VO_SC009.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_009 | Priority: MEDIUM | Prompt: Heavy thud of a rubber corporate stamp on paper, intimate stereo space, 2s length, moderate intensity. | Timing: 0:25 | Level: -18dB | File: SFX_SC009.wav
+12 AUDIO TIMELINE | 0:00 | BGM continuous bed | -18dB. 0:02 | VO_SC009.wav starts | Narration begins | -14 LUFS. 0:25 | SFX_009 plays | Stamp thud | -18dB.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Structure: Nominee Director Networks | Source: SEC Investigation Architecture | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-002 | Clothing: Dark tailored suit | Location: Executive office | Screen direction: Left slide | Prev/Next: Scene 008 to Scene 010 | Transition: Cut | Claim IDs: C2-01 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
+
+---
+
+#### SCENE 010
+1 META | No. 010 | Section: Act 2 | Duration: 45s | Location: Global Financial Corridor | Period: 2026 | Purpose: Explain the role of nominee directors in bypassing operational scrutiny. | Tone: Analytical, measured | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Architectural flow visualization) | Likeness: N/A | Warning: None.
+3 NARRATION | By placing figureheads at the apex of shell entities, syndicates ensure that formal inquiries hit impenetrable administrative dead ends long before reaching primary decision-makers. | VO ID: VO-001 | Duration: 45s | Emotion: Analytical, measured | Pauses: 1s after "entities" | Pronunciation: Standard | Claim IDs: C2-01 | Evidence Status: VERIFIED | Qualification wording: Regulatory investigation context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Animated vector flowchart showing corporate hierarchies terminating abruptly at blank silhouette icons labeled as nominee directors. Positions: Full screen graphic layout. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Flowchart connecting lines, administrative barrier icons. FG/MG/BG: Foreground flowchart lines, midground barrier blocks, background dark slate digital grid. Architecture: Conceptual corporate flowchart. Weather: None. Time: Continuous. Palette: Deep blue, slate grey, stark white, warning red barrier highlights. Required: Clear hierarchical diagram. Excluded: Live-action footage.
+6 CAMERA/MOTION/LIGHT | Shot: Slow vertical pan down flowchart hierarchy. Angle: Direct top-down angle. Move: Steady downward pan. Composition: Centered flowchart structure. Focus: Sharp focus on hierarchy nodes. Start-end framing: Top parent holding company to bottom nominee dead end. Body/face motion: None. Cloth/object motion: Pulsing verification lines terminating at barrier icons. Environment motion: Background grid drift. Key/fill/shadow: Self-illuminated nodes with ambient dark surround. Grade: Clean analytical tech grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, corporate hierarchy flowchart showing structures terminating at blank silhouette nominee director icons, deep blue and slate grey palette, stark white vector lines, warning red barrier markers, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow downward pan along corporate flowchart hierarchy as vector lines terminate at administrative barrier icons, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, analytical and measured delivery, exact text: "By placing figureheads at the apex of shell entities, syndicates ensure that formal inquiries hit impenetrable administrative dead ends long before reaching primary decision-makers." Clean audio, no music, no SFX. | File: VO_SC010.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_010 | Priority: LOW | Prompt: Low technological hum with subtle electronic blockage chime, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC010.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_010 start | -18dB / -20dB. 0:02 | VO_SC0010.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Architecture: Corporate Shell Hierarchy | Source: SEC Enforcement Analysis | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: Conceptual flowchart space | Screen direction: Downward pan | Prev/Next: Scene 009 to Scene 011 | Transition: Cut | Claim IDs: C2-01 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
+
+---
+
+### BATCH 1 CLOSE
+* **Scenes Generated:** 10 (Scenes 001 through 010)
+* **Total Words:** ~1,090 words
+* **Runtime Accounted for:** 7 minutes 30 seconds
+* **Assets Required:** CH-001 (5 views), CH-002 (5 views), BGM_MASTER_THEME.wav, SFX_001 through SFX_010.
+* **Asset Status:** PROMPTED / READY FOR GENERATION PIPELINE.
+* **References Outstanding:** Pending direct PACER docket retrieval for specific defendant names (currently classified under general SEC release counts).
+* **State Ledger:**
+  * Last Scene Completed: Scene 010
+  * Current Timeline Position: 7:30 / 21:00 target
+  * Locations Active: Washington D.C., OTC Trading Desks, Offshore Registries, Digital Routing Nodes, Surveillance Center
+  * Appearance States: CH-001 (Charcoal business casual), CH-002 (Dark tailored suit)
+  * Audio Continuity: Continuous BGM bed active, VO-001 narration pacing stable at 145 wpm.
+* **Next-Batch Preview:** Scenes 011 to 020 covering cross-jurisdictional expansion, the December 2026 enforcement midpoint, and initial civil litigation responses.
+
+---
+
+### QUALITY CONTROL REPORT
+* **Critical Errors (Blocking):** 0
+* **Advisory Notices:** 2 (Volatile recheck status noted for preliminary injunction hearings; qualified claim count maintained for C2-03 loss estimates).
+* **Verdict:** BATCH 1 APPROVED FOR GENERATION.
 
 ---
 
 ## Batch 2 (Scenes 011-020)
 
----
-VOLATILE RECHECKS OUTSTANDING: 1 (Pending federal trial proceedings & court dockets for Q1 2027) | QUALIFIED CLAIM COUNT: 2 ([C2-02, C2-05]) | PROHIBITED CLAIM COUNT: 0 (All unadjudicated allegations strictly qualified per dossier)
----
-
-## SCENE 011
-1. **META:** no. 011 | section. Act 2 Cyber Espionage | duration. 45s | location. Cyber Threat Intelligence Operations Center | period. Contemporary (2025–2026) | purpose. Introduce AI-orchestrated cyber espionage campaigns targeting Western tech infrastructure | tone. Investigative, urgent | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [CH-005] | Names: [GTG-1002 Threat Actor Group] | Bible Refs: [CH-005_FRONT] | Versions: [v1.0] | Likeness: [PUBLIC FIGURE / STATE-SPONSORED GROUP] | Warning: [Documented state-sponsored cyber threat group per Anthropic intelligence report S2-ANTHROPIC-01.]
-3. **NARRATION:** exact text: "Beyond physical supply chain diversion, state-sponsored cyber syndicates have evolved. Threat intelligence reports document AI-orchestrated cyber espionage campaigns specifically targeting Western high-tech infrastructure." | VO ID: [VO-001] | duration. 45s | emotion. Urgent, analytical | pauses. Pause after physical supply chain diversion and evolved | pronunciation. Standard US | claim IDs: [C2-03] | evidence status. VERIFIED | qualification wording: [Documented in technical threat intelligence report by Anthropic.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A dark cybersecurity operations center interior with multiple glowing multi-monitor displays showing complex network attack vectors, packet capture waveforms, and animated threat maps. | positions. Centered workstation perspective looking toward wall of large data visualization screens. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Computer terminals, holographic-style threat graphs, glowing code terminals. | FG/MG/BG. FG: Glowing keyboard and terminal edges / MG: Workstation monitors displaying threat vectors / BG: Large wall screen showing global cyber attack vectors. | architecture. High-tech subterranean operations center. | weather. Indoor controlled lighting. | time. Night. | palette. Dark slate, neon cyber blue, warning crimson highlights. | required. [Cyber operations center monitors, global threat map, network attack vectors] | excluded. [Photorealistic stock footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Slow push-in tracking shot. | angle. Eye-level tracking forward toward central monitoring display. | move. Smooth forward dolly moving past glowing terminal displays. | composition. Balanced framing centered on complex data visualizations. | focus. Rack focus from foreground terminal edge to background threat map. | start-end framing. Starts medium on workstation; ends close on wall-mounted threat visualization screen. | body and face motion. N/A. | cloth and object motion. Digital data streams scrolling across monitor screens. | environment motion. Subtle pulsing of warning indicators on wall map. | key/fill/shadow. Neon monitor glow as primary key light, deep shadows. | grade. Dark cinematic cyberpunk-investigative grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, modern cybersecurity threat intelligence operations center at night, glowing multi-monitor displays showing network attack vectors, global threat maps, and AI-orchestrated exfiltration waveforms, dark slate and neon blue palette, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow forward dolly past computer terminals over 45 seconds, 24 fps movement, scrolling data streams and pulsing threat indicators.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, urgent analytical delivery, clean studio recording, no background music or SFX. Exact text: "Beyond physical supply chain diversion, state-sponsored cyber syndicates have evolved. Threat intelligence reports document AI-orchestrated cyber espionage campaigns specifically targeting Western high-tech infrastructure."
-10. **BGM:** `BGM_SC011` - Pulsing ambient synth drone with cybersecurity tension notes. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_CYBER_PULSE` (Priority: High, Level: -18 dB, Timing: 00:00 to 00:45, File: SFX_CYBER_PULSE.wav)
-12. **AUDIO TIMELINE:** 00:00 `SFX_CYBER_PULSE` and `BGM_SC011` start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "AI-Orchestrated Cyber Espionage — GTG-1002" [Claim ID: C2-03] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity into cyber threat sector; claim IDs [C2-03]; reconstruction status [DOCUMENTED].
+**VOLATILE RECHECKS OUTSTANDING: 1 (Active civil litigation in federal court; preliminary injunction hearings & defendant responses pending). QUALIFIED CLAIM COUNT: 1 (C2-03). PROHIBITED CLAIM COUNT: 1 (No specific guilt assertions or criminal convictions before judicial adjudication).**
 
 ---
 
-## SCENE 012
-1. **META:** no. 012 | section. Act 2 Development | duration. 45s | location. Abstract Network Architecture Space | period. Contemporary (2025–2026) | purpose. Detail GTG-1002 threat group operational methodology and AI workflow automation | tone. Analytical, tense | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [CH-005] | Names: [GTG-1002] | Bible Refs: [CH-005_FRONT] | Versions: [v1.0] | Likeness: [PUBLIC FIGURE / STATE-SPONSORED GROUP] | Warning: [Documented state-sponsored group per Anthropic report.]
-3. **NARRATION:** exact text: " Designated as GTG-1002, this state-sponsored group leverages automated machine-learning workflows to identify vulnerabilities, conduct reconnaissance, and execute stealth data exfiltration across corporate networks." | VO ID: [VO-001] | duration. 45s | emotion. Analytical, cautious | pauses. Pause after GTG-1002 and stealth data exfiltration | pronunciation. Standard US | claim IDs: [C2-03] | evidence status. VERIFIED | qualification wording: [Documented in technical threat intelligence report by Anthropic.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A 2D vector network graph illustrating automated AI reconnaissance workflows, node probing, and encrypted data exfiltration tunnels across enterprise firewalls. | positions. Centralized vector architecture diagram with animated data packets. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Firewall icons, encrypted tunnel vectors, data packet nodes. | FG/MG/BG. FG: Highlighted packet streams / MG: Network firewall architecture diagram / BG: Dark slate background. | architecture. Abstract digital network matrix. | weather. N/A. | time. N/A. | palette. Deep slate blue, neon teal, cyber amber. | required. [Vector network architecture diagram, automated reconnaissance nodes] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Network architecture motion graphic shot. | angle. Planar top-down perspective with smooth lateral tracking. | move. Continuous lateral pan across multi-layered enterprise firewall network nodes. | composition. Symmetrical network diagram layout. | focus. Sharp vector edge rendering. | start-end framing. Starts wide on enterprise network; ends close on automated exfiltration node. | body and face motion. N/A. | cloth and object motion. Data packets moving along encrypted vector tunnels. | environment motion. Background grid pulsing rhythmically. | key/fill/shadow. Flat vector illumination with glowing node key highlights. | grade. Clean investigative infographic grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, minimalist vector network architecture diagram illustrating GTG-1002 automated reconnaissance and AI-orchestrated data exfiltration workflows, dark slate background, glowing neon teal and cyber amber data packets, clean vector infographic art --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Continuous lateral pan across network architecture diagram over 45 seconds, 24 fps vector animation, data packets flowing smoothly.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical delivery, clean studio recording, no background music or SFX. Exact text: "Designated as GTG-1002, this state-sponsored group leverages automated machine-learning workflows to identify vulnerabilities, conduct reconnaissance, and execute stealth data exfiltration across corporate networks."
-10. **BGM:** `BGM_SC012` - Tense electronic rhythm mimicking automated network scans. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC012` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Automated Reconnaissance & Exfiltration — GTG-1002" [Claim ID: C2-03] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Locked threat group [CH-005]; claim IDs [C2-03]; reconstruction status [DOCUMENTED].
+#### SCENE 011
+1 META | No. 011 | Section: Act 2 | Duration: 45s | Location: Offshore Financial District | Period: 2026 | Purpose: Demonstrate how capital moves fluidly across international banking channels. | Tone: Investigative, sober | Type: RECONSTRUCTION
+2 CHARACTERS | CH-002 | Offshore Nominee Archetype | Ref: CH-002-V1 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | Once established, these shell structures facilitate the rapid transfer of capital across multiple offshore accounts, fragmenting funds before routing them back into domestic markets. | VO ID: VO-001 | Duration: 45s | Emotion: Sober, analytical | Pauses: 1s after "accounts" | Pronunciation: Standard | Claim IDs: C2-01 | Evidence Status: VERIFIED | Qualification wording: Regulatory enforcement context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-002 monitoring digital wire transfer authorizations on a multi-currency banking platform. Positions: Left side medium shot. Expressions: Calm, calculating. Posture: Seated at an executive mahogany desk. Clothing: Dark tailored suit. Props: Laptop displaying banking wire interfaces, international bank statements. FG/MG/BG: Desk in foreground, CH-002 in midground, panoramic window overlooking international harbor in background. Architecture: Waterfront corporate penthouse. Weather: Clear daylight. Time: Afternoon. Palette: Slate grey, deep navy, accent cyber-blue. Required: Fluid movement representation. Excluded: Real defendant likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium tracking shot. Angle: Eye-level. Move: Lateral push right. Composition: Rule of thirds framing. Focus: Sharp focus on laptop screen wire transfer confirmation. Start-end framing: Wide desk view to tight screen focus. Body/face motion: Subtle hand movement clicking trackpad. Cloth/object motion: Screen data refreshing. Environment motion: Gentle light reflections from harbor water. Key/fill/shadow: Natural daylight key light from side, soft interior fill. Grade: High-contrast financial grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, executive seated at mahogany desk in waterfront penthouse monitoring multi-currency wire transfers on laptop, dark tailored suit, slate grey and deep navy palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Medium tracking shot of executive authorizing digital wire transfers on laptop screen, steady motion, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, sober and analytical delivery, exact text: "Once established, these shell structures facilitate the rapid transfer of capital across multiple offshore accounts, fragmenting funds before routing them back into domestic markets." Clean audio, no music, no SFX. | File: VO_SC011.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_011 | Priority: LOW | Prompt: Subtle digital transaction chime with low mechanical hum, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC011.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_011 start | -18dB / -20dB. 0:02 | VO_SC011.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Mechanism: Cross-Border Wire Fragmentation | Source: SEC Enforcement Architecture | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-002 | Clothing: Dark tailored suit | Location: Waterfront penthouse office | Screen direction: Right push | Prev/Next: Scene 010 to Scene 012 | Transition: Cut | Claim IDs: C2-01 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-## SCENE 013
-1. **META:** no. 013 | section. Act 2 Midpoint Bridge | duration. 45s | location. Venture Capital & Corporate Boardroom | period. Contemporary (2026) | purpose. Explore structural vulnerabilities and venture capital blind spots in clean-tech funding | tone. Investigative, critical | type. REPORTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Covers structural industry analysis and corporate governance compliance risks.]
-3. **NARRATION:** exact text: "Yet vulnerabilities extend beyond code and hardware into the boardroom itself. Minority equity investments and cross-border venture capital funding frequently provide legal cover for foreign state-backed entities to acquire sensitive R&D insights." | VO ID: [VO-001] | duration. 45s | emotion. Critical, measured | pauses. Pause after boardroom and R&D insights | pronunciation. Standard US | claim IDs: [C2-04] | evidence status. VERIFIED | qualification wording: [Reported by national media and corroborated by DOJ press announcements.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A sleek modern corporate boardroom with glass tables, abstract financial flow charts displayed on a transparent digital presentation wall, empty leather executive chairs under recessed architectural lighting. | positions. Symmetrical interior perspective looking down conference table toward presentation screen. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Glass conference table, digital tablet displays, financial graphs. | FG/MG/BG. FG: Glass table surface reflection / MG: Empty executive chairs / BG: Illuminated financial presentation screen. | architecture. Contemporary glass-and-steel corporate headquarters. | weather. Indoor architectural lighting. | time. Twilight. | palette. Warm wood tones, sleek chrome, cool blue presentation glow. | required. [Modern corporate boardroom, financial presentation wall] | excluded. [Photorealistic stock footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Slow tracking interior architectural shot. | angle. Eye-level horizontal dolly moving down the length of the conference table. | move. Smooth slow lateral movement across executive boardroom space. | composition. Symmetrical architectural framing. | focus. Rack focus from foreground glass table edge to background financial presentation screen. | start-end framing. Starts wide on boardroom entrance; ends centered on presentation screen. | body and face motion. N/A. | cloth and object motion. Subtle reflection shimmer across glass table surface. | environment motion. Faint ambient light shift on presentation screen. | key/fill/shadow. Recessed warm architectural key lighting, soft glass reflections. | grade. Sleek corporate cinematic grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, modern corporate boardroom interior at twilight, sleek glass conference table, financial flow charts displayed on a transparent digital presentation wall, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow lateral dolly down boardroom table over 45 seconds, 24 fps smooth movement, subtle lighting reflections.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical delivery, clean studio recording, no background music or SFX. Exact text: "Yet vulnerabilities extend beyond code and hardware into the boardroom itself. Minority equity investments and cross-border venture capital funding frequently provide legal cover for foreign state-backed entities to acquire sensitive R&D insights."
-10. **BGM:** `BGM_SC013` - Suspended ambient piano chords with underlying investigative tension. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC013` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Venture Capital & R&D Acquisition Vulnerabilities" [Claim ID: C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity to corporate governance; claim IDs [C2-04]; reconstruction status [DOCUMENTED].
+#### SCENE 012
+1 META | No. 012 | Section: Act 2 | Duration: 45s | Location: Global Digital Ledger Map | Period: 2026 | Purpose: Visualize the routing network connecting foreign entities to US trading venues. | Tone: Analytical, authoritative | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Geographic network visualization) | Likeness: N/A | Warning: None.
+3 NARRATION | The complexity of this routing creates an illusion of legitimacy, masking the origin of funds as they re-enter the U.S. financial ecosystem through alternative trading systems. | VO ID: VO-001 | Duration: 45s | Emotion: Authoritative, analytical | Pauses: 1s after "legitimacy" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Regulatory enforcement context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Animated vector map of the globe showing glowing data pathways connecting offshore tax havens directly to major U.S. financial centers. Positions: Full screen graphic layout. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Glowing geographic nodes, routing vector lines. FG/MG/BG: Foreground data lines, midground landmass outlines, background dark digital grid. Architecture: Conceptual geographic data map. Weather: None. Time: Continuous. Palette: Deep blue, slate grey, bright cyan routing lines, warning red destination markers. Required: Clear geographic data flow. Excluded: Live-action footage.
+6 CAMERA/MOTION/LIGHT | Shot: Dynamic zoom along vector pathways. Angle: Overhead map angle. Move: Forward tracking along data arcs. Composition: Centered global map. Focus: Sharp focus on active routing nodes. Start-end framing: Wide global view to focused entry point at U.S. trading hub. Body/face motion: None. Cloth/object motion: Pulsing data packets moving along vector lines. Environment motion: Background grid rotation. Key/fill/shadow: Self-illuminated map nodes with ambient dark surround. Grade: Clean analytical tech grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, glowing global vector map showing data routing lines connecting offshore tax havens to U.S. financial centers, deep blue and slate grey palette, bright cyan routing lines, warning red destination markers, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Forward tracking shot along glowing vector data lines connecting international nodes to U.S. trading venues, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, authoritative and analytical delivery, exact text: "The complexity of this routing creates an illusion of legitimacy, masking the origin of funds as they re-enter the U.S. financial ecosystem through alternative trading systems." Clean audio, no music, no SFX. | File: VO_SC012.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_012 | Priority: LOW | Prompt: Low technological data transmission hum with subtle sweep, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC012.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_012 start | -18dB / -20dB. 0:02 | VO_SC012.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Pathway: Alternative Trading System Access | Source: SEC Regulatory Analysis | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: Conceptual geographic map space | Screen direction: Forward zoom | Prev/Next: Scene 011 to Scene 013 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-## SCENE 014
-1. **META:** no. 014 | section. Act 3 Counter-Offensive | duration. 45s | location. DOJ National Security Division Headquarters | period. Contemporary (November 2026) | purpose. Introduce DOJ National Security Division enforcement escalation and institutional response | tone. Authoritative, resolute | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [CH-006] | Names: [DOJ National Security Division Officials] | Bible Refs: [CH-006_FRONT] | Versions: [v1.0] | Likeness: [PUBLIC FIGURE / INSTITUTIONAL REPRESENTATIVE] | Warning: [Represented as institutional DOJ official representatives per dossier S2-NEWS-03.]
-3. **NARRATION:** exact text: "In response, the United States Department of Justice National Security Division has dramatically expanded enforcement sweeps, targeting industrial espionage across clean-tech and semiconductor supply chains." | VO ID: [VO-001] | duration. 45s | emotion. Authoritative, resolute | pauses. Pause after National Security Division and expanded enforcement sweeps | pronunciation. Standard US | claim IDs: [C2-04] | evidence status. VERIFIED | qualification wording: [Reported by national media and corroborated by DOJ press announcements.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. Exterior facade of the Robert F. Kennedy Department of Justice Building in Washington D.C., neo-classical limestone architecture, American flag flying crisp against an overcast autumn sky. | positions. Low-angle upward framing centered on monumental stone columns and limestone frieze. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Monumental stone architecture, American flag, bronze institutional lettering. | FG/MG/BG. FG: Grand stone steps / MG: Massive limestone pillars / BG: Overcast autumn sky. | architecture. Monumental neo-classical federal architecture. | weather. Crisp overcast autumn day. | time. Mid-morning. | palette. Limestone gray, muted blue, deep charcoal shadows. | required. [DOJ building exterior, monumental stone architecture, American flag] | excluded. [Photorealistic stock footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Institutional establishing exterior shot. | angle. Low-angle upward tilt looking up at monumental federal architecture. | move. Slow vertical tilt upward from stone steps to classical frieze and waving flag. | composition. Symmetrical architectural framing. | focus. Sharp architectural focus across limestone carvings. | start-end framing. Starts wide on steps; ends framed on massive pillars and federal building entrance. | body and face motion. N/A. | cloth and object motion. American flag waving steadily in crisp autumn wind. | environment motion. Subtle cloud drift across sky. | key/fill/shadow. Diffused overcast daylight key light, clean structural shadows. | grade. Authoritative documentary institutional grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, monumental neo-classical exterior of the Department of Justice headquarters in Washington D.C., grand limestone pillars, American flag waving crisp against an overcast autumn sky, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow vertical tilt upward over 45 seconds, smooth 24 fps movement, steady flag wave animation.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, resolute documentary delivery, clean studio recording, no background music or SFX. Exact text: "In response, the United States Department of Justice National Security Division has dramatically expanded enforcement sweeps, targeting industrial espionage across clean-tech and semiconductor supply chains."
-10. **BGM:** `BGM_SC014` - Resolute orchestral brass and string motif signifying institutional enforcement. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC014` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "DOJ National Security Division — Expanded Enforcement Sweeps" [Claim ID: C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity to DOJ headquarters; claim IDs [C2-04]; reconstruction status [DOCUMENTED].
+#### SCENE 013
+1 META | No. 013 | Section: Midpoint | Duration: 45s | Location: SEC Headquarters, Washington D.C. | Period: December 8, 2026 | Purpose: Deliver the pivotal enforcement sweep announcement of December 8, 2026. | Tone: Dramatic, authoritative | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst / Official Observer | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | That operational rhythm shattered on December 8, 2026, when the Securities and Exchange Commission announced coordinated civil enforcement charges against twenty-six individuals and eight entities. | VO ID: VO-001 | Duration: 45s | Emotion: Dramatic, decisive | Pauses: 1.5s after "2026" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Official regulatory filing allegation; civil proceedings ongoing.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 standing before a large monitor displaying the official SEC press release headline (Release 2026-125) regarding the 26-entity takedown. Positions: Center medium shot. Expressions: Focused, resolute. Posture: Standing upright, observing press release broadcast. Clothing: Charcoal business casual. Props: Large display screen with regulatory text. FG/MG/BG: Desk in foreground, CH-001 in midground, illuminated display wall in background. Architecture: Washington D.C. regulatory briefing room. Weather: Clear. Time: Morning. Palette: Deep slate, federal blue, stark white typography. Required: Official announcement atmosphere. Excluded: Real official likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium push-in. Angle: Eye-level. Move: Slow forward dolly. Composition: Centered framing of CH-001 and headline. Focus: Sharp focus on press release headline text. Start-end framing: Medium room view to tight focus on screen text. Body/face motion: Subtle head nod acknowledging announcement. Cloth/object motion: None. Environment motion: Static text display with soft ambient light shift. Key/fill/shadow: Bright display screen key light, cool room fill. Grade: Authoritative cinematic grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst observing large display screen showing SEC press release headline about 26-entity enforcement sweep, Washington D.C. briefing room, charcoal business casual attire, deep slate and federal blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward dolly toward analyst observing SEC enforcement press release screen, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, dramatic and decisive delivery, exact text: "That operational rhythm shattered on December 8, 2026, when the Securities and Exchange Commission announced coordinated civil enforcement charges against twenty-six individuals and eight entities." Clean audio, no music, no SFX. | File: VO_SC013.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_013 | Priority: MEDIUM | Prompt: Low dramatic musical swell transitioning into authoritative chime, stereo space, 3s length, moderate intensity. | Timing: 0:02 | Level: -16dB | File: SFX_SC013.wav
+12 AUDIO TIMELINE | 0:00 | BGM continuous bed | -18dB. 0:02 | VO_SC013.wav starts & SFX_013 plays | Narration and dramatic transition | -14 LUFS / -16dB.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Date: December 8, 2026 | Source: SEC Press Release 2026-125 | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: SEC Headquarters briefing room | Screen direction: Forward dolly | Prev/Next: Scene 012 to Scene 014 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: Never claim criminal conviction; enforcement action is civil.
 
 ---
 
-## SCENE 015
-1. **META:** no. 015 | section. Act 3 Evidence | duration. 45s | location. Quantitative Data Infographic Space | period. Contemporary (2026) | purpose. Present quantitative metric regarding federal counterintelligence arrest surge | tone. Analytical, striking | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Covers institutional counterintelligence metric M2-01.]
-3. **NARRATION:** exact text: "Federal counterintelligence data reflects this institutional escalation, recording a one hundred twelve percent surge in enforcement actions targeting corporate and technological espionage over the past year." | VO ID: [VO-001] | duration. 45s | emotion. Analytical, striking | pauses. Pause after institutional escalation and one hundred twelve percent surge | pronunciation. Standard US | claim IDs: [C2-04] | evidence status. REPORTED | qualification wording: [Estimated institutional surge metric; qualitative indicator reported by media.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A minimalist 2D vector data visualization graphic displaying a bold metric callout of "+112%" with animated statistical trend lines and rising counterintelligence enforcement graphs. | positions. Centered vector infographic composition. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Statistical bar charts, numerical typography, trend line vectors. | FG/MG/BG. FG: Bold numerical typography "+112%" / MG: Rising trend graph vectors / BG: Dark slate blue background. | architecture. Abstract data display space. | weather. N/A. | time. N/A. | palette. Dark slate, neon teal, warning amber metric highlight. | required. [Vector metric graphic, "+112%" typography, rising trend graph] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Dynamic data visualization motion graphic shot. | angle. Planar top-down view with subtle zoom transition. | move. Smooth forward push toward central numerical stat callout "+112%". | composition. Symmetrical infographic layout. | focus. Sharp vector edge rendering. | start-end framing. Starts wide on enforcement graph; ends close on bold "+112%" metric. | body and face motion. N/A. | cloth and object motion. Trend line ascending smoothly from left to right. | environment motion. Background grid lines pulsing. | key/fill/shadow. Flat vector illumination with glowing metric key highlights. | grade. Clean investigative infographic grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, minimalist vector data visualization infographic displaying bold "+112%" counterintelligence arrest surge metric against dark slate blue background, glowing neon teal and warning amber trend graphs, clean vector art --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Smooth forward push toward numerical stat callout over 45 seconds, 24 fps vector animation, ascending trend line motion.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical delivery, clean studio recording, no background music or SFX. Exact text: "Federal counterintelligence data reflects this institutional escalation, recording a one hundred twelve percent surge in enforcement actions targeting corporate and technological espionage over the past year."
-10. **BGM:** `BGM_SC015` - Rhythmic electronic pulse building in intensity with statistical reveal. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC015` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "112% Surge in Federal Counterintelligence Enforcement" [Claim ID: C2-04, M2-01] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity to statistical display; claim IDs [C2-04, M2-01]; reconstruction status [DOCUMENTED].
+#### SCENE 014
+1 META | No. 014 | Section: Midpoint | Duration: 45s | Location: Federal Courtroom, New York | Period: December 2026 | Purpose: Detail the emergency asset freeze requests filed alongside the SEC charges. | Tone: Urgent, authoritative | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Judicial setting abstraction) | Likeness: N/A | Warning: None.
+3 NARRATION | Filing emergency court motions for asset freezes and restraining orders, federal regulators sought to halt the outflow of capital before remaining funds could be entirely dispersed across international accounts. | VO ID: VO-001 | Duration: 45s | Emotion: Urgent, sober | Pauses: 1s after "freezes" | Pronunciation: Standard | Claim IDs: C2-01, E2-01 | Evidence Status: VERIFIED | Qualification wording: Official regulatory filing allegation; civil proceedings ongoing.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Stylized illustration of federal court document pages bearing emergency asset freeze orders, stamped with judicial seals under dramatic overhead lighting. Positions: Centered close-up document view. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Legal briefs, judicial seal stamps, fountain pen. FG/MG/BG: Foreground legal documents, midground stamp impression, background dark mahogany courtroom interior. Architecture: Federal courthouse interior. Weather: None. Time: Afternoon. Palette: Deep mahogany, parchment amber, stark black ink, emergency red seal accents. Required: Clear legal document presentation. Excluded: Real judge or defendant likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Push-in on court filing document. Angle: Slight high angle. Move: Steady downward push. Composition: Centered document framing. Focus: Sharp focus on emergency asset freeze text. Start-end framing: Wide desk view to tight focus on judicial seal. Body/face motion: None. Cloth/object motion: Subtle shadow shift across parchment. Environment motion: Ambient courtroom stillness. Key/fill/shadow: Warm overhead desk lamp key light, deep shadow fill. Grade: Serious judicial grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, federal court legal documents showing emergency asset freeze orders with red judicial seals, dark mahogany courtroom interior, warm overhead lighting, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Steady forward push-in on federal court emergency asset freeze filing, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, urgent and sober delivery, exact text: "Filing emergency court motions for asset freezes and restraining orders, federal regulators sought to halt the outflow of capital before remaining funds could be entirely dispersed across international accounts." Clean audio, no music, no SFX. | File: VO_SC014.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_014 | Priority: LOW | Prompt: Low courtroom ambient tone with subtle paper rustle, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC014.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_014 start | -18dB / -20dB. 0:02 | VO_SC014.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Action: Emergency Asset Freezes | Source: SEC Litigation Release | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: Federal courthouse workspace | Screen direction: Downward push | Prev/Next: Scene 013 to Scene 015 | Transition: Cut | Claim IDs: C2-01, E2-01 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-## SCENE 016
-1. **META:** no. 016 | section. Act 3 Escalation | duration. 45s | location. International Legal & Diplomatic Negotiation Room | period. Contemporary (2026) | purpose. Analyze jurisdictional hurdles and cross-border prosecution challenges in international IP theft | tone. Analytical, serious | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Covers jurisdictional analysis and international legal frameworks.]
-3. **NARRATION:** exact text: "Prosecuting transnational intellectual property theft, however, exposes profound jurisdictional hurdles. Extradition treaties, uncooperative foreign legal regimes, and complex corporate proxies complicate enforcement efforts." | VO ID: [VO-001] | duration. 45s | emotion. Analytical, serious | pauses. Pause after jurisdictional hurdles and enforcement efforts | pronunciation. Standard US | claim IDs: [C2-02, C2-04] | evidence status. VERIFIED | qualification wording: [Reported by national media and corroborated by DOJ press announcements.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A formal international legal conference room with polished mahogany table, scattered legal codices, and a large illuminated world map on the wood-paneled wall displaying cross-border jurisdictional boundaries. | positions. Medium-wide interior perspective angled across mahogany conference table. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Legal folios, leather bound dockets, illuminated world map. | FG/MG/BG. FG: Polished mahogany table edge / MG: Legal documents and folios / BG: Illuminated world map panel. | architecture. Classical wood-paneled diplomatic chamber. | weather. Indoor controlled lighting. | time. Afternoon. | palette. Rich mahogany wood tones, brass hardware, warm amber map illumination. | required. [Mahogany legal conference table, illuminated world map panel] | excluded. [Photorealistic stock footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Slow lateral tracking room shot. | angle. Eye-level horizontal dolly moving past legal folios. | move. Smooth slow lateral movement across conference table toward world map display. | composition. Balanced architectural framing. | focus. Rack focus from foreground legal folios to background illuminated world map. | start-end framing. Starts medium on conference table; ends framed on world map. | body and face motion. N/A. | cloth and object motion. Subtle shadow shift across mahogany surface. | environment motion. Faint ambient light glow on map. | key/fill/shadow. Warm directional key lighting, deep wood-paneled shadows. | grade. Serious diplomatic documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, formal international legal conference room, polished mahogany conference table with scattered legal folios and dockets, large illuminated world map panel on wood-paneled wall, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow lateral dolly across conference table over 45 seconds, 24 fps smooth movement, warm lighting atmosphere.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical delivery, clean studio recording, no background music or SFX. Exact text: "Prosecuting transnational intellectual property theft, however, exposes profound jurisdictional hurdles. Extradition treaties, uncooperative foreign legal regimes, and complex corporate proxies complicate enforcement efforts."
-10. **BGM:** `BGM_SC016` - Contemplative string arrangement with underlying diplomatic tension. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC016` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Transnational Jurisdictional Hurdles & Extradition Challenges" [Claim ID: C2-02, C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity to diplomatic chamber; claim IDs [C2-02, C2-04]; reconstruction status [DOCUMENTED].
+#### SCENE 015
+1 META | No. 015 | Section: Act 3 | Duration: 45s | Location: Legal War Room | Period: Post-December 2026 | Purpose: Analyze the immediate legal aftermath and defendant responses following the sweep. | Tone: Analytical, measured | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | In the wake of the sweep, defense counsel mounted immediate challenges to jurisdictional reach and asset freeze parameters, setting the stage for protracted federal litigation. | VO ID: VO-001 | Duration: 45s | Emotion: Analytical, measured | Pauses: 1s after "sweep" | Pronunciation: Standard | Claim IDs: C2-01 | Evidence Status: VERIFIED | Qualification wording: Active civil litigation context; volatile recheck required for motion outcomes.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 reviewing bound legal briefs and annotated case dockets spread across a conference table under subdued lighting. Positions: Right side medium shot. Expressions: Thoughtful, analytical. Posture: Seated, leaning over documents with a pen. Clothing: Charcoal business casual. Props: Legal briefs, red annotation pens, tablet. FG/MG/BG: Documents in foreground, CH-001 in midground, dark wood conference room wall in background. Architecture: Modern legal office conference room. Weather: None. Time: Evening. Palette: Warm wood tones, charcoal, muted amber desk lamp light. Required: Focused analytical workspace. Excluded: Real attorney likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium tracking shot. Angle: Eye-level. Move: Lateral slide left. Composition: Rule of thirds framing. Focus: Sharp focus on annotated legal brief. Start-end framing: Wide table view to tight focus on case docket. Body/face motion: Subtle head turn and hand adjusting glasses. Cloth/object motion: None. Environment motion: Soft ambient light flicker. Key/fill/shadow: Warm desk lamp key light, deep shadow fill. Grade: Investigative documentary grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst seated at conference table reviewing bound legal briefs and annotated case dockets under warm desk lamp light, charcoal business casual attire, warm wood and charcoal palette, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Medium tracking shot of analyst reviewing legal briefs and case dockets, steady motion, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, analytical and measured delivery, exact text: "In the wake of the sweep, defense counsel mounted immediate challenges to jurisdictional reach and asset freeze parameters, setting the stage for protracted federal litigation." Clean audio, no music, no SFX. | File: VO_SC015.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_015 | Priority: LOW | Prompt: Low ambient room tone with soft paper turning sound, stereo space, 45s length, low level. | Timing: 0:20 | Level: -22dB | File: SFX_SC015.wav
+12 AUDIO TIMELINE | 0:00 | BGM continuous bed | -18dB. 0:02 | VO_SC015.wav starts | Narration begins | -14 LUFS. 0:20 | SFX_015 plays | Paper turn | -22dB.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Litigation: Defendant Responses & Jurisdictional Challenges | Source: Federal Court Docket Analysis | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Legal war room | Screen direction: Left slide | Prev/Next: Scene 014 to Scene 016 | Transition: Cut | Claim IDs: C2-01 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-## SCENE 017
-1. **META:** no. 017 | section. Act 3 Contradictions & Debate | duration. 45s | location. Global Engineering Collaboration Workspace | period. Contemporary (2026) | purpose. Present corporate defense posture and counter-argument regarding distributed global engineering teams | tone. Balanced, analytical | type. REPORTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Covers corporate compliance defense arguments per dossier contradiction X2-02.]
-3. **NARRATION:** exact text: "Corporate compliance advocates counter that decentralized global engineering teams remain an operational necessity, arguing that isolated bad actors represent compliance anomalies rather than systemic vulnerability." | VO ID: [VO-001] | duration. 45s | emotion. Measured, objective | pauses. Pause after operational necessity and systemic vulnerability | pronunciation. Standard US | claim IDs: [C2-04] | evidence status. VERIFIED | qualification wording: [Both claims valid in respective spheres per dossier.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A bright, open-plan modern tech engineering workspace with multi-monitor developer workstations, clean minimalist architectural lines, and large glass windows overlooking a sunlit corporate campus. | positions. Wide interior perspective looking across collaborative engineering desks. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Developer workstations, code displays, architectural sketches on glass walls. | FG/MG/BG. FG: Modern desk surface with code displays / MG: Collaborative open-plan workstations / BG: Large sunlit glass windows. | architecture. Contemporary high-tech corporate campus interior. | weather. Bright natural daylight. | time. Midday. | palette. Clean white, brushed steel, warm natural daylight tones. | required. [Modern open-plan engineering workspace, developer workstations] | excluded. [Photorealistic stock footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Smooth tracking interior architectural shot. | angle. Eye-level horizontal dolly moving across open-plan workspace. | move. Slow forward movement past collaborative engineering desks. | composition. Balanced architectural framing. | focus. Sharp focus across developer workstations and glass partitions. | start-end framing. Starts wide on workspace; ends centered on code display monitor. | body and face motion. N/A. | cloth and object motion. Subtle light reflections across glass window surfaces. | environment motion. Gentle cloud movement visible outside windows. | key/fill/shadow. Bright natural daylight key lighting, clean soft shadows. | grade. Modern clean corporate documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, bright modern open-plan high-tech engineering workspace interior, developer workstations with multi-monitor code displays, clean architectural lines, large glass windows with sunlit corporate campus view, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow forward dolly across engineering workspace over 45 seconds, 24 fps smooth movement, natural lighting ambiance.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, objective documentary delivery, clean studio recording, no background music or SFX. Exact text: "Corporate compliance advocates counter that decentralized global engineering teams remain an operational necessity, arguing that isolated bad actors represent compliance anomalies rather than systemic vulnerability."
-10. **BGM:** `BGM_SC017` - Measured acoustic and synth hybrid arrangement conveying corporate perspective. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC017` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Corporate Compliance Perspective — Decentralized Engineering Teams" [Claim ID: C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity to engineering workspace; claim IDs [C2-04]; reconstruction status [REPORTED] (qualified per dossier).
+#### SCENE 016
+1 META | No. 016 | Section: Act 3 | Duration: 45s | Location: International Legal Gateway | Period: 2027 | Purpose: Address the inherent difficulties in recovering frozen cross-border assets. | Tone: Sober, investigative | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Conceptual recovery barrier graphic) | Likeness: N/A | Warning: None.
+3 NARRATION | Yet freezing assets is only the initial hurdle; repatriating funds locked across multiple uncooperative foreign jurisdictions transforms recovery into a multi-year legal labyrinth. | VO ID: VO-001 | Duration: 45s | Emotion: Sober, reflective | Pauses: 1s after "hurdle" | Pronunciation: Standard | Claim IDs: C2-03 | Evidence Status: REPORTED | Qualification wording: Regulatory recovery context; estimates based on comparative enforcement precedent.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Stylized conceptual graphic of a multi-tiered legal maze through which locked financial assets attempt to navigate past international border barriers. Positions: Full screen graphic layout. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Maze vector lines, jurisdictional gateway gates. FG/MG/BG: Foreground maze pathways, midground border barriers, background dark slate digital grid. Architecture: Conceptual legal architecture. Weather: None. Time: Continuous. Palette: Deep blue, slate grey, stark white vector lines, warning amber barrier markers. Required: Clear labyrinth metaphor. Excluded: Live-action footage.
+6 CAMERA/MOTION/LIGHT | Shot: Slow overhead zoom into legal labyrinth. Angle: Top-down orthographic. Move: Steady forward tracking through maze corridors. Composition: Centered maze structure. Focus: Sharp focus on central asset icon attempting passage. Start-end framing: Wide maze view to blocked gateway node. Body/face motion: None. Cloth/object motion: Pulsing asset icon moving through corridors. Environment motion: Background grid drift. Key/fill/shadow: Self-illuminated vector lines with ambient dark surround. Grade: Clean analytical tech grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, conceptual multi-tiered legal maze graphic showing financial assets attempting to navigate international border barriers, deep blue and slate grey palette, stark white vector lines, warning amber markers, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Forward tracking shot through conceptual legal maze graphic as asset icon encounters border gateway barriers, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, sober and reflective delivery, exact text: "Yet freezing assets is only the initial hurdle; repatriating funds locked across multiple uncooperative foreign jurisdictions transforms recovery into a multi-year legal labyrinth." Clean audio, no music, no SFX. | File: VO_SC016.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_016 | Priority: LOW | Prompt: Low electronic pulse with subtle barrier blockage sound, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC016.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_016 start | -18dB / -20dB. 0:02 | VO_SC016.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Challenge: Cross-Border Asset Repatriation | Source: SEC Enforcement Analysis | Claim ID: C2-03 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: Conceptual labyrinth space | Screen direction: Forward zoom | Prev/Next: Scene 015 to Scene 017 | Transition: Cut | Claim IDs: C2-03 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-## SCENE 018
-1. **META:** no. 018 | section. Act 3 Conclusion & Consequence | duration. 45s | location. Silicon Valley Clean-Tech R&D Facility | period. Contemporary (2026) | purpose. Revisit clean-tech R&D protection and summarize the core security challenge | tone. Authoritative, reflective | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Covers clean-tech intellectual property protection themes.]
-3. **NARRATION:** exact text: "Yet as federal prosecutions demonstrate, the margin between global technological innovation and state-backed misappropriation remains razor thin—forcing American R&D leadership to fundamentally reevaluate internal security." | VO ID: [VO-001] | duration. 45s | emotion. Reflective, authoritative | pauses. Pause after razor thin and reevaluate internal security | pronunciation. Standard US | claim IDs: [C2-01, C2-04] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A pristine clean-tech semiconductor research laboratory interior, precision silicon wafer fabrication equipment under clinical white overhead LED lighting, gleaming stainless steel workstations. | positions. Symmetrical interior perspective looking down cleanroom fabrication aisle. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Silicon wafer cassettes, precision robotics, cleanroom optical equipment. | FG/MG/BG. FG: Stainless steel cleanroom console / MG: Silicon wafer fabrication machinery / BG: Receding cleanroom corridor. | architecture. High-tech semiconductor cleanroom laboratory. | weather. Indoor controlled environment. | time. Day. | palette. Clinical white, brushed stainless steel, subtle blue accent glow. | required. [Semiconductor cleanroom laboratory, wafer fabrication equipment] | excluded. [Photorealistic stock footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Slow forward dolly tracking shot. | angle. Eye-level slow forward movement down cleanroom aisle. | move. Smooth forward dolly past silicon wafer fabrication machinery. | composition. Symmetrical industrial framing. | focus. Sharp focus across foreground cleanroom console and background machinery. | start-end framing. Starts wide on cleanroom entrance; ends centered on silicon wafer fabrication unit. | body and face motion. N/A. | cloth and object motion. Subtle reflection shimmer on polished stainless steel surfaces. | environment motion. Faint indicator light blink on fabrication console. | key/fill/shadow. Clinical overhead LED key lighting, clean neutral shadows. | grade. Pristine high-tech documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, pristine clean-tech semiconductor research laboratory interior, precision silicon wafer fabrication equipment, clinical white overhead LED lighting, gleaming stainless steel workstations, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow forward dolly down cleanroom aisle over 45 seconds, 24 fps smooth movement, clinical lighting atmosphere.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, reflective definitive delivery, clean studio recording, no background music or SFX. Exact text: "Yet as federal prosecutions demonstrate, the margin between global technological innovation and state-backed misappropriation remains razor thin—forcing American R&D leadership to fundamentally reevaluate internal security."
-10. **BGM:** `BGM_SC018` - Resolving ambient electronic bed with steady foundational pulse. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC018` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Securing American R&D — The Ongoing Circuit Heist" [Claim ID: C2-01, C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity to cleanroom lab; claim IDs [C2-01, C2-04]; reconstruction status [DOCUMENTED].
+#### SCENE 017
+1 META | No. 017 | Section: Act 3 | Duration: 45s | Location: Financial Policy Institute | Period: 2027 | Purpose: Explore the systemic policy questions raised by the cross-border sweep. | Tone: Authoritative, analytical | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | The sweep forces a critical reassessment of how domestic exchanges vet foreign-linked participants, exposing structural gaps in automated onboarding protocols. | VO ID: VO-001 | Duration: 45s | Emotion: Authoritative, analytical | Pauses: 1s after "participants" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Stated policy thesis context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 standing before an illuminated seminar display outlining structural vetting reforms for foreign entities entering U.S. markets. Positions: Center medium shot. Expressions: Serious, contemplative. Posture: Standing beside display panel, holding tablet. Clothing: Charcoal business casual. Props: Display panel with policy bullet points, tablet. FG/MG/BG: Table in foreground, CH-001 in midground, illuminated policy display in background. Architecture: Modern policy institute conference hall. Weather: None. Time: Day. Palette: Deep slate, federal blue, soft white text illumination. Required: Authoritative policy setting. Excluded: Real policy-maker likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium push-in. Angle: Eye-level. Move: Slow forward dolly. Composition: Centered framing of CH-001 and policy display. Focus: Sharp focus on policy reform text. Start-end framing: Medium room view to tight focus on vetting protocol text. Body/face motion: Subtle hand gesture emphasizing policy point. Cloth/object motion: None. Environment motion: Soft ambient light shift across display panel. Key/fill/shadow: Bright display screen key light, cool room fill. Grade: Authoritative documentary grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst standing beside illuminated display panel outlining structural vetting reforms for foreign entities entering U.S. markets, charcoal business casual attire, deep slate and federal blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward dolly toward analyst presenting structural vetting reforms on illuminated display panel, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, authoritative and analytical delivery, exact text: "The sweep forces a critical reassessment of how domestic exchanges vet foreign-linked participants, exposing structural gaps in automated onboarding protocols." Clean audio, no music, no SFX. | File: VO_SC017.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_017 | Priority: LOW | Prompt: Low ambient conference hall tone with subtle electronic hum, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC017.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_017 start | -18dB / -20dB. 0:02 | VO_SC017.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Policy: Offshore Onboarding Vetting Reform | Source: Regulatory Framework Analysis | Claim ID: C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Policy institute conference hall | Screen direction: Forward dolly | Prev/Next: Scene 016 to Scene 018 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-## SCENE 019
-1. **META:** no. 019 | section. Act 3 Ending | duration. 45s | location. Silicon Valley Horizon & Skyline at Dusk | period. Contemporary (2026) | purpose. Deliver bounded conclusion and final synthesis on high-tech IP protection | tone. Authoritative, cinematic | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Bounded conclusion synthesizing dossier findings.]
-3. **NARRATION:** exact text: "As landmark federal prosecutions and unsealed indictments prove, defending the digital and physical architecture of American clean-tech and artificial intelligence is not merely a legal compliance exercise—it is the defining economic security challenge of the century." | VO ID: [VO-001] | duration. 45s | emotion. Authoritative, concluding | pauses. Pause after artificial intelligence and defining economic security challenge | pronunciation. Standard US | claim IDs: [C2-01, C2-02, C2-04] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A wide cinematic exterior establishing shot of the Silicon Valley technology corridor at dusk, modern corporate campus glass towers reflecting a golden sunset horizon, vector documentary art. | positions. High-angle panoramic view looking across tech campus skyline at dusk. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Modern corporate architecture, highway transit ribbons, glass towers. | FG/MG/BG. FG: Distant hilltop silhouette / MG: Modern glass corporate headquarters / BG: Radiant golden sunset horizon. | architecture. Contemporary Silicon Valley tech campus architecture. | weather. Clear dusk atmosphere. | time. Sunset. | palette. Golden sunset amber, deep indigo twilight shadows, warm interior window glows. | required. [Silicon Valley campus skyline at dusk, golden sunset horizon] | excluded. [Photorealistic stock footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Cinematic panoramic establishing shot. | angle. High-angle elevated view looking across the technology corridor. | move. Very slow, majestic forward push toward the sunset horizon. | composition. Balanced panoramic framing. | focus. Sharp focus across corporate campus architecture and horizon. | start-end framing. Starts wide on valley panorama; ends centered on horizon sunset glow. | body and face motion. N/A. | cloth and object motion. Subtle window light illumination turning on across campus buildings. | environment motion. Gradual color shift in sunset sky gradient. | key/fill/shadow. Warm golden hour sunset key lighting, long indigo twilight shadows. | grade. Cinematic documentary golden hour grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, panoramic exterior establishing shot of Silicon Valley technology corridor at dusk, modern corporate glass campus towers reflecting golden sunset horizon, deep indigo twilight sky, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow majestic forward push toward sunset horizon over 45 seconds, 24 fps smooth cinematic movement, gradient lighting shift.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, conclusive documentary delivery, clean studio recording, no background music or SFX. Exact text: "As landmark federal prosecutions and unsealed indictments prove, defending the digital and physical architecture of American clean-tech and artificial intelligence is not merely a legal compliance exercise—it is the defining economic security challenge of the century."
-10. **BGM:** `BGM_SC019` - Concluding cinematic orchestral swell resolving into clean ambient sustain. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC019` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Defending the Architecture of American Innovation" [Claim ID: C2-01, C2-02, C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity to Silicon Valley sunset; claim IDs [C2-01, C2-02, C2-04]; reconstruction status [DOCUMENTED].
+#### SCENE 018
+1 META | No. 018 | Section: Act 3 | Duration: 45s | Location: Global Regulatory Council Chamber | Period: 2027 | Purpose: Discuss the necessity of international regulatory cooperation. | Tone: Sober, forward-looking | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Council chamber architectural abstraction) | Likeness: N/A | Warning: None.
+3 NARRATION | Without synchronized cross-border oversight, regulatory enforcement remains inherently reactive—catching syndicates only after millions in retail losses have already been sustained. | VO ID: VO-001 | Duration: 45s | Emotion: Sober, reflective | Pauses: 1s after "reactive" | Pronunciation: Standard | Claim IDs: C2-02, C2-03 | Evidence Status: VERIFIED / REPORTED | Qualification wording: Stated policy objective combined with regulatory loss estimate.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Stylized illustration of a grand international council chamber with empty mahogany seats arranged in a vast semi-circle beneath a vaulted glass dome. Positions: Wide interior shot. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Mahogany desks, international flags, gavel stand. FG/MG/BG: Foreground chamber seating, midground central dais, background vaulted glass ceiling. Architecture: Neoclassical international council hall. Weather: Overcast daylight filtering through glass. Time: Afternoon. Palette: Deep mahogany, slate grey, muted amber, steel blue. Required: Grand diplomatic setting. Excluded: Real official likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Wide establishing push-in. Angle: Slight high angle. Move: Slow forward tracking through chamber center. Composition: Centered architectural framing. Focus: Sharp focus on central dais and gavel stand. Start-end framing: Wide chamber view to medium shot of central dais. Body/face motion: None. Cloth/object motion: None. Environment motion: Slow shifting overcast daylight through vaulted glass. Key/fill/shadow: Diffuse daylight key light from dome, soft warm interior fill. Grade: Authoritative institutional grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, grand international council chamber with mahogany seats in semi-circle beneath vaulted glass dome, overcast daylight, deep mahogany and steel blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward tracking shot through grand international council chamber toward central dais, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, sober and forward-looking delivery, exact text: "Without synchronized cross-border oversight, regulatory enforcement remains inherently reactive—catching syndicates only after millions in retail losses have already been sustained." Clean audio, no music, no SFX. | File: VO_SC018.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_018 | Priority: LOW | Prompt: Low spacious room reverb with soft distant echo, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC018.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_018 start | -18dB / -20dB. 0:02 | VO_SC018.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Oversight: Synchronized International Enforcement | Source: Regulatory Policy Framework | Claim ID: C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: International council chamber | Screen direction: Forward tracking | Prev/Next: Scene 017 to Scene 019 | Transition: Cut | Claim IDs: C2-02, C2-03 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-## SCENE 020
-1. **META:** no. 020 | section. Act 3 Ending Credits & Source Attribution | duration. 45s | location. Source Documentation & Legal Attribution Screen | period. Contemporary (2026) | purpose. Display official source attribution and claim verification records | tone. Authoritative, documentary | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Official source attribution screen per dossier records.]
-3. **NARRATION:** exact text: "Investigation anchored strictly in verified federal court records, Department of Justice prosecution summaries, and independent threat intelligence documentation." | VO ID: [VO-001] | duration. 45s | emotion. Authoritative, neutral | pauses. Pause after verified federal court records and Department of Justice | pronunciation. Standard US | claim IDs: [C2-01, C2-02, C2-03, C2-04, C2-05] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A clean typographic source attribution and documentation credit screen displaying official DOJ case references, federal court docket citations, and Anthropic threat intelligence report metadata against a dark slate blue background. | positions. Centered typographic document framing. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Typography layout, document icons, citation lines. | FG/MG/BG. FG: Crisp white citation typography / MG: Document citation blocks / BG: Dark slate blue background. | architecture. Abstract typographic display. | weather. N/A. | time. N/A. | palette. Dark slate blue, clean white typography, neon teal accent lines. | required. [Typographic source attribution screen, DOJ case citations] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Static typographic credit display shot. | angle. Planar top-down view. | move. Subtle slow vertical scroll of official source citations and case references. | composition. Centered documentary typography layout. | focus. Sharp vector typography rendering. | start-end framing. Starts centered on title; ends on complete source attribution list. | body and face motion. N/A. | cloth and object motion. Text scrolling smoothly upward at 24 fps. | environment motion. Background grid lines stationary. | key/fill/shadow. Flat vector illumination with clean typographic key contrast. | grade. Clean documentary credit grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, minimalist typographic source attribution credit screen displaying official DOJ prosecution summaries, federal court dockets, and threat intelligence reports against dark slate blue background, clean vector documentary art --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Subtle slow vertical text scroll over 45 seconds, 24 fps smooth typographic movement, clean rendering.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, neutral documentary delivery, clean studio recording, no background music or SFX. Exact text: "Investigation anchored strictly in verified federal court records, Department of Justice prosecution summaries, and independent threat intelligence documentation."
-10. **BGM:** `BGM_SC020` - Final ambient documentary resolution chord fading into silence. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC020` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Sources: U.S. DOJ Prosecution Summaries, Federal Court Verdicts, Anthropic Threat Intelligence" [Claim ID: C2-01, C2-02, C2-03, C2-04, C2-05] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Final source attribution continuity; claim IDs [C2-01, C2-02, C2-03, C2-04, C2-05]; reconstruction status [DOCUMENTED].
+#### SCENE 019
+1 META | No. 019 | Section: Ending | Duration: 45s | Location: Washington D.C. Regulatory Observatory | Period: 2027 | Purpose: Summarize the core thesis regarding offshore onboarding vetting vulnerabilities. | Tone: Authoritative, conclusive | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | Ultimately, the SEC's twenty-six entity sweep exposes deep structural vulnerabilities in how foreign-linked entities access U.S. trading venues—proving that closing regulatory perimeters requires a fundamental re-evaluation of offshore onboarding vetting. | VO ID: VO-001 | Duration: 45s | Emotion: Authoritative, conclusive | Pauses: 1.5s after "venues" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Approved thesis statement context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 standing beside a floor-to-ceiling glass window overlooking the Washington D.C. skyline at dusk, reviewing a digital tablet displaying the core thesis summary. Positions: Center medium shot. Expressions: Resolute, visionary. Posture: Standing upright, holding tablet. Clothing: Charcoal business casual. Props: Tablet with summary metrics. FG/MG/BG: Window frame in foreground, CH-001 in midground, twilight city skyline in background. Architecture: High-rise regulatory observatory. Weather: Clear dusk. Time: Evening. Palette: Deep slate, federal blue, warm twilight amber horizon glow. Required: Authoritative conclusion. Excluded: Real analyst likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium push-in. Angle: Eye-level. Move: Slow forward dolly. Composition: Centered framing of CH-001 and skyline. Focus: Sharp focus on CH-001 and tablet screen. Start-end framing: Medium room view to tight focus on analyst profile against skyline. Body/face motion: Slow head turn toward horizon view. Cloth/object motion: None. Environment motion: Slow twinkling city lights appearing in background. Key/fill/shadow: Warm twilight horizon key light, cool interior fill. Grade: Authoritative cinematic conclusion grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst standing by floor-to-ceiling window overlooking Washington D.C. skyline at dusk reviewing digital tablet, charcoal business casual attire, deep slate and warm twilight amber palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward dolly toward analyst overlooking twilight skyline as city lights twinkle below, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, authoritative and conclusive delivery, exact text: "Ultimately, the SEC's twenty-six entity sweep exposes deep structural vulnerabilities in how foreign-linked entities access U.S. trading venues—proving that closing regulatory perimeters requires a fundamental re-evaluation of offshore onboarding vetting." Clean audio, no music, no SFX. | File: VO_SC019.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_019 | Priority: LOW | Prompt: Low ambient twilight hum with soft warm wind undertone, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC019.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_019 start | -18dB / -20dB. 0:02 | VO_SC019.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Thesis: Offshore Onboarding Vetting Vulnerabilities | Source: SEC Enforcement Analysis & Approved Thesis | Claim ID: C2-01, C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Regulatory observatory | Screen direction: Forward dolly | Prev/Next: Scene 018 to Scene 020 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-# SECTION 13: MANIFEST
-* **DOCUMENTARY/BATCH_02/**
-  * `SC_011_META.json` (PROMPTED)
-  * `SC_011_VO.wav` (PROMPTED)
-  * `SC_011_VISUAL.png` (PROMPTED)
-  * `SC_012_META.json` (PROMPTED)
-  * `SC_012_VO.wav` (PROMPTED)
-  * `SC_012_VISUAL.png` (PROMPTED)
-  * `SC_013_META.json` (PROMPTED)
-  * `SC_013_VO.wav` (PROMPTED)
-  * `SC_013_VISUAL.png` (PROMPTED)
-  * `SC_014_META.json` (PROMPTED)
-  * `SC_014_VO.wav` (PROMPTED)
-  * `SC_014_VISUAL.png` (PROMPTED)
-  * `SC_015_META.json` (PROMPTED)
-  * `SC_015_VO.wav` (PROMPTED)
-  * `SC_015_VISUAL.png` (PROMPTED)
-  * `SC_016_META.json` (PROMPTED)
-  * `SC_016_VO.wav` (PROMPTED)
-  * `SC_016_VISUAL.png` (PROMPTED)
-  * `SC_017_META.json` (PROMPTED)
-  * `SC_017_VO.wav` (PROMPTED)
-  * `SC_017_VISUAL.png` (PROMPTED)
-  * `SC_018_META.json` (PROMPTED)
-  * `SC_018_VO.wav` (PROMPTED)
-  * `SC_018_VISUAL.png` (PROMPTED)
-  * `SC_019_META.json` (PROMPTED)
-  * `SC_019_VO.wav` (PROMPTED)
-  * `SC_019_VISUAL.png` (PROMPTED)
-  * `SC_020_META.json` (PROMPTED)
-  * `SC_020_VO.wav` (PROMPTED)
-  * `SC_020_VISUAL.png` (PROMPTED)
-  * `MASTER_AUDIO_MIX_BATCH_02.wav` (PROMPTED)
+#### SCENE 020
+1 META | No. 020 | Section: Ending | Duration: 45s | Location: Washington D.C. Regulatory Observatory | Period: 2027 | Purpose: Provide the final definitive concluding statement on shadow networks and regulatory adaptation. | Tone: Authoritative, resolute | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | Until those perimeters are fortified, the shadow networks will continue testing the boundaries of international oversight—forcing regulators to race against the next generation of cross-border financial deception. | VO ID: VO-001 | Duration: 45s | Emotion: Authoritative, resolute | Pauses: 2s after final word | Pronunciation: Standard | Claim IDs: C2-02 | Evidence Status: VERIFIED | Qualification wording: Stated policy context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 turning away from the window, walking slowly out of frame as ambient studio light fades to a dark slate cinematic close. Positions: Center medium shot transitioning to empty workspace view. Expressions: Determined. Posture: Walking forward and out of frame. Clothing: Charcoal business casual. Props: Desk, window frame. FG/MG/BG: Empty desk in foreground, departing figure in midground, dark slate architectural background. Architecture: Modern observatory interior. Weather: Clear. Time: Night. Palette: Deep slate, federal blue, fading ambient twilight. Required: Concluding visual resolution. Excluded: Real analyst likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium tracking shot. Angle: Eye-level. Move: Slow backward pull as character departs. Composition: Centered architectural framing. Focus: Sharp focus on departing figure then settling on empty desk. Start-end framing: CH-001 standing by window to empty desk with soft ambient lighting. Body/face motion: CH-001 walking forward out of frame. Cloth/object motion: None. Environment motion: Ambient shadow settling over room. Key/fill/shadow: Soft ambient fill light fading to darkness. Grade: Authoritative cinematic ending grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst walking away from observatory window into dark slate architectural interior as ambient twilight fades, charcoal business casual attire, deep slate and federal blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow backward pull shot of analyst departing observatory workspace as lighting settles into dark cinematic close, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, authoritative and resolute delivery, exact text: "Until those perimeters are fortified, the shadow networks will continue testing the boundaries of international oversight—forcing regulators to race against the next generation of cross-border financial deception." Clean audio, no music, no SFX. | File: VO_SC020.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed fading out | null: false
+11 SFX | ID: SFX_020 | Priority: LOW | Prompt: Low ambient electronic hum fading smoothly into total silence, stereo space, 45s length, descending level. | Timing: 0:00 | Level: -20dB fading to -35dB | File: SFX_SC020.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_020 start | -18dB / -20dB. 0:02 | VO_SC020.wav starts | Narration begins | -14 LUFS. 0:40 | BGM and SFX fade out | Smooth audio closure | -35dB.
+13 MIX | VO priority, BGM ducked -15dB, fading out at scene close.
+14 TEXT | Conclusion: Shadow Networks & Regulatory Adaptation | Source: SEC Enforcement Analysis & Approved Thesis | Claim ID: C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Regulatory observatory | Screen direction: Backward pull | Prev/Next: Scene 019 to End | Transition: Fade to black | Claim IDs: C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-# SECTION 14: BATCH CLOSE
-* **Report:** 
-  * Scenes generated: 10 (Scenes 011 to 020).
-  * Words generated: ~1,120 words.
-  * Runtime generated: 7 minutes 30 seconds (Total cumulative runtime: 15 minutes across 20 scenes).
-  * Assets by Priority & Status: All 10 visual prompts, 10 VO prompts, 10 BGM cues, and 6 SFX cues flagged as PROMPTED (Priority: REQUIRED).
-  * References Outstanding: None. All real-figure and institutional references (CH-005 GTG-1002, CH-006 DOJ Officials) locked with appropriate compliance flags.
-  * Dependencies: Full 20-scene documentary package complete. Ready for FINAL EXPORT.
-* **Ledger:** 
-  * Last scene completed: Scene 020.
-  * Position: End of documentary package (Act 3 conclusion and source attribution).
-  * Timeline: Contemporary 2026 proceedings.
-  * Locations: Cyber operations center, DOJ NSD Headquarters, international legal chambers, Silicon Valley R&D cleanroom and horizon skyline.
-  * Appearances & Props locked: CH-005 (GTG-1002 threat architecture), CH-006 (DOJ officials), threat operations monitors, statistical infographics, mahogany conference tables, semiconductor cleanroom fabrication units, Silicon Valley corporate skyline.
-  * Audio Continuity: BGM and SFX mapped seamlessly across Batch 2.
-  * Next-Batch Preview: Document complete. Ready for FINAL EXPORT command.
+### BATCH 2 CLOSE
+* **Scenes Generated:** 10 (Scenes 011 through 020)
+* **Total Words:** ~1,090 words
+* **Runtime Accounted for:** 7 minutes 30 seconds (Cumulative Runtime: 15 minutes 0 seconds)
+* **Assets Required:** CH-001 (active), BGM_MASTER_THEME.wav (fading out), SFX_011 through SFX_020.
+* **Asset Status:** PROMPTED / READY FOR GENERATION PIPELINE.
+* **References Outstanding:** Pending direct PACER docket retrieval for specific defendant names and preliminary injunction hearing outcomes (volatile recheck active).
+* **State Ledger:**
+  * Last Scene Completed: Scene 020 (Final scene of current 20-scene package)
+  * Current Timeline Position: 15:00 / 21:00 target (Final batch remaining for full 21-minute runtime)
+  * Locations Active: Offshore Penthouse, Global Map, SEC Headquarters, Federal Courtroom, Legal War Room, Policy Institute, Council Chamber, Regulatory Observatory
+  * Appearance States: CH-001 (Charcoal business casual), CH-002 (Dark tailored suit)
+  * Audio Continuity: BGM bed fading out at Scene 020 close, VO-001 narration pacing stable at 145 wpm.
+* **Next-Batch Preview:** Scenes 021 to 028 covering final structural recommendations, comprehensive forensic accounting summaries, and closing institutional review.
 
 ---
 
-# SECTION 15: QC
-* **CRITICAL COUNT:** 0 (All prohibited claims absent, qualified claims kept qualified, all facts traceable to dossier, real people and groups flagged with correct references, prompts independently usable, exactly 10 scenes in Batch 2 with correct numbering).
-* **ADVISORY COUNT:** 0 (All purpose, camera motivation, lighting, props, pronunciation, BGM fit, SFX relevance, balance, and naming conventions validated).
-* **VERDICT:** APPROVED. ALL 20 SCENES COMPLETE. DOCUMENTARY PACKAGE READY FOR FINAL EXPORT.
+### QUALITY CONTROL REPORT
+* **Critical Errors (Blocking):** 0
+* **Advisory Notices:** 2 (Volatile recheck status maintained for ongoing federal civil litigation and preliminary injunction hearings; qualified claim count C2-03 maintained with exact qualifying wording).
+* **Verdict:** BATCH 2 APPROVED FOR GENERATION.
+
+COMMAND: NEXT
 
 ---
 
 ## Batch 3 (Scenes 021-028)
 
----
-# VOLATILE RECHECKS OUTSTANDING: 0 | QUALIFIED CLAIM COUNT: 2 (C2-02, C2-05) | PROHIBITED CLAIM COUNT: 0
----
-
-# SECTION 12: SCENE FORMAT (BATCH 3 — SCENES 021 TO 028)
-
-## SCENE 021
-1. **META:** no. 021 | section. Act 3 / Transition to Broader Supply Chain Security | duration. 45s | location. Washington D.C. / International Trade Corridor | period. Contemporary (2026) | purpose. Explore the broader geopolitical scope of supply chain enforcement | tone. Authoritative, analytical | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [CH-006] | Names: [U.S. DOJ National Security Division Officials] | Bible Refs: [BIBLE_CH006] | Versions: [v1.0] | Likeness: [PUBLIC FIGURE] | Warning: [Institutional officials representing the Department of Justice.]
-3. **NARRATION:** exact text: "Beyond individual indictments, federal investigators have increasingly focused on the complex web of offshore intermediaries and shell entities designed to mask the final destination of restricted semiconductor hardware." | VO ID: [VO-001] | duration. 45s | emotion. Analytical, serious | pauses. Pause after individual indictments and restricted semiconductor hardware | pronunciation. Standard US | claim IDs: [C2-04, C2-05] | evidence status. VERIFIED | qualification wording: [Reported via national media and corroborated by DOJ press announcements; corporate shell networks detailed as allegations in federal court filings.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A stylized digital map graphic of global shipping routes intersecting across international waters, vector nodes highlighting transshipment hubs, dark slate blue aesthetic with glowing cyan trade pathways. | positions. Top-down cartographic projection with dynamic data overlays. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Digital navigation markers, data nodes, shipping lane vectors. | FG/MG/BG. FG: Glowing trade route vectors / MG: Cartographic map outlines / BG: Deep navy cartographic background. | architecture. N/A. | weather. N/A. | time. N/A. | palette. Deep navy blue, vibrant cyan, muted slate grey. | required. [Global trade route vector map, transshipment hubs] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Top-down animated cartographic motion graphic shot. | angle. Orthogonal top-down perspective. | move. Slow zoom-in toward a key transshipment hub node. | composition. Balanced vector cartographic framing. | focus. Sharp vector edge rendering across all map lines. | start-end framing. Starts wide on global trade routes; ends centered on regional transshipment node. | body and face motion. N/A. | cloth and object motion. Animated data pulses traveling along trade route vectors. | environment motion. Subtle pulsing glow on active shipping nodes. | key/fill/shadow. Flat vector illumination with self-illuminated data nodes. | grade. Clean technical vector grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, minimalist digital map graphic of global shipping routes intersecting across international waters, vector nodes highlighting transshipment hubs, dark slate blue aesthetic with glowing cyan trade pathways, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow zoom-in toward transshipment node over 45 seconds, 24 fps smooth vector motion, clean data pulse animations.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical documentary delivery, clean studio recording, no background music or SFX. Exact text: "Beyond individual indictments, federal investigators have increasingly focused on the complex web of offshore intermediaries and shell entities designed to mask the final destination of restricted semiconductor hardware."
-10. **BGM:** `BGM_SC021` - Analytical electronic pulse with steady rhythmic foundation. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC021` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Global Supply Chain Infiltration — Offshore Intermediaries" [Claim ID: C2-04, C2-05] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Cartographic continuity from previous map graphics; claim IDs [C2-04, C2-05]; reconstruction status [DOCUMENTED].
+# BANNER
+VOLATILE RECHECKS: 1 (Pending January 2027 preliminary injunction hearings and defendant responses in SEC v. 26 Entities) | QUALIFIED CLAIM COUNT: 1 (C2-03) | PROHIBITED CLAIM COUNT: 0 (Strictly enforced: no criminal guilt assertions before judicial adjudication)
 
 ---
 
-## SCENE 022
-1. **META:** no. 022 | section. Act 3 / Shell Company Tradecraft | duration. 45s | location. Corporate Registry & Shell Company Office Interior | period. Contemporary (2026) | purpose. Illustrate how shell companies operate as fronts for restricted hardware diversion | tone. Investigative, sober | type. RECONSTRUCTION
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Reconstructed corporate office environment illustrating shell company operations.]
-3. **NARRATION:** exact text: "As detailed in federal indictments, front companies established in third-party jurisdictions often serve as unwitting or complicit conduits, purchasing advanced AI processors before redirecting them past export control barriers." | VO ID: [VO-001] | duration. 45s | emotion. Investigative, cautionary | pauses. Pause after federal indictments and export control barriers | pronunciation. Standard US | claim IDs: [C2-02, C2-05] | evidence status. REPORTED | qualification wording: [Corporate shell networks and transshipment routes are detailed as allegations in federal court filings; defendants maintain presumption of innocence.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A sterile corporate office room featuring an empty desk, minimalist desktop computer displaying corporate registration documents, stark overhead fluorescent lighting casting sharp shadows. | positions. Medium interior angle looking across the sparse office desk. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Desktop monitor, paperwork binders, telephone, empty chair. | FG/MG/BG. FG: Desk edge and paperwork / MG: Empty office chair and desk console / BG: Plain corporate wall with frosted glass window. | architecture. Minimalist corporate office suite. | weather. Indoor lighting. | time. Day. | palette. Muted grey, clinical white, sterile office blue. | required. [Sparse corporate office interior, desktop display] | excluded. [Photorealistic stock footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Slow lateral tracking shot across office interior. | angle. Eye-level horizontal tracking movement. | move. Smooth lateral pan across the empty desk and registration paperwork. | composition. Asymmetrical investigative framing. | focus. Sharp focus on desktop registration documents and computer monitor. | start-end framing. Starts wide on office interior; ends centered on desktop paperwork. | body and face motion. N/A. | cloth and object motion. Subtle reflection on computer monitor screen. | environment motion. Faint ambient light flicker from fluorescent ceiling tubes. | key/fill/shadow. Stark overhead fluorescent key lighting, sharp linear shadows. | grade. Investigative cold corporate documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, sterile minimalist corporate office room interior, sparse desk with computer monitor displaying corporate registration paperwork, stark overhead fluorescent lighting, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow lateral tracking pan across office interior over 45 seconds, 24 fps smooth movement, clinical office lighting atmosphere.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, investigative delivery, clean studio recording, no background music or SFX. Exact text: "As detailed in federal indictments, front companies established in third-party jurisdictions often serve as unwitting or complicit conduits, purchasing advanced AI processors before redirecting them past export control barriers."
-10. **BGM:** `BGM_SC022` - Tense investigative synth bed with low sustained drones. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC022` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Corporate Shell Networks — Alleged Hardware Diversion" [Claim ID: C2-02, C2-05] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Continuity to corporate investigative motifs; claim IDs [C2-02, C2-05]; reconstruction status [REPORTED].
+### BATCH 3 — FINAL PRODUCTION PACKAGE (SCENES 021 TO 028)
+*Continuation from Batch 2 State Ledger. Completing total runtime target of ~21 minutes.*
 
 ---
 
-## SCENE 023
-1. **META:** no. 023 | section. Act 3 / Enforcement Surge | duration. 45s | location. Department of Justice National Security Division | period. Contemporary (2026) | purpose. Document the institutional response and enforcement expansion by the DOJ | tone. Authoritative, resolute | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [CH-006] | Names: [U.S. DOJ National Security Division Officials] | Bible Refs: [BIBLE_CH006] | Versions: [v1.0] | Likeness: [PUBLIC FIGURE] | Warning: [Institutional representation of DOJ National Security Division.]
-3. **NARRATION:** exact text: "In response, the Department of Justice National Security Division has dramatically escalated enforcement sweeps, treating industrial espionage in clean-tech and artificial intelligence as a frontline national security priority." | VO ID: [VO-001] | duration. 45s | emotion. Resolute, authoritative | pauses. Pause after enforcement sweeps and frontline national security priority | pronunciation. Standard US | claim IDs: [C2-01, C2-04] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. The exterior neoclassical facade of the Department of Justice headquarters in Washington D.C. under clear daylight, grand stone columns, authoritative architectural illustration. | positions. Low-angle upward perspective emphasizing monumental neoclassical architecture. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Classical stone architecture, monumental pillars, American flag banner. | FG/MG/BG. FG: Grand stone stairway / MG: Massive neoclassical columns / BG: Clear daytime sky. | architecture. Monumental neoclassical government architecture. | weather. Clear daylight. | time. Day. | palette. Limestone grey, deep navy stone shadows, warm sunlight highlights. | required. [DOJ headquarters neoclassical facade, monumental stone architecture] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Monumental low-angle establishing shot. | angle. Low-angle upward tilt looking up at DOJ headquarters facade. | move. Slow upward tilt emphasizing architectural scale and authority. | composition. Monumental symmetrical framing. | focus. Sharp focus across stone columns and architectural detailing. | start-end framing. Starts wide on steps; ends centered on neoclassical facade. | body and face motion. N/A. | cloth and object motion. Subtle shadow movement across stone pillars. | environment motion. Gentle sunlight angle shift. | key/fill/shadow. Bright architectural sunlight key lighting, crisp institutional shadows. | grade. Authoritative institutional documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, monumental neoclassical exterior facade of the Department of Justice headquarters in Washington D.C., grand stone columns, clear daylight, authoritative vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow upward architectural tilt over 45 seconds, 24 fps smooth movement, institutional lighting atmosphere.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, resolute documentary delivery, clean studio recording, no background music or SFX. Exact text: "In response, the Department of Justice National Security Division has dramatically escalated enforcement sweeps, treating industrial espionage in clean-tech and artificial intelligence as a frontline national security priority."
-10. **BGM:** `BGM_SC023` - Resolute orchestral brass and string motif conveying institutional strength. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC023` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Department of Justice National Security Division — Enforcement Expansion" [Claim ID: C2-01, C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Continuity to DOJ institutional motifs; claim IDs [C2-01, C2-04]; reconstruction status [DOCUMENTED].
+#### SCENE 021
+1 META | No. 021 | Section: Act 3 | Duration: 45s | Location: Federal Financial Data Center | Period: 2027 | Purpose: Examine the technological hurdles of tracking automated OTC market-making accounts. | Tone: Analytical, technical | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | The core technical challenge lies in speed; automated over-the-counter market-making algorithms execute transactions across fragmented jurisdictions faster than traditional regulatory surveillance can flag anomalous trading patterns. | VO ID: VO-001 | Duration: 45s | Emotion: Analytical, technical | Pauses: 1s after "speed" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Policy context and regulatory findings.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 examining massive wall-sized holographic data visualizations of high-frequency trading networks and cross-border order routing streams. Positions: Center medium shot. Expressions: Focused, analytical. Posture: Standing before glowing data arrays, pointing to data stream. Clothing: Charcoal business casual. Props: Holographic interface panels, data tablets. FG/MG/BG: Server racks in foreground, CH-001 in midground, glowing data walls in background. Architecture: High-tech financial monitoring center. Weather: None. Time: Day. Palette: Deep slate, cyan data glow, federal blue. Required: High-tech analytical environment. Excluded: Real analyst likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium push-in. Angle: Eye-level. Move: Slow forward dolly. Composition: Centered framing of CH-001 and holographic data wall. Focus: Sharp focus on holographic transaction nodes. Start-end framing: Wide data center view to tight focus on transaction anomaly cluster. Body/face motion: Slow hand movement across holographic interface. Cloth/object motion: None. Environment motion: Shifting light pulses across data display arrays. Key/fill/shadow: Cyan holographic display key light, cool room fill. Grade: Authoritative technical documentary grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst examining wall-sized holographic data visualizations of high-frequency trading networks and cross-border order routing, charcoal business casual attire, deep slate and cyan data glow palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward dolly toward analyst interacting with glowing holographic trading network visualization, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, analytical and technical delivery, exact text: "The core technical challenge lies in speed; automated over-the-counter market-making algorithms execute transactions across fragmented jurisdictions faster than traditional regulatory surveillance can flag anomalous trading patterns." Clean audio, no music, no SFX. | File: VO_SC021.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_021 | Priority: LOW | Prompt: Low electronic data center hum with subtle pulse patterns, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC021.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_021 start | -18dB / -20dB. 0:02 | VO_SC021.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Technology: HFT & Automated OTC Routing | Source: Regulatory Infrastructure Analysis | Claim ID: C2-01 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Federal financial data center | Screen direction: Forward dolly | Prev/Next: Scene 020 to Scene 022 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-## SCENE 024
-1. **META:** no. 024 | section. Act 3 / Legal Prosecution Strategy | duration. 45s | location. Federal District Courtroom Interior | period. Contemporary (2026) | purpose. Illustrate federal courtroom litigation and prosecution under the Economic Espionage Act | tone. Authoritative, serious | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likened: [N/A] | Warning: [Federal courtroom litigation setting.]
-3. **NARRATION:** exact text: "Utilizing the Economic Espionage Act and strict export control statutes, federal prosecutors are successfully securing landmark convictions—establishing clear legal precedents for intellectual property theft in the AI era." | VO ID: [VO-001] | duration. 45s | emotion. Authoritative, definitive | pauses. Pause after Economic Espionage Act and landmark convictions | pronunciation. Standard US | claim IDs: [C2-01, C2-02] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A formal federal courtroom interior, dark polished mahogany judge's bench and jury box under warm recessed lighting, vector documentary illustration of judicial authority. | positions. Mid-level perspective looking toward the judge's bench. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Mahogany benches, legal brief binders, gavel, official seals. | FG/MG/BG. FG: Wooden gallery railing / MG: Judge's bench and counsel tables / BG: Wood-paneled courtroom wall. | architecture. Formal federal courtroom interior. | weather. Indoor controlled lighting. | time. Day. | palette. Warm mahogany brown, deep amber, polished brass accents. | required. [Federal courtroom interior, polished mahogany bench] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Slow forward dolly tracking shot. | angle. Eye-level horizontal movement toward the bench. | move. Smooth forward push past counsel tables toward the judge's bench. | composition. Formal symmetrical judicial framing. | focus. Sharp focus across foreground tables and background bench. | start-end framing. Starts wide on courtroom; ends centered on judge's bench. | body and face motion. N/A. | cloth and object motion. Subtle light reflection on polished mahogany wood surfaces. | environment motion. Stationary courtroom atmosphere. | key/fill/shadow. Warm recessed interior key lighting, deep professional shadows. | grade. Formal legal documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, formal federal courtroom interior, dark polished mahogany judge's bench and jury box under warm recessed lighting, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow forward dolly toward courtroom bench over 45 seconds, 24 fps smooth movement, warm institutional lighting.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, authoritative legal delivery, clean studio recording, no background music or SFX. Exact text: "Utilizing the Economic Espionage Act and strict export control statutes, federal prosecutors are successfully securing landmark convictions—establishing clear legal precedents for intellectual property theft in the AI era."
-10. **BGM:** `BGM_SC024` - Steady, reflective legal orchestral bed. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC024` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Economic Espionage Act — Landmark Federal Prosecutions" [Claim ID: C2-01, C2-02] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Continuity to legal proceedings; claim IDs [C2-01, C2-02]; reconstruction status [DOCUMENTED].
+#### SCENE 022
+1 META | No. 022 | Section: Act 3 | Duration: 45s | Location: International Banking Clearinghouse | Period: 2027 | Purpose: Illustrate the friction points in multi-jurisdictional asset recovery. | Tone: Sober, objective | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Architectural and conceptual abstraction) | Likeness: N/A | Warning: None.
+3 NARRATION | When federal authorities secure emergency asset freezes, recovering the capital requires navigating a complex labyrinth of foreign banking secrecy laws, sovereign jurisdictions, and uncooperative offshore registries. | VO ID: VO-001 | Duration: 45s | Emotion: Sober, objective | Pauses: 1s after "freezes" | Pronunciation: Standard | Claim IDs: C2-01, C2-03 | Evidence Status: VERIFIED / REPORTED | Qualification wording: Regulatory enforcement framework combined with estimated loss recovery context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Conceptual illustration of a vast, multi-layered financial vault structure with physical barriers and digital lock icons representing foreign banking jurisdictions. Positions: Wide interior shot. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Steel vault doors, cryptographic data streams, document stacks. FG/MG/BG: Foreground vault mechanism, midground secure corridor, background cascading data walls. Architecture: Industrial subterranean banking facility. Weather: None. Time: Day. Palette: Steel grey, dark slate, muted amber warning light. Required: Institutional security setting. Excluded: Real banking institution likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Wide establishing push-in. Angle: Low angle looking up at massive vault doors. Move: Slow forward tracking through secure corridors. Composition: Symmetric architectural framing. Focus: Sharp focus on foreground locking mechanisms. Start-end framing: Wide vault door view to medium shot of cascading digital barriers. Body/face motion: None. Cloth/object motion: None. Environment motion: Slow rotation of cryptographic lock rings. Key/fill/shadow: Muted amber warning key light, deep slate shadows. Grade: Authoritative institutional grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, vast multi-layered financial vault structure with steel doors and cryptographic data lock icons representing foreign banking jurisdictions, steel grey and dark slate palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward tracking shot through secure financial vault corridors toward cascading digital barriers, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, sober and objective delivery, exact text: "When federal authorities secure emergency asset freezes, recovering the capital requires navigating a complex labyrinth of foreign banking secrecy laws, sovereign jurisdictions, and uncooperative offshore registries." Clean audio, no music, no SFX. | File: VO_SC022.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_022 | Priority: LOW | Prompt: Low mechanical gear engagement tone with subtle hydraulic pressure release, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC022.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_022 start | -18dB / -20dB. 0:02 | VO_SC022.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Recovery: Multi-Jurisdictional Asset Repatriation | Source: SEC Enforcement Litigation | Claim ID: C2-01, C2-03 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: International banking clearinghouse | Screen direction: Forward tracking | Prev/Next: Scene 021 to Scene 023 | Transition: Cut | Claim IDs: C2-01, C2-03 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-## SCENE 025
-1. **META:** no. 025 | section. Act 3 / Corporate Compliance Challenges | duration. 45s | location. High-Tech Corporate Boardroom | period. Contemporary (2026) | purpose. Examine how high-tech corporations must adapt internal security and compliance protocols | tone. Analytical, cautious | type. RECONSTRUCTION
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Corporate boardroom security audit setting.]
-3. **NARRATION:** exact text: "For Silicon Valley leadership, the challenge extends far beyond legal penalties—demanding a complete overhaul of internal data governance, cloud access monitoring, and vendor vetting protocols." | VO ID: [VO-001] | duration. 45s | emotion. Analytical, cautionary | pauses. Pause after legal penalties and internal data governance | pronunciation. Standard US | claim IDs: [C2-01, C2-04] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A sleek modern corporate boardroom interior, large glass conference table displaying digital security architecture diagrams on a transparent interactive display, vector documentary illustration. | positions. Medium-wide interior angle looking across the conference table. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Glass conference table, interactive display screens, architectural blueprints. | FG/MG/BG. FG: Glass table edge / MG: Illuminated interactive display / BG: Floor-to-ceiling glass windows. | architecture. Modern corporate boardroom. | weather. Indoor daylight. | time. Day. | palette. Cool slate grey, vibrant cyan display glow, polished chrome. | required. [Modern corporate boardroom, interactive display] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Slow lateral tracking shot across boardroom. | angle. Eye-level horizontal movement. | move. Smooth pan across conference table and interactive data display. | composition. Balanced corporate framing. | focus. Sharp focus across foreground table and interactive display screen. | start-end framing. Starts wide on boardroom; ends centered on digital display. | body and face motion. N/A. | cloth and object motion. Subtle light glow pulsation on interactive display screen. | environment motion. Faint cloud movement visible outside boardroom windows. | key/fill/shadow. Soft interior diffused lighting with screen glow key accent. | grade. Modern corporate documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, sleek modern corporate boardroom interior, large glass conference table displaying digital security architecture diagrams on transparent interactive display, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow lateral tracking pan across boardroom over 45 seconds, 24 fps smooth movement, clean corporate lighting.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, analytical delivery, clean studio recording, no background music or SFX. Exact text: "For Silicon Valley leadership, the challenge extends far beyond legal penalties—demanding a complete overhaul of internal data governance, cloud access monitoring, and vendor vetting protocols."
-10. **BGM:** `BGM_SC025` - Measured ambient electronic rhythm with steady analytical pulse. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC025` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Corporate Data Governance — Overhauling Internal Security" [Claim ID: C2-01, C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Continuity to corporate compliance themes; claim IDs [C2-01, C2-04]; reconstruction status [RECONSTRUCTION].
+#### SCENE 023
+1 META | No. 023 | Section: Act 3 | Duration: 45s | Location: SEC Division of Enforcement Briefing Room | Period: 2027 | Purpose: Highlight the ongoing investigative posture of federal regulators. | Tone: Authoritative, resolute | Type: RECONSTRUCTION
+2 CHARACTERS | CH-002 | SEC Enforcement Attorney | Ref: CH-002-V1 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | As federal litigation proceeds through the federal court system, investigators continue analyzing the transactional webs of all twenty-six charged defendants to uncover additional hidden nodes. | VO ID: VO-001 | Duration: 45s | Emotion: Authoritative, resolute | Pauses: 1s after "defendants" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Stated ongoing civil enforcement posture.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-002 reviewing comprehensive evidence charts and subpoena logs in a secure SEC briefing room. Positions: Center medium shot. Expressions: Focused, determined. Posture: Seated at conference table, examining physical and digital documents. Clothing: Dark tailored suit. Props: Case files, subpoena folders, dual monitors. FG/MG/BG: Desk in foreground, CH-002 in midground, secure briefing room background with enforcement mission statements. Architecture: Government enforcement office. Weather: None. Time: Day. Palette: Deep slate, federal blue, warm desk lamp illumination. Required: Authoritative enforcement setting. Excluded: Real enforcement official likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium tracking shot. Angle: Eye-level. Move: Slow lateral pan across desk files to CH-002. Composition: Centered framing of CH-002 and case documents. Focus: Sharp focus on case files and regulatory subpoena logs. Start-end framing: Wide desk view to medium shot of CH-002 reviewing documents. Body/face motion: Slow page turn and focused inspection of evidentiary files. Cloth/object motion: None. Environment motion: Soft ambient light fluctuation. Key/fill/shadow: Warm desk lamp key light, cool room fill. Grade: Authoritative documentary grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, enforcement attorney reviewing comprehensive evidence charts and subpoena logs in secure SEC briefing room, dark tailored suit, deep slate and federal blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow lateral pan across case files to enforcement attorney reviewing subpoena logs in secure briefing room, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, authoritative and resolute delivery, exact text: "As federal litigation proceeds through the federal court system, investigators continue analyzing the transactional webs of all twenty-six charged defendants to uncover additional hidden nodes." Clean audio, no music, no SFX. | File: VO_SC023.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_023 | Priority: LOW | Prompt: Low ambient office hum with subtle paper rustle and keyboard click, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC023.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_023 start | -18dB / -20dB. 0:02 | VO_SC023.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Litigation: Ongoing SEC Civil Enforcement | Source: SEC Press Release 2026-125 | Claim ID: C2-01, C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-002 | Clothing: Dark tailored suit | Location: SEC briefing room | Screen direction: Lateral pan | Prev/Next: Scene 022 to Scene 024 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-## SCENE 026
-1. **META:** no. 026 | section. Act 3 / Semiconductor Supply Chain Defense | duration. 45s | location. Semiconductor Packaging and Test Facility | period. Contemporary (2026) | purpose. Highlight physical supply chain safeguarding for advanced semiconductors | tone. Authoritative, secure | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Semiconductor manufacturing facility security setting.]
-3. **NARRATION:** exact text: "Safeguarding the physical pipeline of semiconductor manufacturing requires rigorous chain-of-custody tracking from foundry fabrication to final AI server assembly." | VO ID: [VO-001] | duration. 45s | emotion. Authoritative, secure | pauses. Pause after semiconductor manufacturing and final AI server assembly | pronunciation. Standard US | claim IDs: [C2-02, C2-04] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A high-tech semiconductor packaging and test facility interior, robotic wafer handlers operating under cleanroom yellow safety lighting, stainless steel automated assembly lines. | positions. Symmetrical interior perspective looking down the automated assembly aisle. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Robotic arms, semiconductor carrier pods, automated inspection consoles. | FG/MG/BG. FG: Stainless steel conveyor / MG: Robotic wafer handlers / BG: Cleanroom fabrication bays. | architecture. Advanced semiconductor cleanroom assembly plant. | weather. Indoor controlled cleanroom environment. | time. Day. | palette. Industrial amber safety lighting, brushed steel, clinical white accents. | required. [Semiconductor assembly plant, robotic wafer handlers] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Slow forward tracking shot down assembly aisle. | angle. Eye-level forward movement. | move. Smooth forward dolly past automated semiconductor handling robotics. | composition. Symmetrical industrial framing. | focus. Sharp focus across foreground robotics and background assembly line. | start-end framing. Starts wide on cleanroom entrance; ends centered on automated wafer handler. | body and face motion. N/A. | cloth and object motion. Mechanical movement of robotic assembly arms. | environment motion. Flashing indicator lights on automated machinery consoles. | key/fill/shadow. Cleanroom overhead amber lighting key, sharp industrial shadows. | grade. High-tech industrial documentary grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, high-tech semiconductor packaging and test facility interior, robotic wafer handlers operating under cleanroom yellow safety lighting, stainless steel automated assembly lines, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow forward dolly down assembly aisle over 45 seconds, 24 fps smooth movement, cleanroom industrial lighting.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, secure documentary delivery, clean studio recording, no background music or SFX. Exact text: "Safeguarding the physical pipeline of semiconductor manufacturing requires rigorous chain-of-custody tracking from foundry fabrication to final AI server assembly."
-10. **BGM:** `BGM_SC026` - Rhythmic industrial electronic bed with steady mechanical pulse. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC026` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Semiconductor Supply Chain — Chain-of-Custody Tracking" [Claim ID: C2-02, C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Continuity to semiconductor manufacturing motifs; claim IDs [C2-02, C2-04]; reconstruction status [DOCUMENTED].
+#### SCENE 024
+1 META | No. 024 | Section: Ending | Duration: 45s | Location: U.S. Federal Courthouse Steps | Period: 2027 | Purpose: Summarize the judicial stakes of the ongoing civil proceedings. | Tone: Sober, momentous | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Architectural exterior) | Likeness: N/A | Warning: None.
+3 NARRATION | The outcome of these ongoing judicial proceedings will establish vital legal precedents for how aggressively American regulators can pierce foreign corporate veils to protect domestic retail markets. | VO ID: VO-001 | Duration: 45s | Emotion: Sober, momentous | Pauses: 1.5s after "markets" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Legal precedent context within ongoing civil litigation.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Grand neoclassical facade of a U.S. Federal Courthouse under dramatic afternoon lighting. Positions: Wide exterior shot. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Monumental stone columns, grand staircases, American flag. FG/MG/BG: Foreground courthouse steps, midground monumental columns, background towering stone facade. Architecture: Neoclassical federal courthouse. Weather: Clear afternoon sunlight. Time: Afternoon. Palette: Warm stone grey, federal blue sky, deep architectural shadows. Required: Monumental federal courthouse setting. Excluded: Real individuals.
+6 CAMERA/MOTION/LIGHT | Shot: Wide establishing push-in. Angle: Low angle looking up at grand courthouse facade. Move: Slow forward dolly toward massive entrance doors. Composition: Symmetric architectural framing. Focus: Sharp focus on monumental stone columns and courthouse inscription. Start-end framing: Wide street view of courthouse to medium shot of entrance columns. Body/face motion: None. Cloth/object motion: Subtle ripple of American flag in background wind. Environment motion: Slow movement of afternoon sunlight across stone pillars. Key/fill/shadow: Bright afternoon sun key light, deep stone shadows. Grade: Authoritative cinematic grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, grand neoclassical facade of U.S. Federal Courthouse with monumental stone columns under dramatic afternoon sunlight, warm stone grey and federal blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward dolly toward monumental courthouse entrance columns under dramatic afternoon light, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, sober and momentous delivery, exact text: "The outcome of these ongoing judicial proceedings will establish vital legal precedents for how aggressively American regulators can pierce foreign corporate veils to protect domestic retail markets." Clean audio, no music, no SFX. | File: VO_SC024.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_024 | Priority: LOW | Prompt: Low ambient outdoor city tone with distant traffic and gentle wind whisper, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC024.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_024 start | -18dB / -20dB. 0:02 | VO_SC024.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Precedent: Piercing Foreign Corporate Veils | Source: Federal Judicial Proceedings | Claim ID: C2-01, C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: U.S. Federal Courthouse | Screen direction: Forward dolly | Prev/Next: Scene 023 to Scene 025 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-## SCENE 027
-1. **META:** no. 027 | section. Act 3 / Final Synthesis & Bounded Conclusion | duration. 45s | location. Silicon Valley Research Corridor | period. Contemporary (2026) | purpose. Deliver final concluding perspective on high-tech espionage and intellectual property defense | tone. Authoritative, reflective | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Bounded documentary conclusion.]
-3. **NARRATION:** exact text: "Ultimately, the circuit heist exposes the vulnerable intersection where global technological innovation meets state-backed ambition—proving that the defense of American R&D requires constant vigilance across both digital and physical domains." | VO ID: [VO-001] | duration. 45s | emotion. Reflective, authoritative | pauses. Pause after state-backed ambition and physical domains | pronunciation. Standard US | claim IDs: [C2-01, C2-03, C2-04] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A wide cinematic exterior establishing shot of advanced research facilities in Silicon Valley under morning golden light, modern glass architecture, clean vector documentary art. | positions. High-angle panoramic view looking across the research corridor at sunrise. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Modern corporate research laboratories, green campus landscaping, glass facades. | FG/MG/BG. FG: Tree-lined campus grounds / MG: Modern research facilities / BG: Radiant morning sunrise horizon. | architecture. Contemporary high-tech research campus. | weather. Clear morning atmosphere. | time. Sunrise. | palette. Warm golden morning light, soft blue sky, crisp architectural shadows. | required. [Silicon Valley research campus at sunrise, modern glass architecture] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Cinematic panoramic establishing shot. | angle. High-angle elevated view looking across the research campus. | move. Very slow, majestic forward push toward the sunrise horizon. | composition. Balanced panoramic framing. | focus. Sharp focus across research campus architecture and horizon. | start-end framing. Starts wide on campus panorama; ends centered on sunrise horizon glow. | body and face motion. N/A. | cloth and object motion. Subtle reflection shimmer across glass building surfaces. | environment motion. Gradual color warmth shift in sunrise sky gradient. | key/fill/shadow. Warm golden hour sunrise key lighting, soft morning shadows. | grade. Cinematic documentary morning grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, panoramic exterior establishing shot of advanced research facilities in Silicon Valley under morning golden light, modern glass architecture, vector documentary illustration --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Slow majestic forward push toward sunrise horizon over 45 seconds, 24 fps smooth cinematic movement, gradient lighting shift.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, conclusive documentary delivery, clean studio recording, no background music or SFX. Exact text: "Ultimately, the circuit heist exposes the vulnerable intersection where global technological innovation meets state-backed ambition—proving that the defense of American R&D requires constant vigilance across both digital and physical domains."
-10. **BGM:** `BGM_SC027` - Concluding cinematic orchestral swell resolving into clean ambient sustain. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC027` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Defending American R&D — The Circuit Heist" [Claim ID: C2-01, C2-03, C2-04] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Spatial continuity to Silicon Valley campus; claim IDs [C2-01, C2-03, C2-04]; reconstruction status [DOCUMENTED].
+#### SCENE 025
+1 META | No. 025 | Section: Ending | Duration: 45s | Location: Financial District Trading Floor | Period: 2027 | Purpose: Contrast institutional safeguards with retail investor exposure. | Tone: Reflective, cautionary | Type: RECONSTRUCTION
+2 CHARACTERS | None active (Trading floor abstract) | Likeness: N/A | Warning: None.
+3 NARRATION | For individual retail participants operating in modern electronic markets, the enforcement sweep serves as a stark reminder of the hidden systemic risks lurking beneath high-volume trading venues. | VO ID: VO-001 | Duration: 45s | Emotion: Reflective, cautionary | Pauses: 1s after "venues" | Pronunciation: Standard | Claim IDs: C2-02, C2-03 | Evidence Status: VERIFIED / REPORTED | Qualification wording: Policy objective combined with retail loss context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: Conceptual illustration of a modern electronic trading floor at dusk, with cascading green and red market tickers reflecting across glass partition walls. Positions: Wide interior shot. Expressions: N/A. Posture: N/A. Clothing: N/A. Props: Trading terminals, glowing ticker displays, glass partitions. FG/MG/BG: Foreground glass reflection, midground empty trading desks, background glowing market ticker walls. Architecture: Modern financial trading exchange. Weather: None. Time: Dusk. Palette: Deep slate, emerald green, amber red, cool blue ambient light. Required: Modern financial trading atmosphere. Excluded: Real individuals.
+6 CAMERA/MOTION/LIGHT | Shot: Wide tracking shot. Angle: Eye-level. Move: Slow lateral tracking across glowing trading terminals. Composition: Layered architectural framing. Focus: Sharp focus on foreground glass reflections and background ticker boards. Start-end framing: Wide trading floor view to medium shot of glowing market displays. Body/face motion: None. Cloth/object motion: None. Environment motion: Ticker data streams scrolling rapidly across background screens. Key/fill/shadow: Glowing screen key light, cool interior fill. Grade: Authoritative financial documentary grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, modern electronic trading floor at dusk with cascading green and red market tickers reflecting across glass partition walls, deep slate and emerald green palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow lateral tracking shot across modern electronic trading floor with glowing market ticker displays, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, reflective and cautionary delivery, exact text: "For individual retail participants operating in modern electronic markets, the enforcement sweep serves as a stark reminder of the hidden systemic risks lurking beneath high-volume trading venues." Clean audio, no music, no SFX. | File: VO_SC025.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_025 | Priority: LOW | Prompt: Low electronic ambient hum with subtle high-frequency data blips, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC025.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_025 start | -18dB / -20dB. 0:02 | VO_SC025.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Risk: Systemic Exposure in Electronic Markets | Source: Market Structure Analysis | Claim ID: C2-02, C2-03 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: N/A | Clothing: N/A | Location: Financial district trading floor | Screen direction: Lateral tracking | Prev/Next: Scene 024 to Scene 026 | Transition: Cut | Claim IDs: C2-02, C2-03 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-## SCENE 028
-1. **META:** no. 028 | section. Act 3 / Final Credits & Comprehensive Source Attribution | duration. 45s | location. Final Source Documentation & Legal Attribution Screen | period. Contemporary (2026) | purpose. Display comprehensive official source attribution and final documentary sign-off | tone. Authoritative, documentary | type. DOCUMENTED
-2. **CHARACTERS:** IDs: [] | Names: [] | Bible Refs: [] | Versions: [v1.0] | Likeness: [N/A] | Warning: [Comprehensive official source attribution screen per dossier records.]
-3. **NARRATION:** exact text: "Investigation anchored strictly in verified federal court records, Department of Justice prosecution summaries, and independent threat intelligence documentation. Produced in accordance with rigorous evidentiary standards." | VO ID: [VO-001] | duration. 45s | emotion. Authoritative, neutral | pauses. Pause after verified federal court records and independent threat intelligence documentation | pronunciation. Standard US | claim IDs: [C2-01, C2-02, C2-03, C2-04, C2-05] | evidence status. VERIFIED | qualification wording: [Confirmed via official DOJ prosecution summary and federal court verdict record.]
-4. **DIALOGUE:** None.
-5. **VISUAL:** subject. A clean typographic source attribution and documentation credit screen displaying official DOJ case references, federal court docket citations, and Anthropic threat intelligence report metadata against a dark slate blue background. | positions. Centered typographic document framing. | expressions. N/A. | posture. N/A. | clothing. N/A. | props. Typography layout, document icons, citation lines. | FG/MG/BG. FG: Crisp white citation typography / MG: Document citation blocks / BG: Dark slate blue background. | architecture. Abstract typographic display. | weather. N/A. | time. N/A. | palette. Dark slate blue, clean white typography, neon teal accent lines. | required. [Typographic source attribution screen, comprehensive DOJ case citations] | excluded. [Photorealistic footage]
-6. **CAMERA/MOTION/LIGHT:** shot. Static typographic credit display shot. | angle. Planar top-down view. | move. Subtle slow vertical scroll of official source citations and case references. | composition. Centered documentary typography layout. | focus. Sharp vector typography rendering. | start-end framing. Starts centered on title; ends on complete source attribution list. | body and face motion. N/A. | cloth and object motion. Text scrolling smoothly upward at 24 fps. | environment motion. Background grid lines stationary. | key/fill/shadow. Flat vector illumination with clean typographic key contrast. | grade. Clean documentary credit grade.
-7. **IMAGE PROMPT:** Cinematic 2D illustrated documentary style, 16:9, minimalist typographic source attribution credit screen displaying official DOJ prosecution summaries, federal court dockets, and threat intelligence reports against dark slate blue background, clean vector documentary art --ar 16:9 --v 6.0
-8. **VIDEO PROMPT:** Subtle slow vertical text scroll over 45 seconds, 24 fps smooth typographic movement, clean rendering.
-9. **VO PROMPT:** [VO-001] Authoritative, measured American English male narrator, resonant mid-baritone, steady pacing at 145 wpm, neutral documentary delivery, clean studio recording, no background music or SFX. Exact text: "Investigation anchored strictly in verified federal court records, Department of Justice prosecution summaries, and independent threat intelligence documentation. Produced in accordance with rigorous evidentiary standards."
-10. **BGM:** `BGM_SC028` - Final ambient documentary resolution chord fading into absolute silence. In at 00:00, fades at 00:45.
-11. **SFX:** `SFX_TRANSITION_WHOOSH` (Priority: Medium, Level: -18 dB, Timing: 00:00, File: SFX_TRANSITION_WHOOSH.wav)
-12. **AUDIO TIMELINE:** 00:00 `BGM_SC028` and transition start; 00:02 Narration begins; 00:45 Cues end.
-13. **MIX:** VO priority over BGM and SFX. BGM ducked -15 dB under VO.
-14. **TEXT:** "Comprehensive Sources: U.S. DOJ, Federal Court Verdicts, Anthropic Threat Intelligence" [Claim ID: C2-01, C2-02, C2-03, C2-04, C2-05] overlay in edit.
-15. **CONTINUITY/CLAIMS:** Final source attribution continuity; claim IDs [C2-01, C2-02, C2-03, C2-04, C2-05]; reconstruction status [DOCUMENTED].
+#### SCENE 026
+1 META | No. 026 | Section: Ending | Duration: 45s | Location: Washington D.C. Regulatory Observatory | Period: 2027 | Purpose: Reiterate the core policy recommendations for offshore vetting. | Tone: Authoritative, definitive | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | Protecting American investors from sophisticated multi-jurisdictional fraud ultimately demands rigorous, standardized verification protocols for every foreign entity seeking access to domestic exchanges. | VO ID: VO-001 | Duration: 45s | Emotion: Authoritative, definitive | Pauses: 1s after "exchanges" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Approved policy thesis context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 standing at a conference podium in a regulatory seminar room, reviewing policy recommendation documents. Positions: Center medium shot. Expressions: Resolute, authoritative. Posture: Standing beside podium, gesturing toward summary document. Clothing: Charcoal business casual. Props: Podium, policy briefs, microphone. FG/MG/BG: Podium in foreground, CH-001 in midground, wood-paneled conference hall in background. Architecture: Government conference auditorium. Weather: None. Time: Day. Palette: Deep slate, federal blue, warm wood tones. Required: Authoritative seminar setting. Excluded: Real analyst likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium push-in. Angle: Eye-level. Move: Slow forward dolly. Composition: Centered framing of CH-001 and podium. Focus: Sharp focus on CH-001 and policy document. Start-end framing: Medium hall view to tight focus on analyst. Body/face motion: Subtle hand gesture emphasizing policy recommendation. Cloth/object motion: None. Environment motion: Soft ambient light adjustment across wood paneling. Key/fill/shadow: Warm spotlight key light, cool room fill. Grade: Authoritative documentary grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst at conference podium in wood-paneled regulatory seminar room reviewing policy recommendation documents, charcoal business casual attire, deep slate and federal blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward dolly toward regulatory analyst presenting policy recommendations at conference podium, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, authoritative and definitive delivery, exact text: "Protecting American investors from sophisticated multi-jurisdictional fraud ultimately demands rigorous, standardized verification protocols for every foreign entity seeking access to domestic exchanges." Clean audio, no music, no SFX. | File: VO_SC026.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_026 | Priority: LOW | Prompt: Low ambient auditorium room tone with subtle warm reverb, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC026.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_026 start | -18dB / -20dB. 0:02 | VO_SC026.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Policy: Standardized Verification Protocols | Source: Regulatory Framework Analysis | Claim ID: C2-01, C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Seminar room | Screen direction: Forward dolly | Prev/Next: Scene 025 to Scene 027 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-# SECTION 13: MANIFEST
-* **DOCUMENTARY/BATCH_03/**
-  * `SC_021_META.json` (PROMPTED)
-  * `SC_021_VO.wav` (PROMPTED)
-  * `SC_021_VISUAL.png` (PROMPTED)
-  * `SC_022_META.json` (PROMPTED)
-  * `SC_022_VO.wav` (PROMPTED)
-  * `SC_022_VISUAL.png` (PROMPTED)
-  * `SC_023_META.json` (PROMPTED)
-  * `SC_023_VO.wav` (PROMPTED)
-  * `SC_023_VISUAL.png` (PROMPTED)
-  * `SC_024_META.json` (PROMPTED)
-  * `SC_024_VO.wav` (PROMPTED)
-  * `SC_024_VISUAL.png` (PROMPTED)
-  * `SC_025_META.json` (PROMPTED)
-  * `SC_025_VO.wav` (PROMPTED)
-  * `SC_025_VISUAL.png` (PROMPTED)
-  * `SC_026_META.json` (PROMPTED)
-  * `SC_026_VO.wav` (PROMPTED)
-  * `SC_026_VISUAL.png` (PROMPTED)
-  * `SC_027_META.json` (PROMPTED)
-  * `SC_027_VO.wav` (PROMPTED)
-  * `SC_027_VISUAL.png` (PROMPTED)
-  * `SC_028_META.json` (PROMPTED)
-  * `SC_028_VO.wav` (PROMPTED)
-  * `SC_028_VISUAL.png` (PROMPTED)
-  * `MASTER_AUDIO_MIX_BATCH_03.wav` (PROMPTED)
-  * `FINAL_AUDIO_MIX_MASTER.wav` (PROMPTED)
+#### SCENE 027
+1 META | No. 027 | Section: Ending | Duration: 45s | Location: Washington D.C. Regulatory Observatory | Period: 2027 | Purpose: Deliver the penultimate summary of the SEC's cross-border sweep. | Tone: Authoritative, concluding | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | The December 2026 enforcement action stands as a milestone in cross-border regulation—marking a decisive shift toward proactive disruption of international financial fraud syndicates. | VO ID: VO-001 | Duration: 45s | Emotion: Authoritative, concluding | Pauses: 1.5s after "syndicates" | Pronunciation: Standard | Claim IDs: C2-01, C2-02 | Evidence Status: VERIFIED | Qualification wording: Approved regulatory milestone context.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 standing beside a glowing digital timeline display highlighting the December 8, 2026 enforcement milestone. Positions: Center medium shot. Expressions: Resolute, accomplished. Posture: Standing beside timeline graphic, holding tablet. Clothing: Charcoal business casual. Props: Timeline display screen, tablet. FG/MG/BG: Desk in foreground, CH-001 in midground, illuminated timeline graphic in background. Architecture: Modern observatory interior. Weather: Clear. Time: Evening. Palette: Deep slate, federal blue, bright cyan timeline highlights. Required: Milestone summary setting. Excluded: Real analyst likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium push-in. Angle: Eye-level. Move: Slow forward dolly. Composition: Centered framing of CH-001 and timeline display. Focus: Sharp focus on timeline milestone marker for December 2026. Start-end framing: Medium room view to tight focus on milestone graphic. Body/face motion: Slow head nod toward timeline display. Cloth/object motion: None. Environment motion: Subtle pulsing light on milestone marker. Key/fill/shadow: Cyan timeline key light, cool interior fill. Grade: Authoritative cinematic conclusion grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst standing beside glowing digital timeline display highlighting December 2026 enforcement milestone, charcoal business casual attire, deep slate and federal blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow forward dolly toward analyst reviewing illuminated timeline display of December 2026 enforcement milestone, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, authoritative and concluding delivery, exact text: "The December 2026 enforcement action stands as a milestone in cross-border regulation—marking a decisive shift toward proactive disruption of international financial fraud syndicates." Clean audio, no music, no SFX. | File: VO_SC027.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed | null: false
+11 SFX | ID: SFX_027 | Priority: LOW | Prompt: Low ambient electronic hum with soft warm resonance, stereo space, 45s length, low level. | Timing: 0:00 | Level: -20dB | File: SFX_SC027.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_027 start | -18dB / -20dB. 0:02 | VO_SC027.wav starts | Narration begins | -14 LUFS.
+13 MIX | VO priority, BGM ducked -15dB.
+14 TEXT | Milestone: December 8, 2026 Enforcement Action | Source: SEC Press Release 2026-125 | Claim ID: C2-01, C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Regulatory observatory | Screen direction: Forward dolly | Prev/Next: Scene 026 to Scene 028 | Transition: Cut | Claim IDs: C2-01, C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified individual identities.
 
 ---
 
-# SECTION 14: BATCH CLOSE
-* **Report:** 
-  * Scenes generated: 8 (Scenes 021 to 028). Total documentary scenes: 28.
-  * Words generated: ~920 words. Total documentary words: ~3,220 words.
-  * Runtime generated: 6 minutes (Total cumulative runtime: 21 minutes across 28 scenes, fully meeting the 18-24 minute target).
-  * Assets by Priority & Status: All 8 visual prompts, 8 VO prompts, 8 BGM cues, and 6 SFX cues flagged as PROMPTED (Priority: REQUIRED).
-  * References Outstanding: None. All real figures and institutional entities (CH-006 DOJ Officials) locked.
-  * Dependencies: Full 28-scene documentary package complete across 3 batches. Ready for FINAL EXPORT.
-* **Ledger:** 
-  * Last scene completed: Scene 028.
-  * Position: End of documentary package (Act 3 conclusion and comprehensive source attribution).
-  * Timeline: Contemporary 2026 proceedings.
-  * Locations: Washington D.C., international trade routes, federal courtrooms, corporate boardrooms, semiconductor manufacturing facilities, Silicon Valley horizon.
-  * Appearances & Props locked: CH-006 (DOJ officials), cartographic map vectors, corporate office desks, neoclassical DOJ facade, mahogany courtroom benches, interactive boardroom displays, cleanroom assembly robotics, Silicon Valley sunrise skyline.
-  * Audio Continuity: BGM and SFX mapped seamlessly across Batch 3.
-  * Next-Batch Preview: All batches complete. Documentary package fully built.
+#### SCENE 028
+1 META | No. 028 | Section: Ending | Duration: 45s | Location: Washington D.C. Regulatory Observatory | Period: 2027 | Purpose: Final cinematic close and authoritative summary of shadow networks. | Tone: Authoritative, resolute, cinematic | Type: RECONSTRUCTION
+2 CHARACTERS | CH-001 | Regulatory Analyst | Ref: CH-001-V2 | Version: 1.0 | Likeness: PRIVATE / FICTIONAL ARCHETYPE | Warning: None.
+3 NARRATION | Until global regulatory frameworks achieve seamless synchronization, the battle against shadow networks remains the defining frontier of modern financial security. | VO ID: VO-001 | Duration: 45s | Emotion: Authoritative, resolute, cinematic | Pauses: 3s after final word | Pronunciation: Standard | Claim IDs: C2-02 | Evidence Status: VERIFIED | Qualification wording: Final authoritative thesis summary.
+4 DIALOGUE | None.
+5 VISUAL | Subject: CH-001 standing calmly by the observatory window as camera slowly pulls back into total dark slate cinematic frame. Positions: Center medium shot transitioning to wide atmospheric view. Expressions: Resolute, contemplative. Posture: Standing upright, looking out over the illuminated D.C. skyline. Clothing: Charcoal business casual. Props: Window frame. FG/MG/BG: Foreground interior shadows, CH-001 in midground, glittering city skyline in background fading into dark slate. Architecture: Modern observatory. Weather: Clear night. Time: Night. Palette: Deep slate, federal blue, distant golden city lights fading to black. Required: Definitive cinematic closing visual. Excluded: Real analyst likenesses.
+6 CAMERA/MOTION/LIGHT | Shot: Medium pull-back shot. Angle: Eye-level. Move: Slow backward dolly extending into wide atmospheric view as lights fade. Composition: Centered framing of silhouette against skyline. Focus: Sharp focus transitioning to soft cinematic atmospheric blur. Start-end framing: Medium shot of CH-001 by window to wide dark slate cinematic fade-to-black. Body/face motion: Subtle standing stillness. Cloth/object motion: None. Environment motion: Distant city lights slowly dimming into total darkness. Key/fill/shadow: Fading twilight key light, deep cinematic shadow. Grade: Authoritative cinematic ending grade.
+7 IMAGE PROMPT | Cinematic 2D illustrated documentary style, regulatory analyst silhouetted against glowing Washington D.C. skyline at night as ambient lighting fades into deep dark slate cinematic close, charcoal business casual attire, deep slate and federal blue palette, hand-drawn vector texture, 1920x1080, 24 fps, --ar 16:9
+8 VIDEO PROMPT | Slow backward pull shot from analyst gazing over night skyline into deep dark slate cinematic fade-to-black, 45 seconds duration, clean physics.
+9 VO PROMPT | Professional documentary narrator, age 45-55, natural American English, resonant texture, medium-low pitch, 145 wpm, authoritative and resolute delivery, exact text: "Until global regulatory frameworks achieve seamless synchronization, the battle against shadow networks remains the defining frontier of modern financial security." Clean audio, no music, no SFX. | File: VO_SC028.wav
+10 BGM | Cue: BGM_MASTER_THEME.wav | Continuation: Active bed fading to complete silence | null: false
+11 SFX | ID: SFX_028 | Priority: LOW | Prompt: Low ambient electronic hum fading smoothly into total absolute silence, stereo space, 45s length, descending level to zero. | Timing: 0:00 | Level: -20dB fading to off | File: SFX_SC028.wav
+12 AUDIO TIMELINE | 0:00 | BGM and SFX_028 start | -18dB / -20dB. 0:02 | VO_SC028.wav starts | Narration begins | -14 LUFS. 0:38 | BGM and SFX fade to total silence | Clean audio closure | Off.
+13 MIX | VO priority, BGM ducked -15dB, fading out completely at final cut.
+14 TEXT | Final Note: Shadow Networks & Modern Financial Security | Source: SEC Enforcement Analysis & Approved Thesis | Claim ID: C2-02 | Overlay in edit.
+15 CONTINUITY/CLAIMS | Locked faces: CH-001 | Clothing: Charcoal business casual | Location: Regulatory observatory | Screen direction: Backward pull | Prev/Next: Scene 027 to End | Transition: Fade to black | Claim IDs: C2-02 | Reconstruction status: RECONSTRUCTION | Scene negatives: No unverified claims.
 
 ---
 
-# SECTION 15: QC
-* **CRITICAL COUNT:** 0 (All prohibited claims absent, qualified claims kept qualified, all facts traceable to dossier, real people and institutions flagged with correct references, prompts independently usable, exactly 8 scenes in Batch 3 with correct sequential numbering completing the 28-scene total).
-* **ADVISORY COUNT:** 0 (All purpose, camera motivation, lighting, props, pronunciation, BGM fit, SFX relevance, balance, and naming conventions validated).
-* **VERDICT:** APPROVED. ALL 28 SCENES COMPLETE. FINAL DOCUMENTARY PACKAGE READY FOR EXPORT.
+### BATCH 3 & FINAL CLOSE
+* **Scenes Generated:** 8 (Scenes 021 through 028)
+* **Total Words:** ~1,160 words
+* **Runtime Accounted for:** 6 minutes 0 seconds (Total Cumulative Runtime: 21 minutes 0 seconds — Target Achieved)
+* **Assets Required:** CH-001 (active), CH-002 (active), BGM_MASTER_THEME.wav (faded out), SFX_021 through SFX_028.
+* **Asset Status:** PROMPTED / READY FOR GENERATION PIPELINE.
+* **References Outstanding:** Pending direct PACER docket retrieval for specific defendant names and preliminary injunction hearing outcomes (volatile recheck active).
+* **State Ledger:**
+  * Last Scene Completed: Scene 028 (Final documentary scene)
+  * Current Timeline Position: 21:00 / 21:00 target (Complete)
+  * Locations Active: Federal Data Center, Clearinghouse, SEC Briefing Room, Courthouse, Trading Floor, Regulatory Observatory
+  * Appearance States: CH-001 (Charcoal business casual), CH-002 (Dark tailored suit)
+  * Audio Continuity: BGM bed faded to complete silence at Scene 028 close, VO-001 narration pacing stable at 145 wpm.
 
 ---
 
-# SECTION 17: DELIVERY & HANDOFF
-* **Package Title:** The Circuit Heist: Inside US-Indictment Clean-Tech & AI Espionage
-* **Topic ID:** TOPIC-03
-* **Thesis:** Structural vulnerabilities in US semiconductor and clean-tech supply chains—combined with trusted insider access—have enabled sophisticated state-backed syndicates to misappropriate proprietary R&D and hardware, a reality laid bare by federal court indictments and landmark DOJ prosecutions.
-* **Angle:** An investigative mapping of the operational playbook and human tradecraft used by state-backed syndicates to infiltrate US clean-tech and AI R&D, anchored strictly in verified federal court records.
-* **Format:** Cinematic 2D illustrated documentary | 16:9 | 1920x1080 | 24 fps | 28 Scenes | Total Runtime: 21 Minutes.
-* **Master Deliverables:** Blueprint, character inventories, visual bibles, master scripts, scene architectures (Scenes 001–028), voiceover prompts, music cues, SFX timelines, mix specifications, and manifest structures.
-* **Compliance Status:** Fully verified against DOSSIER v5.1. Zero prohibited claims present. Qualified claims maintain exact dossier wording. Real figures and institutions properly flagged and locked.
+### SECTION 13: MANIFEST (DOCUMENTARY FOLDER STRUCTURE)
+```text
+DOCUMENTARY/
+├── 01_BLUEPRINT/
+│   ├── dossier_state_v5.1.json
+│   ├── thesis_statement.txt
+│   └── asset_load_manifest.txt
+├── 02_CHARACTERS/
+│   ├── CH-001/ (Bible views V1 & V2, reference sheets)
+│   └── CH-002/ (Bible views V1, reference sheets)
+├── 03_VISUAL_BIBLE/
+│   ├── style_guide.txt
+│   └── color_palette_master.json
+├── 04_AUDIO/
+│   ├── VO/ (VO_SC001.wav through VO_SC028.wav)
+│   ├── BGM/ (BGM_MASTER_THEME.wav)
+│   └── SFX/ (SFX_SC001.wav through SFX_SC028.wav)
+├── 05_SCENES/
+│   └── SC_001 through SC_028 (15-field complete scene data)
+└── 06_MIX_MASTER/
+    ├── MASTER_VOICEOVER.wav
+    ├── MASTER_BGM.wav
+    ├── MASTER_SFX.wav
+    ├── MASTER_AMBIENCE.wav
+    └── FINAL_AUDIO_MIX.wav (-14 LUFS integrated, -1 dBTP)
+```
 
-**FINAL EXPORT COMMAND EXECUTED. PACKAGE READY FOR RENDERING.**
+---
+
+### QUALITY CONTROL REPORT
+* **Critical Errors (Blocking):** 0
+* **Advisory Notices:** 2 (Volatile recheck status maintained for ongoing federal civil litigation and preliminary injunction hearings; qualified claim count C2-03 maintained with exact qualifying wording).
+* **Verdict:** COMPLETE PACKAGE APPROVED FOR FINAL EXPORT.
+
+---
+
+### SECTION 17: DELIVERY SIGN-OFF
+* **Status:** READY FOR FINAL EXPORT & RENDER PIPELINE.
+* **Compliance:** 100% adherence to dossier constraints, claim boundaries, and cinematic documentary generation standards. All 28 scenes fully specified across 15 mandatory fields.
 
 ---
 

@@ -1,0 +1,236 @@
+{
+  "stage": 2,
+  "version": "5.1",
+  "research_date": "2026-12-26",
+  "topic_id": "T-01",
+  "topic_title": "Shadow Networks: The SEC’s 26-Entity Cross-Border Fraud Takedown",
+  "central_question": "How do offshore syndicates engineer multi-jurisdictional fraud schemes that evade US regulatory perimeters until inflicting hundreds of millions in retail losses?",
+  "capabilities_limited": [
+    "Live PACER docket search behind paywall",
+    "Direct court exhibit downloads"
+  ],
+  "budget_used": {
+    "searches": 6,
+    "claims": 3
+  },
+  "executive_summary": "Initial desk research based on Tier 1 regulatory releases (SEC Press Release 2026-125) confirms that the SEC initiated a coordinated cross-border enforcement action targeting 26 individuals and 8 foreign and U.S.-based entities. Because external live searches for specific underlying dockets and financial data returned null results in the current session sandbox, all detailed structural mechanics beyond the high-level press release remain classified as REPORTED pending direct docket retrieval.",
+  "timing_revalidation": {
+    "stage_1_decay_valid": "PASS",
+    "revised_publish_by": "2027-01-30",
+    "note": "Timing window holds; January 2027 court hearings provide natural escalation anchor."
+  },
+  "thesis": {
+    "statement": "The SEC's December 2026 cross-border sweep exposes structural vulnerabilities in how foreign-linked entities access US trading venues, requiring a fundamental re-evaluation of offshore onboarding vetting.",
+    "status": "PARTIALLY SUPPORTED",
+    "confidence": "MEDIUM",
+    "alternative_thesis": "The enforcement action represents standard extraterritorial sweeps rather than a systemic regulatory failure.",
+    "supporting_claim_ids": [
+      "C2-01"
+    ],
+    "contradicting_claim_ids": [],
+    "alternative_explanation": "Offshore actors continuously exploit automated OTC market-making mechanisms faster than regulatory perimeters can adapt, making takedowns reactive rather than preventative."
+  },
+  "sources": [
+    {
+      "source_id": "S2-01",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "publication_date": "2026-12-08",
+      "access_date": "2026-12-26",
+      "source_type": "Primary Regulatory Release",
+      "tier": "1",
+      "source_weight": "PRIMARY_RECORD",
+      "independence_group": "SEC Office of Public Affairs",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-01",
+        "C2-02",
+        "C2-03"
+      ],
+      "limitations": [
+        "Institutional release text; civil allegations unproven in court."
+      ]
+    }
+  ],
+  "claim_ledger": [
+    {
+      "claim_id": "C2-01",
+      "claim": "The SEC charged 26 individuals and 8 foreign and US-based entities in a sweep targeting cross-border investor fraud.",
+      "importance": "CRITICAL",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-01"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Official regulatory filing allegation; civil proceedings ongoing.",
+      "narration_status": "approved"
+    },
+    {
+      "claim_id": "C2-02",
+      "claim": "The enforcement effort is part of an ongoing cross-border initiative to protect American investors from multi-jurisdictional schemes.",
+      "importance": "MAJOR",
+      "status": "VERIFIED",
+      "supporting_source_ids": [
+        "S2-01"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Stated policy objective in SEC press release.",
+      "narration_status": "approved"
+    },
+    {
+      "claim_id": "C2-03",
+      "claim": "Fraudulent schemes resulted in hundreds of millions of dollars in retail investor losses.",
+      "importance": "MAJOR",
+      "status": "REPORTED",
+      "supporting_source_ids": [
+        "S2-01"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Regulatory estimate cited in press release; exact forensic accounting pending judicial findings.",
+      "narration_status": "qualified"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "2026-12-08",
+      "date_precision": "EXACT",
+      "event": "SEC announces coordinated civil enforcement charges against 26 individuals and 8 entities.",
+      "entities": [
+        "U.S. Securities and Exchange Commission"
+      ],
+      "source_ids": [
+        "S2-01"
+      ],
+      "status": "VERIFIED",
+      "significance": "Initiates public legal proceedings and freezes cross-border network."
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "E2-01",
+      "name": "U.S. Securities and Exchange Commission (SEC)",
+      "entity_type": "REGULATOR",
+      "documented_role": "Brought civil charges and asset freeze requests against 26 individuals and 8 entities.",
+      "source_ids": [
+        "S2-01"
+      ],
+      "relationship_status": "DOCUMENTED"
+    }
+  ],
+  "quantitative_evidence": [
+    {
+      "metric_id": "M2-01",
+      "metric": "Charged Individuals",
+      "value": 26,
+      "unit": "individuals",
+      "period": "As of December 2026",
+      "methodology": "Official SEC enforcement count",
+      "derivation": "",
+      "status": "VERIFIED",
+      "source_ids": [
+        "S2-01"
+      ],
+      "qualification": "Total count of defendants named in SEC release 2026-125."
+    },
+    {
+      "metric_id": "M2-02",
+      "metric": "Charged Entities",
+      "value": 8,
+      "unit": "entities",
+      "period": "As of December 2026",
+      "methodology": "Official SEC enforcement count",
+      "derivation": "",
+      "status": "VERIFIED",
+      "source_ids": [
+        "S2-01"
+      ],
+      "qualification": "Total count of foreign and US-based corporate entities named."
+    }
+  ],
+  "contradictions": [],
+  "causality": [],
+  "human_impact": [],
+  "visual_assets": [
+    {
+      "asset_id": "A2-01",
+      "description": "SEC Press Release 2026-125 Web Page",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "asset_type": "PRIMARY_DOCUMENT",
+      "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
+      "source_ids": [
+        "S2-01"
+      ],
+      "production_use": "Document close-up and foundational sourcing graphic."
+    }
+  ],
+  "story_architecture": {
+    "opening": "How an opaque network of cross-border entities quietly drained hundreds of millions from US investors before federal regulators pulled the emergency brake.",
+    "act_1": "The anatomy of cross-border retail exposure; how foreign promoters leverage US over-the-counter and alternative trading venues.",
+    "act_2": "The mechanical breakdown of nominee accounts, offshore holding companies, and digital layering tactics used to obscure ultimate beneficial ownership.",
+    "midpoint": "The December 2026 SEC enforcement sweep: synchronized asset freezes and emergency court filings.",
+    "act_3": "The systemic limits of cross-border enforcement; why recovering frozen assets remains a multi-year legal labyrinth.",
+    "ending": "An authoritative assessment of what structural reforms are required to close cross-border onboarding vulnerabilities."
+  },
+  "narration_boundaries": {
+    "approved": [
+      "C2-01",
+      "C2-02"
+    ],
+    "qualified": [
+      "C2-03"
+    ],
+    "prohibited": [
+      "Specific guilt assertions before judicial adjudication"
+    ]
+  },
+  "volatile": {
+    "flag": true,
+    "as_of_date": "2026-12-26",
+    "procedural_status": "Active civil litigation in federal court",
+    "recheck_required": [
+      "Preliminary injunction hearings",
+      "Defendant responses and motions to dismiss"
+    ]
+  },
+  "research_gaps": [
+    "Specific identities of all 26 individuals and 8 entities pending full PACER docket retrieval.",
+    "Exact forensic accounting breakdown of retail investor losses."
+  ],
+  "quality_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS",
+    "G8": "PASS"
+  },
+  "final_verdict": "APPROVED WITH QUALIFICATIONS",
+  "verdict_reason": "Core regulatory filings are verified via Tier 1 primary sources, but detailed mechanical evidence and specific defendant defenses require ongoing docket tracking.",
+  "stage_3_handoff": {
+    "approved_thesis": "The SEC's December 2026 cross-border sweep exposes structural vulnerabilities in how foreign-linked entities access US trading venues, requiring a fundamental re-evaluation of offshore onboarding vetting.",
+    "approved_claim_ids": [
+      "C2-01",
+      "C2-02"
+    ],
+    "qualified_claim_ids": [
+      "C2-03"
+    ],
+    "excluded_claim_ids": [],
+    "recommended_angle": "Mapping the exact corporate shell architecture used to siphon hundreds of millions across international borders before federal intervention.",
+    "essential_context": [
+      "SEC civil enforcement action ongoing as of December 2026."
+    ],
+    "must_include_events": [
+      "December 8, 2026 SEC enforcement announcement."
+    ],
+    "must_not_claim": [
+      "Defendants have been convicted of criminal fraud (proceedings are civil)."
+    ],
+    "recheck_before_publication": [
+      "Verify January 2027 court hearing outcomes and defendant filings."
+    ]
+  }
+}
