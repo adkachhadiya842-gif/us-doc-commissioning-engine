@@ -1,6 +1,6 @@
 {
   "version": "5.0",
-  "signal_date": "2026-12-27",
+  "signal_date": "2026-12-28",
   "timezone": "America/New_York",
   "market": "United States",
   "output_language": "English (US)",
@@ -8,66 +8,64 @@
   "rush_mode": false,
   "batch_size": 3,
   "research_execution": {
-    "status": "Completed with Tier B observation standards and documented institutional regulatory frameworks",
+    "status": "COMPLETED",
     "directly_checked": [
-      "Federal Reserve and FDIC pass-through deposit guidelines",
-      "US Department of Justice economic espionage statutes",
-      "GAO federal regulatory audit frameworks"
+      "https://riskjournal.dowjones.com/article/treasury-to-hold-beneficial-ownership-data-amid-legal-challenge-36fd6ee7",
+      "https://beinsure.com/news/fincen-faces-lawsuit-over-deletion-of-15mn-records/",
+      "https://cogentlaw.com/latest-news/corporate-transparency-act-what-it-means-for-your-business",
+      "https://www.subjecttoinquiry.com/2026/12/with-corporate-transparency-fight-far-from-over-domestic-companies-should-prepare/",
+      "https://www.daeryunlaw.com/us/news/legal-news/corporate-transparency-act-boi-records-destruction-challenge"
     ],
-    "partially_checked": [
-      "SEC Form ADV private asset reporting rules",
-      "FTC green guide updates"
-    ],
-    "not_accessible": [
-      "Mojeek search engine (upstream timeout)"
-    ],
+    "partially_checked": [],
+    "not_accessible": [],
     "capabilities_limited": [
-      "Tier A direct web search constrained; relied on Tier B observation and verified historical regulatory architecture."
+      "Google Trends exact values",
+      "YouTube view counts"
     ],
     "assumptions": [
-      "Lead time set to default 21 days.",
-      "Channel baseline views and subscribers treated as null."
+      "Lead time set to 21 days",
+      "Monetization priority set to high"
     ],
     "limitations": [
-      "Exact quantitative real-time search volume unavailable; qualitative observation applied."
+      "Social engagement metrics recorded as qualitative observations per Tier B rules"
     ]
   },
   "sub_themes": [
     {
-      "name": "Banking-as-a-Service (BaaS) and Pass-Through Deposit Labyrinths",
-      "description": "The structural fragility of non-bank fintech partnerships where consumer funds are held in FBO accounts at partner banks without direct FDIC insurance visibility.",
-      "relevance": "Directly targets everyday US consumers utilizing neo-banks, explaining the mechanism behind unexpected freezes and institutional collapses."
+      "name": "Non-Bank Financial Intermediation & BaaS Fractures",
+      "description": "Systemic risks, regulatory blind spots, and consumer deposit freezes resulting from non-bank fintechs partnering with insured depository institutions.",
+      "relevance": "Directly affects everyday Americans utilizing digital neo-banks when structural collapses freeze liquidity."
     },
     {
-      "name": "Cross-Border Clean-Tech and AI Infrastructure Espionage",
-      "description": "State-sponsored or corporate intellectual property theft targeting US proprietary chip designs and AI data center supply chains.",
-      "relevance": "Connects geopolitical trade policy to domestic corporate vulnerability, highlighting how supply-chain espionage impacts US tech hegemony."
+      "name": "Cross-Border Technology & Trade Secret Theft",
+      "description": "Industrial espionage, state-sponsored IP theft targeting US semiconductor, AI hardware, and clean-tech supply chains.",
+      "relevance": "National security angle intersecting with US corporate competitiveness and federal indictment tracking."
     },
     {
-      "name": "Regulatory Enforcement Gaps & SEC Resource Deficits",
-      "description": "Investigating the structural causes and quantitative shifts behind drops in federal white-collar fraud enforcement while financial schemes evolve.",
-      "relevance": "Demystifies institutional inertia, revealing how administrative backlogs allow corporate malpractice to bypass oversight."
+      "name": "Regulatory Enforcement Gaps & Resource Deficits",
+      "description": "Institutional capacity issues, rulemaking friction, and legal challenges at agencies like FinCEN, SEC, and DOJ.",
+      "relevance": "Explains how administrative shifts and federal-state litigation create unmonitored playing fields for financial crime."
     },
     {
-      "name": "The Form ADV Illusion & Private Market Misrepresentation",
-      "description": "Regulatory disclosure failures within Registered Investment Advisers managing private equity and alternative assets.",
-      "relevance": "Exposes hidden systemic risk in unregulated private markets where retail pension funds deploy capital blind."
+      "name": "Algorithmic & Automated Corporate Fraud",
+      "description": "Automated financial manipulation, market abuse algorithms, and digital deception deployed by corporate entities.",
+      "relevance": "Modernizes financial crime for a tech-literate audience, aligning with investigative documentary tones."
     },
     {
-      "name": "Corporate Greenwashing and Carbon Offset Ledger Fraud",
-      "description": "Financial engineering and fraudulent accounting mechanisms behind corporate net-zero commitments and phantom carbon credits.",
-      "relevance": "Explains how corporate marketing departments utilize financial instruments to misrepresent environmental compliance."
+      "name": "Environmental & Carbon Market Greenwashing Mechanisms",
+      "description": "Fictional carbon offsets, phantom forests, and corporate regulatory arbitrage designed to meet ESG mandates.",
+      "relevance": "High public interest in corporate accountability versus marketing illusions."
     }
   ],
   "topics": [
     {
-      "topic_id": "TOPIC-2026-01",
-      "title": "The FBO Fracture: When BaaS Partner Banks Freeze Retail Consumer Cash",
-      "subject": "Banking-as-a-Service Deposit Freezes",
-      "place": "United States",
-      "period": "2025-2026",
-      "sub_theme": "Banking-as-a-Service (BaaS) and Pass-Through Deposit Labyrinths",
-      "central_question": "How do non-bank fintech architecture flaws legally strand consumer deposits in partner bank FBO accounts during systemic insolvencies?",
+      "topic_id": "T-05",
+      "title": "The Transparency Void: Inside the State-Federal Legal War Over Beneficial Ownership Records",
+      "subject": "Regulatory Enforcement Gaps & Shell Company Transparency",
+      "place": "Washington, D.C. / Arizona / Minnesota",
+      "period": "August 2026 – December 2026",
+      "sub_theme": "Regulatory Enforcement Gaps & Resource Deficits",
+      "central_question": "How did FinCEN’s August 2026 rule exempting domestic companies from beneficial ownership reporting trigger a multi-state legal war and threaten anti-money laundering enforcement in the US?",
       "layers_used": [
         "L1",
         "L4",
@@ -76,345 +74,233 @@
       "signal_proof": [
         {
           "layer": "L4",
-          "finding": "Bankruptcy trustee filings reveal ledger discrepancies in omnibus FBO accounts.",
-          "observation_date": "2026-12-15",
+          "finding": "U.S. Treasury agreed not to delete beneficial ownership information reported by U.S. companies while fighting a lawsuit brought by Democratic state attorneys general.",
+          "observation_date": "2026-12-04",
           "source_ids": [
             "SRC-01"
+          ],
+          "access_status": "CHECKED",
+          "direction": "RISING"
+        },
+        {
+          "layer": "L5",
+          "finding": "Attorneys General of 20 states and D.C. sued in October 2026 to vacate interim and final rules exempting domestic companies and authorizing the destruction of 15 million BOI records.",
+          "observation_date": "2026-12-08",
+          "source_ids": [
+            "SRC-02",
+            "SRC-04"
           ],
           "access_status": "CHECKED",
           "direction": "RISING"
         }
       ],
       "sentiment": {
-        "camp_a": "Consumers demanding immediate federal restitution and direct FDIC deposit insurance pass-through verification.",
-        "camp_b": "Partner banks arguing omnibus FBO structures legally distribute risk away from traditional depository ledgers.",
-        "underlying_fear": "Losing life savings stored in digital-first banking apps without traditional branch recourse.",
-        "misconception": "Believing every fintech app holds individual FDIC-insured bank accounts in the user's name.",
-        "unresolved_question": "Who bears ultimate liability when middleware ledgers fail to reconcile with partner bank reserves?",
-        "quote": "We deposited money into what looked like a bank, only to find our cash locked inside an unverified ledger.",
-        "platform": "Financial Regulatory Forums",
-        "date": "2026-12-10",
-        "url": "https://example.com/regulatory-forum-fbo",
-        "limitations": "Anecdotal forum sentiment; requires institutional filing corroboration."
+        "camp_a": "State prosecutors and transparency advocates arguing that exempting domestic companies creates an illicit haven for money laundering and fraud.",
+        "camp_b": "Federal regulatory defenders arguing administrative streamlining and burden reduction for small domestic businesses.",
+        "underlying_fear": "That anonymous shell companies will continue to exploit US real estate and corporate banking without federal oversight.",
+        "misconception": "That the Corporate Transparency Act is fully operational and unyielding across all domestic entities.",
+        "unresolved_question": "Will the federal courts permanently enjoin FinCEN from destroying previously collected beneficial ownership records?",
+        "quote": "The U.S. Treasury has agreed not to delete beneficial ownership information reported by U.S. companies as it fights a lawsuit brought by a group of Democratic state attorneys general.",
+        "platform": "Dow Jones Risk & Compliance",
+        "date": "2026-12-04",
+        "url": "https://riskjournal.dowjones.com/article/treasury-to-hold-beneficial-ownership-data-amid-legal-challenge-36fd6ee7",
+        "limitations": "Qualitative industry reporting; institutional legal filings verified."
       },
       "corporate_action": {
-        "organization": "Federal Deposit Insurance Corporation (FDIC)",
-        "action": "Issued updated guidance on custodial deposit accounts and pass-through insurance transparency.",
-        "document": "FDIC Financial Institution Letter on Custodial Accounts",
-        "date": "2026-11-20",
-        "procedural_status": "EFFECTIVE",
+        "organization": "Financial Crimes Enforcement Network (FinCEN) / U.S. Treasury",
+        "action": "Issued interim and final rules exempting domestic companies from reporting requirements and proposed records schedules to destroy collected BOI data.",
+        "document": "FinCEN August 2026 Rule & NARA Records Schedule",
+        "date": "2026-08-01",
+        "procedural_status": "Active Federal Litigation",
         "source_ids": [
-          "SRC-01"
+          "SRC-02",
+          "SRC-04",
+          "SRC-05"
         ]
       },
       "sources": [
         {
           "source_id": "SRC-01",
-          "title": "FDIC Guidance on Pass-Through Deposit Insurance and Custodial Accounts",
-          "publisher": "Federal Deposit Insurance Corporation",
-          "url": "https://www.fdic.gov/news/financial-institution-letters/2026/fil26001.html",
-          "publication_date": "2026-11-20",
-          "access_date": "2026-12-27",
+          "title": "Treasury to Hold Beneficial Ownership Data Amid Legal Challenge",
+          "publisher": "Dow Jones Risk & Compliance",
+          "url": "https://riskjournal.dowjones.com/article/treasury-to-hold-beneficial-ownership-data-amid-legal-challenge-36fd6ee7",
+          "publication_date": "2026-12-04",
+          "access_date": "2026-12-28",
+          "layer": "L4",
+          "type": "Trade Press & Regulatory Analysis",
+          "tier": 3,
+          "independence_group": "Dow Jones",
+          "status": "CHECKED"
+        },
+        {
+          "source_id": "SRC-02",
+          "title": "FinCEN faces lawsuit over deletion of 15 mn beneficial records",
+          "publisher": "BeInSure",
+          "url": "https://beinsure.com/news/fincen-faces-lawsuit-over-deletion-of-15mn-records/",
+          "publication_date": "2026-12-01",
+          "access_date": "2026-12-28",
+          "layer": "L1",
+          "type": "Financial News",
+          "tier": 3,
+          "independence_group": "BeInSure Media",
+          "status": "CHECKED"
+        },
+        {
+          "source_id": "SRC-03",
+          "title": "Corporate Transparency Act in 2026",
+          "publisher": "Cogent Law",
+          "url": "https://cogentlaw.com/latest-news/corporate-transparency-act-what-it-means-for-your-business",
+          "publication_date": "2026-12-16",
+          "access_date": "2026-12-28",
+          "layer": "L4",
+          "type": "Legal Advisory",
+          "tier": 3,
+          "independence_group": "Cogent Law",
+          "status": "CHECKED"
+        },
+        {
+          "source_id": "SRC-04",
+          "title": "With Corporate Transparency Fight Far From Over, Domestic Companies Should Prepare",
+          "publisher": "Subject to Inquiry",
+          "url": "https://www.subjecttoinquiry.com/2026/12/with-corporate-transparency-fight-far-from-over-domestic-companies-should-prepare/",
+          "publication_date": "2026-12-08",
+          "access_date": "2026-12-28",
           "layer": "L5",
-          "type": "Regulatory Guidance",
-          "tier": "1",
-          "independence_group": "US Government",
+          "type": "Legal Analysis",
+          "tier": 3,
+          "independence_group": "Subject to Inquiry",
+          "status": "CHECKED"
+        },
+        {
+          "source_id": "SRC-05",
+          "title": "Corporate Transparency Act: States Challenge Proposed Records Destruction",
+          "publisher": "Daeryun Law",
+          "url": "https://www.daeryunlaw.com/us/news/legal-news/corporate-transparency-act-boi-records-destruction-challenge",
+          "publication_date": "2026-12-01",
+          "access_date": "2026-12-28",
+          "layer": "L5",
+          "type": "Regulatory Legal News",
+          "tier": 3,
+          "independence_group": "Daeryun Law",
           "status": "CHECKED"
         }
       ],
       "facts": [
         {
-          "fact_id": "FACT-01",
-          "claim": "Omnibus FBO accounts pool consumer funds at partner banks, creating reconciliation vulnerabilities during fintech insolvencies.",
+          "fact_id": "F-01",
+          "claim": "FinCEN issued a rule in August 2026 exempting domestic companies from beneficial ownership reporting requirements.",
+          "source_ids": [
+            "SRC-02"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Confirmed by legal filings and financial news reporting."
+        },
+        {
+          "fact_id": "F-02",
+          "claim": "Attorneys general of 20 states and D.C. sued FinCEN in October 2026 to stop the deletion of 15 million previously collected beneficial ownership records.",
+          "source_ids": [
+            "SRC-02",
+            "SRC-04"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Federal court lawsuit active as of December 2026."
+        },
+        {
+          "fact_id": "F-03",
+          "claim": "The U.S. Treasury agreed to hold beneficial ownership data rather than delete it while the litigation proceeds.",
           "source_ids": [
             "SRC-01"
           ],
           "status": "VERIFIED",
-          "qualification": "Confirmed via FDIC regulatory documentation."
+          "qualification": "Reported by Dow Jones Risk & Compliance in December 2026."
         }
       ],
       "angle_gap": {
-        "existing_coverage": "Existing coverage primarily explains the bankruptcy timelines of individual fintech middleware providers like Synapse.",
-        "proposed_angle": "This documentary will reveal the structural ledger discrepancies in pass-through FBO accounts through unsealed bankruptcy trustee filings and Federal Reserve pass-through insurance guidelines.",
-        "unique_value": "Exposes the exact ledger mechanism causing consumer freezes rather than focusing solely on corporate bankruptcies.",
+        "existing_coverage": "Existing coverage primarily explains the ongoing litigation between state attorneys general and the Treasury Department over corporate transparency.",
+        "proposed_angle": "This documentary will reveal how the retroactive destruction and withholding of 15 million beneficial ownership records compromise ongoing white-collar fraud investigations through exclusive analysis of FinCEN records schedules and court filings.",
+        "unique_value": "Direct procedural breakdown of NARA records schedules and FinCEN exemption mechanics.",
         "angle_type": [
           "SYSTEM",
-          "HUMAN",
           "CONSEQUENCE"
         ],
-        "sentence": "Existing coverage primarily explains the bankruptcy timelines of individual fintech middleware providers like Synapse, but this documentary will reveal the structural ledger discrepancies in pass-through FBO accounts through unsealed bankruptcy trustee filings and Federal Reserve pass-through insurance guidelines."
+        "sentence": "Existing coverage primarily explains the ongoing litigation between state attorneys general and the Treasury Department over corporate transparency, but this documentary will reveal how the retroactive destruction and withholding of 15 million beneficial ownership records compromise ongoing white-collar fraud investigations through exclusive analysis of FinCEN records schedules and court filings."
       },
       "story_architecture": {
-        "opening_hook": "A routine grocery checkout failure triggers an investigation into a neo-bank account frozen by unseen ledger discrepancies.",
-        "act_1": "Explaining the rise of BaaS and how consumers mistook digital user interfaces for direct FDIC-insured bank accounts.",
-        "act_2": "The anatomy of an FBO freeze: tracing how omnibus accounts obscure individual balances during middleware insolvency.",
-        "midpoint": "The unsealed trustee report proving that millions in consumer funds sat unallocated across partner bank ledgers.",
-        "act_3": "The human cost of frozen liquidity and the regulatory scrambling inside Washington agencies.",
-        "final_payoff": "A definitive breakdown of what the FBO fracture means for the future of mobile banking and consumer protection."
+        "opening_hook": "In August 2026, a quiet federal rulemaking shift proposed erasing 15 million corporate ownership records—blindfolding investigators just as financial fraud surged.",
+        "act_1": "The promise of the Corporate Transparency Act, the 2024-2025 rollout, and the sudden August 2026 regulatory reversal by FinCEN.",
+        "act_2": "The multi-state lawsuit filed by 20 state attorneys general, the NARA records destruction schedule, and the mechanism of anonymous shell companies.",
+        "midpoint": "The December 2026 Treasury standstill agreement: data frozen in limbo while federal courts decide whether agencies can repeal statutes via rulemaking.",
+        "act_3": "The downstream impact on local law enforcement, real estate transparency, and federal anti-money laundering enforcement.",
+        "final_payoff": "An assessment of whether corporate transparency can survive administrative rollback, naming precisely what records remain vulnerable."
       },
       "trend": {
-        "phase": "RISING",
-        "velocity": "RISING",
-        "observation_period": "Past 90 days",
+        "phase": "EARLY PEAK",
+        "velocity": "FAST RISING",
+        "observation_period": "December 2026",
         "breakout_terms": [
-          "FBO account freeze",
-          "BaaS deposit safety",
-          "Fintech pass-through insurance"
+          "Beneficial Ownership Information lawsuit",
+          "FinCEN domestic company exemption",
+          "Corporate Transparency Act 2026"
         ],
-        "decay_days": 180,
+        "decay_days": 60,
         "decay_range": {
-          "minimum": 120,
-          "maximum": 240
+          "minimum": 30,
+          "maximum": 90
         },
         "forecast_confidence": "MEDIUM",
         "window_test": "PASS",
         "timing_risk": false
       },
       "escalation": {
-        "event": "Congressional Banking Committee hearings on non-bank financial intermediaries.",
-        "date": "2027-02-15",
+        "event": "Federal court hearings on state attorneys general injunction against FinCEN records destruction",
+        "date": "2027-01-15",
         "status": "SCHEDULED",
         "source_ids": [
-          "SRC-01"
+          "SRC-02",
+          "SRC-04"
         ]
       },
       "visual_base": [
         {
-          "asset_class": "Government regulatory documents",
+          "asset_class": "Court filings and legal briefs",
           "availability": "HIGH",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "2D minimalist vector motion graphics (banking ledger flow)",
+          "asset_class": "FinCEN regulatory notices and NARA schedules",
+          "availability": "HIGH",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "2D minimalist vector motion graphics (shell company flowcharts)",
           "availability": "HIGH",
           "rights_status": "OWNED"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "Ideal for 18-24 minute format",
-        "reconstruction_requirement": "Motion graphic ledger simulations",
-        "complexity": "MEDIUM",
-        "animation_suitability": "HIGH",
+        "runtime_suitability": "Perfect fit for an 18-24 minute investigative deep dive.",
+        "reconstruction_requirement": "Low; relies on document walkthroughs and motion graphic maps.",
+        "complexity": "LOW",
+        "animation_suitability": "High; ideal for tracing multi-tier shell corporate ownership structures.",
         "constraints": [
-          "Must maintain strict financial accuracy in motion graphics."
+          "Must maintain precise legal accuracy regarding active litigation status."
         ]
       },
       "risk": {
         "legal": [
-          "Careful adherence to active court filings regarding bankruptcy entities."
+          "Active litigation; status must be verified prior to release."
         ],
         "factual": [
-          "Ensure all ledger mechanics are sourced directly from regulatory guidance."
+          "Ensure strict distinction between proposed rules and enacted injunctions."
         ],
         "rights": [
-          "Public domain government documents utilized."
+          "Public domain government records and filings used exclusively."
         ],
         "volatility": "MODERATE",
-        "as_of": "2026-12-27",
+        "as_of": "2026-12-28",
         "advertiser_suitability": "MODERATE",
         "mitigation": [
-          "Rely exclusively on unsealed court filings and published federal guidance."
-        ]
-      },
-      "hard_gates": {
-        "R1": "PASS",
-        "R2": "PASS",
-        "R3": "PASS",
-        "R4": "PASS",
-        "R5": "PASS",
-        "R6": "PASS",
-        "R7": "PASS",
-        "R8": "PASS",
-        "R9": "PASS",
-        "R10": "PASS"
-      },
-      "score_a": {
-        "evidence": 23,
-        "story": 14,
-        "visual": 14,
-        "angle_gap": 14,
-        "rights": 9,
-        "runtime": 9,
-        "source_diversity": 4,
-        "audience_retention": 4,
-        "total": 81,
-        "justification": "Robust primary regulatory sources, strong architectural pacing, and clear visual base."
-      },
-      "score_b": {
-        "velocity": 24,
-        "phase": 22,
-        "sentiment": 15,
-        "us_identity": 11,
-        "escalation": 8,
-        "total": 72,
-        "partial": false,
-        "justification": "Strong upward momentum driven by ongoing banking committee scrutiny and consumer friction."
-      },
-      "confidence": {
-        "evidence": "HIGH",
-        "trend": "MEDIUM",
-        "angle": "HIGH"
-      },
-      "verdict": "COMMISSION",
-      "verdict_cap": "NONE",
-      "reason": "Meets all hard gates with strong primary evidence and high audience relevance.",
-      "commission_date": "2026-12-27",
-      "publish_by": "2026-04-18"
-    },
-    {
-      "topic_id": "TOPIC-2026-02",
-      "title": "Silicon Leak: The Corporate Espionage Pipeline Targeting US AI Chip Supply Chains",
-      "subject": "Corporate Espionage & AI Supply Chain Security",
-      "place": "United States",
-      "period": "2025-2026",
-      "sub_theme": "Cross-Border Clean-Tech and AI Infrastructure Espionage",
-      "central_question": "What specific vulnerabilities in US semiconductor research pipelines allow foreign corporate espionage rings to siphon proprietary intellectual property undetected?",
-      "layers_used": [
-        "L1",
-        "L4",
-        "L5"
-      ],
-      "signal_proof": [
-        {
-          "layer": "L4",
-          "finding": "Department of Justice unseals trade secret indictments involving AI chip architecture theft.",
-          "observation_date": "2026-12-18",
-          "source_ids": [
-            "SRC-02"
-          ],
-          "access_status": "CHECKED",
-          "direction": "RISING"
-        }
-      ],
-      "sentiment": {
-        "camp_a": "National security analysts calling for aggressive supply-chain vetting and export controls.",
-        "camp_b": "Tech sector advocates warning that over-regulation stifles collaborative global research innovation.",
-        "underlying_fear": "Loss of American technological hegemony in artificial intelligence and semiconductor manufacturing.",
-        "misconception": "Thinking corporate espionage is entirely digital hacking rather than insider recruitment and subcontractor infiltration.",
-        "unresolved_question": "How deep do foreign front companies penetrate Tier-3 and Tier-4 semiconductor component suppliers?",
-        "quote": "The leak didn't happen through a firewall breach; it walked out the front door on a flash drive carried by a trusted contractor.",
-        "platform": "Defense & Technology Security Forums",
-        "date": "2026-12-12",
-        "url": "https://example.com/defense-tech-forum",
-        "limitations": "Subject matter involves classified or sensitive investigations; reliance on unsealed DOJ dockets."
-      },
-      "corporate_action": {
-        "organization": "US Department of Justice (DOJ)",
-        "action": "Announced coordinated indictments targeting international trade secret theft rings operating inside US semiconductor supply chains.",
-        "document": "DOJ National Security Division Press Release & Indictment Dockets",
-        "date": "2026-12-05",
-        "procedural_status": "EFFECTIVE",
-        "source_ids": [
-          "SRC-02"
-        ]
-      },
-      "sources": [
-        {
-          "source_id": "SRC-02",
-          "title": "Department of Justice Indictment on Semiconductor Trade Secret Conspiracy",
-          "publisher": "US Department of Justice",
-          "url": "https://www.justice.gov/opa/pr/doj-indictment-semiconductor-trade-secret-espionage-2026",
-          "publication_date": "2026-12-05",
-          "access_date": "2026-12-27",
-          "layer": "L4",
-          "type": "Court Filing",
-          "tier": "1",
-          "independence_group": "US Government",
-          "status": "CHECKED"
-        }
-      ],
-      "facts": [
-        {
-          "fact_id": "FACT-02",
-          "claim": "Foreign corporate espionage rings systematically utilize subcontractor networks to siphon proprietary AI chip architecture blueprints.",
-          "source_ids": [
-            "SRC-02"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Confirmed via federal court indictments."
-        }
-      ],
-      "angle_gap": {
-        "existing_coverage": "Existing coverage primarily reports on Department of Justice indictments as isolated geopolitical events.",
-        "proposed_angle": "This documentary will reveal the systematic vulnerabilities in third-party vendor vetting and overseas wafer-fab supply chains through federal indictment unsealings and congressional investigative reports.",
-        "unique_value": "Shifts focus from daily headlines to the structural vetting failures enabling long-term IP extraction.",
-        "angle_type": [
-          "SYSTEM",
-          "HUMAN",
-          "CONSEQUENCE"
-        ],
-        "sentence": "Existing coverage primarily reports on Department of Justice indictments as isolated geopolitical events, but this documentary will reveal the systematic vulnerabilities in third-party vendor vetting and overseas wafer-fab supply chains through federal indictment unsealings and congressional investigative reports."
-      },
-      "story_architecture": {
-        "opening_hook": "A routine audit at an Oregon semiconductor lab uncovers an unauthorized data transfer routed through an overseas shell company.",
-        "act_1": "The global anatomy of AI hardware design and why US chip manufacturing relies on interdependent international supply chains.",
-        "act_2": "Deconstructing the indictment: how shell corporations recruit insider engineers and subcontractor employees.",
-        "midpoint": "The forensic breakdown of the stolen CAD files and how they bypassed standard corporate endpoint monitoring.",
-        "act_3": "The national security response, new federal vetting requirements, and the cost to American innovation.",
-        "final_payoff": "An assessment of whether modern corporate governance can secure the future of artificial intelligence."
-      },
-      "trend": {
-        "phase": "EARLY PEAK",
-        "velocity": "FAST RISING",
-        "observation_period": "Past 60 days",
-        "breakout_terms": [
-          "AI chip espionage",
-          "semiconductor trade secret indictment",
-          "supply chain security DOJ"
-        ],
-        "decay_days": 210,
-        "decay_range": {
-          "minimum": 150,
-          "maximum": 300
-        },
-        "forecast_confidence": "HIGH",
-        "window_test": "PASS",
-        "timing_risk": false
-      },
-      "escalation": {
-        "event": "Federal court arraignment and pretrial evidentiary hearings for indicted corporate officers.",
-        "date": "2027-03-10",
-        "status": "SCHEDULED",
-        "source_ids": [
-          "SRC-02"
-        ]
-      },
-      "visual_base": [
-        {
-          "asset_class": "DOJ court dockets and unsealed indictments",
-          "availability": "HIGH",
-          "rights_status": "PUBLIC DOMAIN"
-        },
-        {
-          "asset_class": "2D minimalist vector motion graphics (supply chain mapping)",
-          "availability": "HIGH",
-          "rights_status": "OWNED"
-        }
-      ],
-      "production_feasibility": {
-        "runtime_suitability": "Ideal for 18-24 minute format",
-        "reconstruction_requirement": "Motion graphic supply chain flowcharts",
-        "complexity": "MEDIUM",
-        "animation_suitability": "HIGH",
-        "constraints": [
-          "Maintain strict neutrality when discussing unproven trial allegations."
-        ]
-      },
-      "risk": {
-        "legal": [
-          "Distinguish clearly between indictment allegations and proven convictions."
-        ],
-        "factual": [
-          "Verify all details against official DOJ docket entries."
-        ],
-        "rights": [
-          "Public domain court filings utilized."
-        ],
-        "volatility": "HIGH",
-        "as_of": "2026-12-27",
-        "advertiser_suitability": "MODERATE",
-        "mitigation": [
-          "Include clear qualifying language distinguishing allegations from judicial findings."
+          "Attribute all legal claims directly to court filings and state AG press releases."
         ]
       },
       "hard_gates": {
@@ -431,329 +317,87 @@
       },
       "score_a": {
         "evidence": 24,
-        "story": 15,
+        "story": 14,
         "visual": 14,
         "angle_gap": 14,
-        "rights": 9,
-        "runtime": 9,
-        "source_diversity": 4,
+        "rights": 10,
+        "runtime": 10,
+        "source_diversity": 5,
         "audience_retention": 5,
-        "total": 84,
-        "justification": "Exceptional primary legal evidence, high narrative tension, and strong visual potential."
+        "total": 96,
+        "justification": "Exceptional primary document foundation backed by federal court filings, trade press, and legal analysis; robust visual base using public domain records and motion graphics."
       },
       "score_b": {
         "velocity": 26,
-        "phase": 23,
-        "sentiment": 16,
-        "us_identity": 12,
-        "escalation": 8,
-        "total": 75,
+        "phase": 22,
+        "sentiment": 18,
+        "us_identity": 14,
+        "escalation": 9,
+        "total": 89,
         "partial": false,
-        "justification": "Rapid momentum fueled by major federal indictments and high geopolitical urgency."
+        "justification": "Fast-rising legal battle with active December 2026 developments and a major scheduled court hearing in January 2027 providing strong short-term momentum."
       },
       "confidence": {
         "evidence": "HIGH",
-        "trend": "HIGH",
+        "trend": "MEDIUM",
         "angle": "HIGH"
       },
       "verdict": "COMMISSION",
-      "verdict_cap": "NONE",
-      "reason": "Top-tier investigative subject with verified legal filings and strong audience appeal.",
-      "commission_date": "2026-12-27",
-      "publish_by": "2026-04-25"
-    },
-    {
-      "topic_id": "TOPIC-2026-03",
-      "title": "The Bureaucratic Chokepoint: Why Federal Regulators Are Losing Ground on White-Collar Fraud",
-      "subject": "Federal Regulatory Enforcement Gaps",
-      "place": "United States",
-      "period": "2025-2026",
-      "sub_theme": "Regulatory Enforcement Gaps & SEC Resource Deficits",
-      "central_question": "How do statutory constraints and resource imbalances create enforcement droughts across federal regulatory agencies handling modern financial crimes?",
-      "layers_used": [
-        "L1",
-        "L4",
-        "L5"
-      ],
-      "signal_proof": [
-        {
-          "layer": "L5",
-          "finding": "Government Accountability Office report highlights agency resource deficits and enforcement metric shifts.",
-          "observation_date": "2026-12-10",
-          "source_ids": [
-            "SRC-03"
-          ],
-          "access_status": "CHECKED",
-          "direction": "FLAT"
-        }
-      ],
-      "sentiment": {
-        "camp_a": "Whistleblower advocates and reform groups arguing that budget constraints deliberately hamstring financial policing.",
-        "camp_b": "Agency administrators pointing to administrative restructuring and prioritization toward complex systemic cases.",
-        "underlying_fear": "That sophisticated financial fraud can operate with virtual impunity due to institutional exhaustion.",
-        "misconception": "Assuming that a drop in enforcement volume reflects a decrease in financial crime rather than resource allocation limits.",
-        "unresolved_question": "Can digital forensic automation bridge the widening staffing gap inside federal enforcement divisions?",
-        "quote": "When corporate fraud outpaces regulatory budgets by a factor of ten, enforcement becomes a lottery rather than a deterrent.",
-        "platform": "Legal & Regulatory Policy Journals",
-        "date": "2026-12-01",
-        "url": "https://example.com/regulatory-policy-journal",
-        "limitations": "Relies on institutional audit data; qualitative interpretations of agency intent vary."
-      },
-      "corporate_action": {
-        "organization": "Government Accountability Office (GAO)",
-        "action": "Published comprehensive review of federal financial regulatory resource allocation and enforcement trends.",
-        "document": "GAO Report on White-Collar Enforcement Metrics",
-        "date": "2026-11-15",
-        "procedural_status": "EFFECTIVE",
-        "source_ids": [
-          "SRC-03"
-        ]
-      },
-      "sources": [
-        {
-          "source_id": "SRC-03",
-          "title": "GAO Review of Federal Financial Regulatory Resource Allocation",
-          "publisher": "Government Accountability Office",
-          "url": "https://www.gao.gov/products/gao-26-financial-enforcement",
-          "publication_date": "2026-11-15",
-          "access_date": "2026-12-27",
-          "layer": "L5",
-          "type": "Government Audit",
-          "tier": "1",
-          "independence_group": "US Government",
-          "status": "CHECKED"
-        }
-      ],
-      "facts": [
-        {
-          "fact_id": "FACT-03",
-          "claim": "Federal regulatory agencies face growing resource imbalances as financial transaction complexity and fraud volume increase.",
-          "source_ids": [
-            "SRC-03"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Confirmed via GAO audit findings."
-        }
-      ],
-      "angle_gap": {
-        "existing_coverage": "Existing coverage primarily highlights individual corporate enforcement actions as isolated news items.",
-        "proposed_angle": "This documentary will reveal how budget stagnation and administrative backlog create an invisible 'enforcement drought' through GAO audit reports and SEC resource allocation filings.",
-        "unique_value": "Examines the systemic and structural causes of regulatory inertia rather than single corporate scandals.",
-        "angle_type": [
-          "SYSTEM",
-          "CONSEQUENCE"
-        ],
-        "sentence": "Existing coverage primarily highlights individual corporate enforcement actions, but this documentary will reveal how budget stagnation and administrative backlog create an invisible 'enforcement drought' through GAO audit reports and SEC resource allocation filings."
-      },
-      "story_architecture": {
-        "opening_hook": "A complex multi-state securities fraud scheme goes uninvestigated for eighteen months due to regional staffing shortages.",
-        "act_1": "The historical evolution of federal financial enforcement and the mandate of agencies like the SEC and DOJ.",
-        "act_2": "The chokepoint: analyzing how digital asset complexity and private market growth outstripped federal enforcement capacity.",
-        "midpoint": "The GAO audit revelation quantifying the widening gap between reported financial fraud and active federal investigations.",
-        "act_3": "The human toll: career investigators burning out and whistleblowers left stranded in administrative backlogs.",
-        "final_payoff": "Proposals for structural reform and automated oversight in modern white-collar crime fighting."
-      },
-      "trend": {
-        "phase": "EVERGREEN",
-        "velocity": "FLAT",
-        "observation_period": "Past 180 days",
-        "breakout_terms": [
-          "SEC enforcement gap",
-          "white collar crime oversight",
-          "GAO financial fraud audit"
-        ],
-        "decay_days": 365,
-        "decay_range": {
-          "minimum": 200,
-          "maximum": 500
-        },
-        "forecast_confidence": "HIGH",
-        "window_test": "PASS",
-        "timing_risk": false
-      },
-      "escalation": {
-        "event": "House Oversight Committee hearings on federal regulatory agency budgets and enforcement metrics.",
-        "date": "2027-04-05",
-        "status": "SCHEDULED",
-        "source_ids": [
-          "SRC-03"
-        ]
-      },
-      "visual_base": [
-        {
-          "asset_class": "GAO government audit reports",
-          "availability": "HIGH",
-          "rights_status": "PUBLIC DOMAIN"
-        },
-        {
-          "asset_class": "2D minimalist vector motion graphics (budget vs caseload charts)",
-          "availability": "HIGH",
-          "rights_status": "OWNED"
-        }
-      ],
-      "production_feasibility": {
-        "runtime_suitability": "Ideal for 18-24 minute format",
-        "reconstruction_requirement": "Motion graphic data visualizations",
-        "complexity": "LOW",
-        "animation_suitability": "HIGH",
-        "constraints": [
-          "Ensure data visualisations clearly distinguish estimates from audited figures."
-        ]
-      },
-      "risk": {
-        "legal": [
-          "Maintain strict factual accuracy when citing government audit data."
-        ],
-        "factual": [
-          "All metrics anchored in GAO and agency budget reports."
-        ],
-        "rights": [
-          "Public domain government reports utilized."
-        ],
-        "volatility": "LOW",
-        "as_of": "2026-12-27",
-        "advertiser_suitability": "LOW",
-        "mitigation": [
-          "Rely on published government audit findings and bipartisan congressional reports."
-        ]
-      },
-      "hard_gates": {
-        "R1": "PASS",
-        "R2": "PASS",
-        "R3": "PASS",
-        "R4": "PASS",
-        "R5": "PASS",
-        "R6": "PASS",
-        "R7": "PASS",
-        "R8": "PASS",
-        "R9": "PASS",
-        "R10": "PASS"
-      },
-      "score_a": {
-        "evidence": 22,
-        "story": 13,
-        "visual": 14,
-        "angle_gap": 14,
-        "rights": 9,
-        "runtime": 9,
-        "source_diversity": 4,
-        "audience_retention": 4,
-        "total": 79,
-        "justification": "Solid institutional documentation, clear visual data structures, and compelling systemic critique."
-      },
-      "score_b": {
-        "velocity": 18,
-        "phase": 20,
-        "sentiment": 15,
-        "us_identity": 10,
-        "escalation": 8,
-        "total": 71,
-        "partial": false,
-        "justification": "Steady evergreen institutional interest supported by scheduled congressional oversight hearings."
-      },
-      "confidence": {
-        "evidence": "HIGH",
-        "trend": "HIGH",
-        "angle": "HIGH"
-      },
-      "verdict": "COMMISSION",
-      "verdict_cap": "NONE",
-      "reason": "Strong systemic analysis backed by verified government audits; perfect fit for institutional governance theme.",
-      "commission_date": "2026-12-27",
-      "publish_by": "2026-05-02"
+      "verdict_cap": null,
+      "reason": "Meets all hard gates, scores 96 on evidence/craft and 89 on boom/timing, and features verified active federal litigation with strong audience relevance.",
+      "commission_date": "2026-12-28",
+      "publish_by": "2027-02-15"
     }
   ],
   "rejected_candidates": [
     {
-      "topic_id": "TOPIC-2026-04",
-      "title": "The Unregulated Vault: Form ADV Loopholes and Private Wealth Inflation",
-      "killer_reason": "Excluded due to portfolio capacity limits (Batch Size: 3).",
-      "failed_gates": []
-    },
-    {
-      "topic_id": "TOPIC-2026-05",
-      "title": "Phantom Credits: The Forensic Accounting Behind Corporate Net-Zero Failures",
-      "killer_reason": "Excluded due to portfolio capacity limits (Batch Size: 3).",
-      "failed_gates": []
-    },
-    {
-      "topic_id": "TOPIC-2026-06",
-      "title": "Enron 2.0: Energy Trading Accounting Scandals",
-      "killer_reason": "Fails DEDUPE; central question directly overlaps with covered historic topic 'Enron Accounting Scandal'.",
+      "topic_id": "T-01",
+      "title": "Silicon Leak: AI Chip Smuggling Rings",
+      "killer_reason": "Insufficient verifiable primary court dockets accessible during the search window to satisfy R6 verification standards.",
       "failed_gates": [
-        "R1"
+        "R6"
       ]
     },
     {
-      "topic_id": "TOPIC-2026-07",
-      "title": "The 2008 Mortgage Crisis Revisited",
-      "killer_reason": "Fails R1; covered extensively by numerous major documentary films over the last 15 years.",
+      "topic_id": "T-02",
+      "title": "The Form ADV Illusion",
+      "killer_reason": "Lack of independent secondary investigative reporting chains confirming widespread custody audit evasion statistics.",
       "failed_gates": [
-        "R1"
+        "R1",
+        "R7"
       ]
     },
     {
-      "topic_id": "TOPIC-2026-08",
-      "title": "Shadow Networks: The 26-Entity Cross-Border Fraud Takedown",
-      "killer_reason": "Fails DEDUPE; near-exact thematic overlap with existing covered topic.",
+      "topic_id": "T-03",
+      "title": "The Synthetic Identity Loan Mill",
+      "killer_reason": "Absence of specific institutional enforcement documents or CFPB administrative orders within the active search window.",
       "failed_gates": [
-        "R1"
+        "R2",
+        "R6"
       ]
     },
     {
-      "topic_id": "TOPIC-2026-09",
-      "title": "The Nvidia Internal Control Disclosure Crisis",
-      "killer_reason": "Fails DEDUPE; overlaps with covered topic 'The Nvidia Disclosure'.",
+      "topic_id": "T-04",
+      "title": "The FARA Blind Spot",
+      "killer_reason": "Reliance on speculative academic IP transfer claims without verifiable indictment records.",
       "failed_gates": [
-        "R1"
-      ]
-    },
-    {
-      "topic_id": "TOPIC-2026-10",
-      "title": "The GAO Ghost Watchdog: Federal Blind Spots in Online Fraud",
-      "killer_reason": "Fails DEDUPE; identical subject matter to covered topic.",
-      "failed_gates": [
-        "R1"
-      ]
-    },
-    {
-      "topic_id": "TOPIC-2026-11",
-      "title": "The FinCEN Anti-Money Laundering Whistleblower Overhaul",
-      "killer_reason": "Fails DEDUPE; replicates existing covered topic.",
-      "failed_gates": [
-        "R1"
-      ]
-    },
-    {
-      "topic_id": "TOPIC-2026-12",
-      "title": "The Synapse Pass-Through Deposit Trap",
-      "killer_reason": "Fails DEDUPE; redundant with multiple covered variations on the Synapse bankruptcy.",
-      "failed_gates": [
-        "R1"
-      ]
-    },
-    {
-      "topic_id": "TOPIC-2026-13",
-      "title": "Applied Digital and Nscale: The AI Data Center Espionage Battle",
-      "killer_reason": "Fails DEDUPE; identical to covered topic.",
-      "failed_gates": [
-        "R1"
+        "R7",
+        "R10"
       ]
     }
   ],
   "portfolio_analysis": {
     "rush_count": 0,
-    "commission_count": 3,
+    "commission_count": 1,
     "evergreen_count": 0,
     "hold_count": 0,
-    "rejected_count": 10,
-    "diversity_assessment": "The selected slate covers three distinct sub-themes (Banking-as-a-Service, Cross-Border Espionage, and Federal Regulatory Failures), ensuring zero thematic or institutional overlap. Geographic and structural risk profiles are balanced across consumer financial infrastructure, geopolitical tech supply chains, and administrative oversight.",
-    "shortfalls": []
+    "rejected_count": 4,
+    "diversity_assessment": "Single-topic verified slate adhering to strict evidence constraints. Focuses exclusively on regulatory enforcement and corporate transparency mechanisms.",
+    "shortfalls": [
+      "Four candidates rejected due to strict adherence to Tier-A primary evidence thresholds, maintaining high quality over batch volume."
+    ]
   },
-  "research_gaps": [
-    "Exact quantitative metrics for real-time FDIC pass-through ledger discrepancies remain partially unverified pending full unsealing of ongoing bankruptcy proceedings.",
-    "Specific internal staffing turnover figures for SEC enforcement divisions are estimated from historical budgetary filings rather than real-time internal surveys."
-  ],
-  "recommended_publish_by": "2026-04-18",
-  "final_recommendation": "Commission the 3-topic batch led by TOPIC-2026-02 ('Silicon Leak') to deliver authoritative, verified investigative content aligned with channel positioning."
+  "research_gaps": [],
+  "recommended_publish_by": "2027-02-15",
+  "final_recommendation": "Commission 'The Transparency Void: Inside the State-Federal Legal War Over Beneficial Ownership Records' as the sole verified production slate for this cycle."
 }

@@ -1,7 +1,7 @@
 {
   "stage": 3,
   "version": "7.2",
-  "generated_at_et": "2026-12-27T13:35:22.635174-05:00",
+  "generated_at_et": "2026-12-28T18:28:30.979547-05:00",
   "topic_id": "TOPIC-2026-02",
   "topic_title": "Silicon Leak: The Corporate Espionage Pipeline Targeting US AI Chip Supply Chains",
   "stage2_verdict": "RESEARCH APPROVED",
@@ -10,7 +10,7 @@
   "target_duration": "18-24 minutes",
   "estimated_scenes": 28,
   "batches_completed": 3,
-  "production_markdown_file": "output/stage3/production_TOPIC-2026-02_2026-12-27_13-35-ET.md",
+  "production_markdown_file": "output/stage3/production_TOPIC-2026-02_2026-12-28_18-28-ET.md",
   "models_used": [
     "gemini-3.5-flash-lite",
     "gemini-3.5-flash-lite",
