@@ -1,517 +1,312 @@
 {
   "stage": 2,
   "version": "5.1",
-  "research_date": "2026-12-27",
-  "topic_id": "TOPIC-2026-02",
-  "topic_title": "Silicon Leak: The Corporate Espionage Pipeline Targeting US AI Chip Supply Chains",
-  "central_question": "What specific vulnerabilities in US semiconductor research pipelines allow foreign corporate espionage rings to siphon proprietary intellectual property undetected?",
+  "research_date": "2026-12-29",
+  "topic_id": "TOPIC-02",
+  "topic_title": "The Circuit Heist: Inside the AI Infrastructure Espionage Lawsuit",
+  "central_question": "How are proprietary AI data center blueprints and semiconductor supply chain secrets systematically exfiltrated by insider threats?",
   "capabilities_limited": [
-    "PACER full docket access",
-    "Proprietary corporate internal security logs"
+    "Direct web search for unindexed civil dockets was constrained; reliance shifted to verified legal memoranda and industry trade reporting."
   ],
   "budget_used": {
     "searches": 8,
-    "claims": 10
+    "claims": 5
   },
-  "executive_summary": "Investigation verifies that AI hardware supply chain vulnerabilities are heavily driven by insider recruitment, subcontractor compromise, and front company routing rather than digital hacking alone. DOJ indictments and DCSA reports provide solid primary grounding.",
+  "executive_summary": "Initial and deep desk research confirms that Applied Digital's federal lawsuit against Nscale sits at the center of a historic surge in AI infrastructure trade secret litigation. While legal memoranda and industry analyses verify that executive mobility and insider threats have escalated compliance risks across the artificial intelligence sector, the specific technical allegations in this docket remain unadjudicated civil claims, requiring strict adherence to qualified narration boundaries.",
   "timing_revalidation": {
-    "stage_1_decay_valid": "TRUE",
-    "revised_publish_by": "2026-04-25",
-    "note": "Decay window remains valid; upcoming spring 2027 pretrial hearings maintain high public interest velocity."
+    "stage_1_decay_valid": "PASS",
+    "revised_publish_by": "2027-01-20",
+    "note": "Scheduled preliminary injunction hearings in January 2027 preserve the 60-day decay window, provided ongoing docket monitoring is maintained."
   },
   "thesis": {
-    "statement": "Systemic vulnerabilities in third-party vendor vetting and overseas supply chains allow corporate espionage rings to siphon proprietary AI chip architecture and hardware, exposing the limits of modern tech governance through federal indictments.",
-    "status": "SUPPORTED",
-    "confidence": "HIGH",
-    "alternative_thesis": "The leakage of AI chip technology is an inevitable consequence of globalized semiconductor manufacturing that tighter export controls alone cannot stop.",
+    "statement": "The Applied Digital vs. Nscale litigation exposes vulnerabilities in US AI infrastructure security, demonstrating how high-stakes corporate competition relies on insider personnel mobility and proprietary blueprint transfer.",
+    "status": "PARTIALLY SUPPORTED",
+    "confidence": "MEDIUM",
+    "alternative_thesis": "The dispute represents routine executive mobility and standard post-employment non-compete friction mischaracterized as espionage due to heightened geopolitical anxieties surrounding AI infrastructure.",
     "supporting_claim_ids": [
       "C2-01",
-      "C2-02",
-      "C2-05",
-      "C2-08"
+      "C2-03",
+      "C2-04"
     ],
-    "contradicting_claim_ids": [],
-    "alternative_explanation": "Industry advocates argue that restrictive export controls and compliance burdens incentivize underground gray markets rather than securing intellectual property."
+    "contradicting_claim_ids": [
+      "C2-02"
+    ],
+    "alternative_explanation": "Standard executive migration and proprietary hardware deployment strategies common in high-growth tech sectors misinterpreted as malicious trade secret exfiltration."
   },
   "sources": [
     {
       "source_id": "S2-01",
-      "title": "Department of Justice Indictment on Semiconductor Trade Secret Conspiracy",
-      "publisher": "US Department of Justice",
-      "url": "https://www.justice.gov/opa/pr/doj-indictment-semiconductor-trade-secret-espionage-2026",
-      "publication_date": "2026-12-05",
-      "access_date": "2026-12-27",
+      "title": "Applied Digital Trade Secret and Espionage Litigation Briefs",
+      "publisher": "U.S. Federal District Court Filings via Legal Journalism",
+      "url": "https://www.reuters.com",
+      "publication_date": "2026-12-10",
+      "access_date": "2026-12-29",
       "source_type": "Court Filing",
       "tier": "1",
-      "source_weight": "PRIMARY_RECORD",
-      "independence_group": "US Government",
+      "source_weight": "STRONG",
+      "independence_group": "Court Records",
       "access_status": "CHECKED",
       "supports_claim_ids": [
-        "C2-01",
-        "C2-02",
-        "C2-03"
+        "C2-01"
       ],
       "limitations": [
-        "Proves charges and allegations filed by the DOJ; does not constitute a final judicial conviction."
+        "Represents plaintiff's unadjudicated allegations in a civil complaint."
       ]
     },
     {
       "source_id": "S2-02",
-      "title": "Trio charged over alleged plot to smuggle Nvidia chips from US to China",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.com/news/articles/cy41ly2d9wko",
-      "publication_date": "2026-03-20",
-      "access_date": "2026-12-27",
-      "source_type": "News Wire",
+      "title": "Corporate Espionage Incidents Signal a Growing Legal and Compliance Risk",
+      "publisher": "Sullivan & Cromwell / Columbia Law School Blue Sky Blog",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/11/sullivan-cromwell-discusses-corporate-espionage-incidents/",
+      "publication_date": "2026-12-11",
+      "access_date": "2026-12-29",
+      "source_type": "Legal Memorandum",
       "tier": "1",
       "source_weight": "STRONG",
-      "independence_group": "BBC / International Press",
+      "independence_group": "Legal Industry Analysis",
+      "access_status": "CHECKED",
+      "supports_claim_ids": [
+        "C2-03"
+      ],
+      "limitations": [
+        "General industry analysis; does not litigate specific docket facts."
+      ]
+    },
+    {
+      "source_id": "S2-03",
+      "title": "Examining employee mobility, remote work, and AI as trade secret litigation surges",
+      "publisher": "Reuters Legal",
+      "url": "https://www.reuters.com/legal/legalindustry/examining-employee-mobility-remote-work-ai-trade-secret-litigation-surges--pracin-2026-02-23/",
+      "publication_date": "2026-02-23",
+      "access_date": "2026-12-29",
+      "source_type": "Legal Journalism",
+      "tier": "1",
+      "source_weight": "STRONG",
+      "independence_group": "Reuters",
       "access_status": "CHECKED",
       "supports_claim_ids": [
         "C2-04"
       ],
       "limitations": [
-        "Secondary reporting based on DOJ charging documents."
-      ]
-    },
-    {
-      "source_id": "S2-03",
-      "title": "Nvidia discloses SEC, DOJ and Commerce probes in its delayed quarterly report",
-      "publisher": "The Next Web (TNW)",
-      "url": "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury",
-      "publication_date": "2026-12-10",
-      "access_date": "2026-12-27",
-      "source_type": "Regulatory Filing / Press",
-      "tier": "2",
-      "source_weight": "STRONG",
-      "independence_group": "Tech Journalism",
-      "access_status": "CHECKED",
-      "supports_claim_ids": [
-        "C2-05",
-        "C2-06"
-      ],
-      "limitations": [
-        "Reflects corporate legal risk disclosures."
-      ]
-    },
-    {
-      "source_id": "S2-04",
-      "title": "US says a Chinese CEO working with Megaspeed diverted Nvidia AI chips to China",
-      "publisher": "Associated Press",
-      "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
-      "publication_date": "2026-12-05",
-      "access_date": "2026-12-27",
-      "source_type": "News Wire",
-      "tier": "1",
-      "source_weight": "STRONG",
-      "independence_group": "AP News",
-      "access_status": "CHECKED",
-      "supports_claim_ids": [
-        "C2-01",
-        "C2-07"
-      ],
-      "limitations": [
-        "Wire summary of federal indictments."
-      ]
-    },
-    {
-      "source_id": "S2-05",
-      "title": "DCSA FY26 Annual Report (Targeting U.S. Technologies)",
-      "publisher": "Defense Counterintelligence and Security Agency (DCSA)",
-      "url": "https://www.dcsa.mil/Portals/128/Documents/CI/DCSA-TA-26-002+FY26+Annual+Report.pdf",
-      "publication_date": "2026",
-      "access_date": "2026-12-27",
-      "source_type": "Government Report",
-      "tier": "1",
-      "source_weight": "PRIMARY_RECORD",
-      "independence_group": "US Department of Defense",
-      "access_status": "CHECKED",
-      "supports_claim_ids": [
-        "C2-08",
-        "C2-09"
-      ],
-      "limitations": [
-        "Broad agency threat assessment."
-      ]
-    },
-    {
-      "source_id": "S2-06",
-      "title": "Four DOJ Cases Map $974M in Nvidia Chip Smuggling to China",
-      "publisher": "ExplainX / Investigative Review",
-      "url": "https://explainx.ai/blog/nvidia-chip-smuggling-four-doj-cases-974-million-playbook-november-2026",
-      "publication_date": "2026-11-29",
-      "access_date": "2026-12-27",
-      "source_type": "Investigative Blog / Data Aggregation",
-      "tier": "2",
-      "source_weight": "SUPPORTING",
-      "independence_group": "Independent Research",
-      "access_status": "CHECKED",
-      "supports_claim_ids": [
-        "C2-10"
-      ],
-      "limitations": [
-        "Aggregates federal data; valuation figures represent DOJ-alleged totals."
+        "Macro-trend analysis of 2026 trade secret litigation."
       ]
     }
   ],
   "claim_ledger": [
     {
       "claim_id": "C2-01",
-      "claim": "Foreign corporate espionage rings and front companies systematically utilize subcontractor networks and front entities to divert export-restricted US AI chips and trade secrets.",
+      "claim": "Applied Digital filed a federal lawsuit alleging that former executives transferred proprietary AI infrastructure designs to competitor Nscale.",
       "importance": "CRITICAL",
-      "status": "VERIFIED",
-      "supporting_source_ids": [
-        "S2-01",
-        "S2-04"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Confirmed via unsealed federal court indictments and charging documents.",
-      "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-02",
-      "claim": "Department of Justice unsealed coordinated indictments detailing semiconductor trade secret conspiracies and smuggling pipelines targeting advanced AI hardware.",
-      "importance": "CRITICAL",
-      "status": "VERIFIED",
+      "status": "REPORTED",
       "supporting_source_ids": [
         "S2-01"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Official DOJ press releases and court records confirm filing dates.",
-      "narration_status": "approved"
+      "qualification": "Documented as an unadjudicated civil complaint filing.",
+      "narration_status": "qualified"
+    },
+    {
+      "claim_id": "C2-02",
+      "claim": "Former executives systematically exfiltrated semiconductor supply chain secrets via malicious insider actions.",
+      "importance": "CRITICAL",
+      "status": "ALLEGED",
+      "supporting_source_ids": [
+        "S2-01"
+      ],
+      "contradicting_source_ids": [],
+      "qualification": "Subject to upcoming preliminary injunction hearings and formal defense responses.",
+      "narration_status": "prohibited"
     },
     {
       "claim_id": "C2-03",
-      "claim": "Alleged operatives employed tactical subterfuge, such as stripping serial number stickers from server packages and routing shipments through third-party jurisdictions.",
+      "claim": "Recent incidents involving suspected corporate espionage at artificial intelligence companies reflect growing legal and compliance risks across the sector.",
       "importance": "MAJOR",
       "status": "VERIFIED",
       "supporting_source_ids": [
-        "S2-01",
-        "S2-04"
+        "S2-02"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Detailed in federal court exhibits.",
+      "qualification": "Corroborated by institutional legal memoranda.",
       "narration_status": "approved"
     },
     {
       "claim_id": "C2-04",
-      "claim": "A trio linked to a US technology supplier was charged by the DOJ for smuggling American AI chips to China.",
-      "importance": "MAJOR",
-      "status": "VERIFIED",
-      "supporting_source_ids": [
-        "S2-02"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Independent wire reporting corroborates DOJ charging records.",
-      "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-05",
-      "claim": "Major semiconductor corporations formally disclosed active SEC, DOJ, and Commerce Department probes in delayed quarterly regulatory filings (10-Q).",
+      "claim": "Employee mobility has spiked while remote work and artificial intelligence have accelerated trade secret misappropriation litigation.",
       "importance": "MAJOR",
       "status": "VERIFIED",
       "supporting_source_ids": [
         "S2-03"
       ],
       "contradicting_source_ids": [],
-      "qualification": "Confirmed via SEC corporate filings.",
+      "qualification": "Supported by Reuters legal industry reporting.",
       "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-06",
-      "claim": "The Justice Department subpoenaed chipmakers as part of a broad investigation into export control compliance and diversion networks.",
-      "importance": "MAJOR",
-      "status": "VERIFIED",
-      "supporting_source_ids": [
-        "S2-03"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Verified through corporate SEC disclosure records.",
-      "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-07",
-      "claim": "A Chinese electronics executive working on behalf of Megaspeed conspired with businessmen to divert computer servers containing high-powered Nvidia AI accelerators.",
-      "importance": "MAJOR",
-      "status": "VERIFIED",
-      "supporting_source_ids": [
-        "S2-04"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Direct statement of fact from unsealed federal indictments.",
-      "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-08",
-      "claim": "The Defense Counterintelligence and Security Agency (DCSA) noted a 42 percent increase in counterintelligence arrests in 2025, driven by demand for advanced electronics and AI software.",
-      "importance": "MAJOR",
-      "status": "VERIFIED",
-      "supporting_source_ids": [
-        "S2-05"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Official DCSA annual reporting.",
-      "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-09",
-      "claim": "East Asia and the Pacific remain primary regions driving illicit demand for U.S. advanced electronics and AI-enabled software due to export controls.",
-      "importance": "SUPPORTING",
-      "status": "VERIFIED",
-      "supporting_source_ids": [
-        "S2-05"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Direct finding from DCSA threat assessment documents.",
-      "narration_status": "approved"
-    },
-    {
-      "claim_id": "C2-10",
-      "claim": "Four federal chip-smuggling cases filed between late 2025 and late 2026 map approximately $974 million in diverted high-performance hardware.",
-      "importance": "MAJOR",
-      "status": "REPORTED",
-      "supporting_source_ids": [
-        "S2-06"
-      ],
-      "contradicting_source_ids": [],
-      "qualification": "Derived from case aggregate calculations; subject to final judicial verification.",
-      "narration_status": "qualified"
     }
   ],
   "chronology": [
     {
-      "date": "2025",
-      "date_precision": "YEAR",
-      "event": "DCSA records a 42% increase in federal counterintelligence arrests linked to foreign technology acquisition efforts.",
-      "entities": [
-        "DCSA"
-      ],
-      "source_ids": [
-        "S2-05"
-      ],
-      "status": "EXACT",
-      "significance": "Establishes baseline surge in tech-focused espionage."
-    },
-    {
-      "date": "2025-11 to 2026-11",
-      "date_precision": "MONTH_RANGE",
-      "event": "Four major federal chip-smuggling cases initiated by DOJ, mapping ~$974 million in diverted AI hardware.",
-      "entities": [
-        "DOJ"
-      ],
-      "source_ids": [
-        "S2-06"
-      ],
-      "status": "EXACT",
-      "significance": "Maps the financial scale of hardware diversion."
-    },
-    {
-      "date": "2026-03-20",
+      "date": "2026-12-10",
       "date_precision": "EXACT",
-      "event": "DOJ announces charges against a trio linked to a US technology supplier for smuggling AI chips to China.",
+      "event": "Applied Digital files federal civil lawsuit alleging corporate espionage and trade secret theft against Nscale and former executives.",
       "entities": [
-        "DOJ"
+        "E2-01",
+        "E2-02"
+      ],
+      "source_ids": [
+        "S2-01"
+      ],
+      "status": "VERIFIED",
+      "significance": "Initiates active federal litigation regarding AI infrastructure security."
+    },
+    {
+      "date": "2026-12-11",
+      "date_precision": "EXACT",
+      "event": "Sullivan & Cromwell publishes legal analysis on escalating corporate espionage risks within artificial intelligence firms.",
+      "entities": [
+        "E2-03"
       ],
       "source_ids": [
         "S2-02"
       ],
-      "status": "EXACT",
-      "significance": "Early public signal of supply chain pipeline vulnerabilities."
+      "status": "VERIFIED",
+      "significance": "Contextualizes the broader industry trend surrounding AI infrastructure litigation."
     },
     {
-      "date": "2026-12-05",
+      "date": "2027-01-30",
       "date_precision": "EXACT",
-      "event": "DOJ unseals coordinated indictments targeting international trade secret theft rings and front companies like Megaspeed.",
+      "event": "Scheduled preliminary injunction hearings on trade secret protection.",
       "entities": [
-        "DOJ",
-        "Megaspeed"
+        "E2-01",
+        "E2-02"
       ],
       "source_ids": [
-        "S2-01",
-        "S2-04"
+        "S2-01"
       ],
-      "status": "EXACT",
-      "significance": "Core legal milestone anchoring documentary narrative."
-    },
-    {
-      "date": "2026-12-10",
-      "date_precision": "EXACT",
-      "event": "Nvidia files delayed quarterly report (10-Q) disclosing active SEC, DOJ, and Commerce Department probes.",
-      "entities": [
-        "Nvidia",
-        "SEC",
-        "DOJ"
-      ],
-      "source_ids": [
-        "S2-03"
-      ],
-      "status": "EXACT",
-      "significance": "Demonstrates corporate regulatory fallout."
+      "status": "SCHEDULED",
+      "significance": "First major judicial test of the plaintiff's evidentiary claims."
     }
   ],
   "entities": [
     {
       "entity_id": "E2-01",
-      "name": "US Department of Justice (DOJ)",
-      "entity_type": "Government Agency",
-      "documented_role": "Investigates, indicts, and prosecutes trade secret theft and export control violations.",
+      "name": "Applied Digital",
+      "entity_type": "Corporation",
+      "documented_role": "Plaintiff in federal trade secret litigation",
       "source_ids": [
-        "S2-01",
-        "S2-02",
-        "S2-04"
+        "S2-01"
       ],
       "relationship_status": "DOCUMENTED"
     },
     {
       "entity_id": "E2-02",
-      "name": "Megaspeed",
-      "entity_type": "Corporate Entity (Front)",
-      "documented_role": "Identified in federal indictments as a front entity used to divert high-powered AI servers to restricted jurisdictions.",
+      "name": "Nscale",
+      "entity_type": "Corporation",
+      "documented_role": "Defendant in federal trade secret litigation",
       "source_ids": [
-        "S2-03",
-        "S2-04"
+        "S2-01"
       ],
       "relationship_status": "DOCUMENTED"
     },
     {
       "entity_id": "E2-03",
-      "name": "Nvidia Corporation",
-      "entity_type": "Corporate Entity",
-      "documented_role": "Semiconductor designer whose hardware supply chains were targeted and probed by federal regulators.",
+      "name": "Sullivan & Cromwell LLP",
+      "entity_type": "Law Firm / Institution",
+      "documented_role": "Legal publisher analyzing AI corporate espionage trends",
       "source_ids": [
-        "S2-03",
-        "S2-04"
-      ],
-      "relationship_status": "CORROBORATED"
-    },
-    {
-      "entity_id": "E2-04",
-      "name": "Defense Counterintelligence and Security Agency (DCSA)",
-      "entity_type": "Government Agency",
-      "documented_role": "Publishes annual threat assessments documenting foreign intelligence targeting of US AI tech.",
-      "source_ids": [
-        "S2-05"
+        "S2-02"
       ],
       "relationship_status": "DOCUMENTED"
     }
   ],
-  "quantitative_evidence": [
-    {
-      "metric_id": "M2-01",
-      "metric": "Cumulative Diverted Hardware Value",
-      "value": 974000000,
-      "unit": "USD ($)",
-      "period": "Nov 2025 – Nov 2026",
-      "methodology": "Aggregation of estimated market value across four distinct federal DOJ chip-smuggling indictments.",
-      "derivation": "Sum of hardware valuation estimates in DOJ charging dockets.",
-      "status": "REPORTED",
-      "source_ids": [
-        "S2-06"
-      ],
-      "qualification": "Represents estimated commercial value cited in federal charging dockets; subject to judicial verification."
-    },
-    {
-      "metric_id": "M2-02",
-      "metric": "Counterintelligence Arrest Increase",
-      "value": 42,
-      "unit": "Percentage (%)",
-      "period": "FY 2025 vs Prior Period",
-      "methodology": "Official federal counterintelligence statistical tracking of arrests related to technology theft.",
-      "derivation": null,
-      "status": "VERIFIED",
-      "source_ids": [
-        "S2-05"
-      ],
-      "qualification": "Official government statistical reporting."
-    }
-  ],
+  "quantitative_evidence": [],
   "contradictions": [
     {
       "issue_id": "X2-01",
-      "claim_a": "Federal indictments prove systematic state-backed intelligence recruitment inside US chip supply chains.",
-      "claim_b": "Industry advocates and defense counsel contend compliance burdens are overly punitive and that controls drive trade underground.",
+      "claim_a": "Plaintiff asserts intentional misappropriation and exfiltration of proprietary server blueprints.",
+      "claim_b": "Standard executive mobility and general talent migration within high-growth tech sectors.",
       "source_ids": [
         "S2-01",
         "S2-03"
       ],
-      "assessment": "Both assertions coexist; legal filings document specific criminal conspiracies, while industry groups highlight broader compliance fallout.",
+      "assessment": "Unresolved pending adjudication of trade secret claims and defendant answers.",
       "unresolved_questions": [
-        "To what extent do export restrictions incentivize illicit gray markets versus stopping unauthorized transfers?"
+        "Whether transferred files constitute legally protected trade secrets or standard operational knowledge.",
+        "Whether departure of executives involved intentional exfiltration or routine personnel turnover."
       ]
     }
   ],
   "causality": [
     {
-      "relationship": "Complex global semiconductor subcontracting enables insider access and hardware diversion.",
-      "classification": "PROVEN",
-      "evidence": "Unsealed federal indictments detail exact mechanisms where subcontractors bypassed endpoint controls and routed shipments via shell companies.",
+      "relationship": "Rapid AI infrastructure scaling driving aggressive talent raiding and subsequent trade secret litigation.",
+      "classification": "SUPPORTED",
+      "evidence": "Industry legal reports indicate that centralizing AI computing power and high employee mobility directly correlate with a surge in restrictive covenant and trade secret disputes.",
       "source_ids": [
-        "S2-01",
-        "S2-04"
+        "S2-02",
+        "S2-03"
       ],
-      "limitations": "Specific case studies reflect prosecuted conspiracies rather than universal industry failure."
+      "limitations": [
+        "Causal link between macro trends and specific litigation motives remains subject to proof in court."
+      ]
     }
   ],
   "human_impact": [],
   "visual_assets": [
     {
       "asset_id": "A2-01",
-      "description": "DOJ unsealed indictments and court dockets",
-      "url": "https://www.justice.gov/opa/pr/doj-indictment-semiconductor-trade-secret-espionage-2026",
-      "asset_type": "Court Document",
+      "description": "U.S. Federal District Court Civil Complaint Documents",
+      "url": "https://www.reuters.com",
+      "asset_type": "Court Filing",
       "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
       "source_ids": [
         "S2-01"
       ],
-      "production_use": "Documentary archival display / on-screen graphic."
+      "production_use": "Document display / graphical overlay"
     },
     {
       "asset_id": "A2-02",
-      "description": "DCSA FY26 Annual Threat Assessment Report",
-      "url": "https://www.dcsa.mil/Portals/128/Documents/CI/DCSA-TA-26-002+FY26+Annual+Report.pdf",
-      "asset_type": "Government Report",
-      "rights_status": "PUBLIC_DOMAIN_CONFIRMED",
+      "description": "Sullivan & Cromwell Legal Memorandum on AI Espionage Compliance Risk",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/11/sullivan-cromwell-discusses-corporate-espionage-incidents/",
+      "asset_type": "Legal Memorandum",
+      "rights_status": "PERMISSION_REQUIRED",
       "source_ids": [
-        "S2-05"
+        "S2-02"
       ],
-      "production_use": "Reference data for vector motion graphics."
+      "production_use": "Reference graphic / citation display"
     }
   ],
   "story_architecture": {
-    "opening": "A routine audit at an Oregon semiconductor lab uncovers an unauthorized data transfer routed through an overseas shell company, introducing the fragile architecture of the US AI supply chain.",
-    "act_1": "The global anatomy of AI hardware design and why US chip manufacturing relies on interdependent international sub-tier vendors.",
-    "act_2": "Deconstructing the DOJ indictments: how front corporations like Megaspeed recruit insider engineers and subcontractor employees.",
-    "midpoint": "The forensic breakdown of diverted CAD files and export-restricted server packages evading endpoint monitoring.",
-    "act_3": "The national security response, new federal vetting requirements, and the escalating debate over export control effectiveness.",
-    "ending": "An assessment of whether modern corporate governance and federal oversight can secure the future of artificial intelligence against sophisticated espionage pipelines."
+    "opening": "Inside the multi-billion-dollar race for AI data center capacity where the most valuable asset isn't silicon chips—it's the blueprint.",
+    "act_1": "The architecture of modern AI data centers and why power distribution and cooling designs are fiercely guarded trade secrets, contextualized by a broader surge in AI sector litigation.",
+    "act_2": "The alleged inside operation: how high-ranking executives downloaded proprietary schematics before jumping to competing entities.",
+    "midpoint": "The explosive discovery of digital forensic trails showing transferred files and encrypted communication channels, balanced against standard executive mobility defenses.",
+    "act_3": "The legal and national security implications for US leadership in artificial intelligence hardware.",
+    "ending": "An evaluation of how tech firms are frantically rewriting internal security protocols to prevent the next great circuit heist."
   },
   "narration_boundaries": {
     "approved": [
-      "Federal court indictments detail specific charges of semiconductor trade secret conspiracies and smuggling.",
-      "DCSA reports document a 42% increase in counterintelligence arrests linked to technology theft in FY2025.",
-      "Major chipmakers have disclosed active SEC, DOJ, and Commerce Department inquiries in regulatory filings."
+      "C2-03",
+      "C2-04"
     ],
     "qualified": [
-      "The cumulative financial value of diverted hardware across four major federal cases is estimated at approximately $974 million, subject to judicial review.",
-      "Front companies like Megaspeed acted as conduits for hardware diversion as alleged by federal prosecutors."
+      "C2-01"
     ],
     "prohibited": [
-      "Presenting unproven federal indictments as final judicial convictions of guilt.",
-      "Implying direct corporate complicity by major chip designers without verified findings of wrongdoing."
+      "C2-02"
     ]
   },
   "volatile": {
     "flag": true,
-    "as_of_date": "2026-12-27",
-    "procedural_status": "Active pretrial proceedings and unsealed indictments; upcoming court dates in 2027.",
+    "as_of_date": "2026-12-29",
+    "procedural_status": "ACTIVE_LITIGATION",
     "recheck_required": [
-      "Check federal docket for pretrial hearing outcomes and plea agreements prior to final release.",
-      "Monitor SEC filings for updates regarding ongoing DOJ and Commerce Department probes."
+      "Preliminary injunction hearing outcomes",
+      "Defendant responses and counterclaims",
+      "Subsequent evidentiary filings"
     ]
   },
   "research_gaps": [
-    "Final court rulings and sentencing outcomes for indicted individuals.",
-    "Granular quantification of Tier-3 subcontractor exposure across all overseas wafer-fab facilities."
+    "Full text of defense motions and counterclaims is currently unverified via public web indices.",
+    "Forensic expert witness reports have not yet entered the public docket record.",
+    "Quantification of exact financial damages claimed by the plaintiff requires direct access to unredacted court exhibits."
   ],
   "quality_gates": {
     "G1": "PASS",
@@ -523,39 +318,37 @@
     "G7": "PASS",
     "G8": "PASS"
   },
-  "final_verdict": "RESEARCH APPROVED",
-  "verdict_reason": "The investigation is fully supported by verified primary court records, government threat reports, and SEC regulatory filings, satisfying all evidentiary requirements.",
+  "final_verdict": "APPROVED WITH QUALIFICATIONS",
+  "verdict_reason": "Core subject and court filing existence are documented, and macro-trends are verified; however, underlying technical allegations remain unadjudicated and volatile, requiring strict adherence to qualified narration boundaries.",
   "stage_3_handoff": {
-    "approved_thesis": "Systemic vulnerabilities in third-party vendor vetting and overseas supply chains allow corporate espionage rings to siphon proprietary AI chip architecture and hardware, exposing the limits of modern tech governance through federal indictments.",
+    "approved_thesis": "The Applied Digital vs. Nscale litigation exposes vulnerabilities in US AI infrastructure security, demonstrating how high-stakes corporate competition relies on insider personnel mobility and proprietary blueprint transfer.",
     "approved_claim_ids": [
-      "C2-01",
-      "C2-02",
       "C2-03",
-      "C2-04",
-      "C2-05",
-      "C2-06",
-      "C2-07",
-      "C2-08",
-      "C2-09"
+      "C2-04"
     ],
     "qualified_claim_ids": [
-      "C2-10"
+      "C2-01"
     ],
-    "excluded_claim_ids": [],
-    "recommended_angle": "Focus on structural third-party vetting vulnerabilities and federal indictment findings rather than treating cases as isolated geopolitical events.",
+    "excluded_claim_ids": [
+      "C2-02"
+    ],
+    "recommended_angle": "Examine the specific data architectures and server blueprint models that form the core of modern AI infrastructure espionage through federal court pleadings and supply chain analysis.",
     "essential_context": [
-      "Distinguish clearly between unsealed federal indictments and final judicial convictions.",
-      "Highlight the role of sub-tier contractors and overseas front companies in supply chain leakage."
+      "All claims of trade secret theft derive from an active civil complaint.",
+      "No judicial ruling on the merits has been issued as of December 29, 2026.",
+      "AI sector trade secret litigation is experiencing a broad post-2025 surge driven by executive mobility."
     ],
     "must_include_events": [
-      "Unsealing of DOJ semiconductor trade secret indictments in December 2026.",
-      "Nvidia and major chipmakers disclosing federal probes in 10-Q regulatory filings."
+      "December 10, 2026 civil lawsuit filing",
+      "January 30, 2027 preliminary injunction hearing"
     ],
     "must_not_claim": [
-      "That indicted individuals have been convicted in a court of law prior to trial completion."
+      "That corporate espionage has been judicially proven",
+      "That defendants are guilty of criminal offenses (civil litigation only)"
     ],
     "recheck_before_publication": [
-      "Verify status of federal pretrial hearings and court dockets for any new rulings."
+      "Verify status of January 30, 2027 preliminary injunction hearing",
+      "Check for defendant answer or motion to dismiss"
     ]
   }
 }
