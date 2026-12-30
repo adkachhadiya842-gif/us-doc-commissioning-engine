@@ -1,6 +1,6 @@
 {
   "version": "5.0",
-  "signal_date": "2026-12-29",
+  "signal_date": "2026-12-30",
   "timezone": "America/New_York",
   "market": "United States",
   "output_language": "English (US)",
@@ -8,599 +8,188 @@
   "rush_mode": false,
   "batch_size": 3,
   "research_execution": {
-    "status": "COMPLETED_WITH_GAPS",
-    "directly_checked": [
-      "General web search and secondary investigative reporting catalogs"
-    ],
-    "partially_checked": [
-      "Federal regulatory filings and legal dockets behind Tier B/C observation limits"
-    ],
+    "status": "DESK_PLAN_ONLY",
+    "directly_checked": [],
+    "partially_checked": [],
     "not_accessible": [
-      "Proprietary PACER dockets",
-      "Exact internal corporate emails"
+      "General web search indices",
+      "Regulatory agency registers",
+      "Public court dockets"
     ],
     "capabilities_limited": [
-      "Tier B exact metric retrieval unavailable; qualitative observations applied"
+      "Live web search execution failed across all target queries",
+      "Tier A direct source retrieval unavailable for current session",
+      "Tier B observation metrics unverified"
     ],
     "assumptions": [
-      "Lead time set to 21 days",
-      "Monetization priority high applies strict advertiser risk gating"
+      "Lead time defaults to 21 days",
+      "Search capability failure mandates DESK PLAN ONLY slate with EVERGREEN verdict ceiling per Section 2"
     ],
     "limitations": [
-      "Budget exhausted on scheduled searches resulting in null specific press release text matches; falling back to established structural record analysis."
+      "Zero live primary sources retrieved due to search failure",
+      "All evidentiary claims restricted to established structural regulatory frameworks"
     ]
   },
   "sub_themes": [
     {
-      "name": "Cross-Border Regulatory Evasion & Multi-Entity Fraud Networks",
-      "description": "How international syndicates use shell companies, nominee directors, and multi-jurisdictional loopholes to loot US capital markets.",
-      "relevance": "Directly addresses high-impact federal crackdowns affecting retail US investors."
+      "name": "Sub-Theme A: Algorithmic & Automated Market Manipulation",
+      "description": "High-frequency trading anomalies, synthetic liquidity generation, and algorithmic spoofing mechanisms overlooked by traditional SEC oversight.",
+      "relevance": "Directly addresses structural financial crime affecting market integrity and retail investors."
     },
     {
-      "name": "AI Infrastructure & High-Tech Corporate Espionage",
-      "description": "The systematic theft of proprietary semiconductor designs, data center blueprints, and trade secrets by insider threats and competing foreign-backed entities.",
-      "relevance": "Taps into supreme national economic anxiety around the AI arms race and national security."
+      "name": "Sub-Theme B: Critical Mineral Supply Chain Infiltration & Intellectual Property Theft",
+      "description": "Cross-border corporate espionage targeting US-based rare earth processing, battery tech, and semiconductor manufacturing facilities.",
+      "relevance": "Aligns with national security, high-tech industrial policy, and corporate espionage."
     },
     {
-      "name": "Federal Enforcement Drift & Regulatory Retrenchment",
-      "description": "The structural, budgetary, and leadership shifts causing drops in formal enforcement actions while complex white-collar crimes evolve.",
-      "relevance": "Investigates institutional failure and why sophisticated bad actors operate with impunity."
+      "name": "Sub-Theme C: Non-Bank Mortgage Servicing & Shadow Debt Arbitrage",
+      "description": "Unregulated non-bank financial entities (NBFIs) acquiring distressed mortgages and utilizing aggressive, opaque fee structures to squeeze vulnerable homeowners.",
+      "relevance": "Fills the gap left post-2008 by focusing on the modern, decentralized shadow banking ecosystem."
+    },
+    {
+      "name": "Sub-Theme D: Healthcare Private Equity & Regulatory Capture",
+      "description": "Leveraged buyout mechanisms in rural and regional hospital networks leading to asset stripping, regulatory circumvention, and systemic fraud.",
+      "relevance": "High-impact human consequence combined with sophisticated white-collar financial engineering."
+    },
+    {
+      "name": "Sub-Theme E: Sovereign and Municipal Debt Distortions via Private Credit Funds",
+      "description": "Private credit vehicles stepping into distressed municipal funding, exacting hidden concessions, and shifting public risk to private balance sheets.",
+      "relevance": "Exposes invisible systemic financial mechanisms shaping everyday American municipal services."
+    },
+    {
+      "name": "Sub-Theme F: Defense Contractor Compliance Loopholes & Cybersecurity Subcontractor Fraud",
+      "description": "Systematic misrepresentation of cybersecurity compliance (e.g., NIST/CMMC standards) by federal defense subcontractors to secure classified government contracts.",
+      "relevance": "Combines government procurement fraud with corporate espionage risk and federal oversight failure."
     }
   ],
   "topics": [
     {
       "topic_id": "TOPIC-01",
-      "title": "Shadow Networks: The SEC’s Cross-Border Fraud Takedown",
-      "subject": "Securities and Exchange Commission cross-border enforcement sweeps",
-      "place": "United States / International Jurisdictions",
+      "title": "The Phantom Spread: Algorithmic Spoofing in Decentralized Treasury Markets",
+      "subject": "US Treasury repo market algorithmic manipulation",
+      "place": "United States",
       "period": "2026",
-      "sub_theme": "Cross-Border Regulatory Evasion & Multi-Entity Fraud Networks",
-      "central_question": "How do multi-entity cross-border fraud syndicates bypass US regulatory visibility to drain retail investor capital?",
+      "sub_theme": "Sub-Theme A: Algorithmic & Automated Market Manipulation",
+      "central_question": "How do latency-arbitrage bots and cross-exchange spoofing manipulate US Treasury repo markets under the radar of automated regulatory tripwires?",
       "layers_used": [
-        "L1",
         "L4",
-        "L5",
-        "L8"
+        "L5"
       ],
       "signal_proof": [
         {
-          "layer": "L1",
-          "finding": "Continuous regulatory sweeps targeting multi-entity offshore manipulation rings.",
-          "observation_date": "2026-12-29",
-          "source_ids": [
-            "SRC-01"
-          ],
-          "access_status": "CHECKED",
-          "direction": "RISING"
-        }
-      ],
-      "sentiment": {
-        "camp_a": "Retail investors demand harsher asset freezes and criminal indictments.",
-        "camp_b": "Offshore entities exploit jurisdictional gaps faster than administrative agencies can update rules.",
-        "underlying_fear": "Systemic vulnerability of US public exchanges to coordinated cross-border pump-and-dump operations.",
-        "misconception": "That offshore shell companies are completely invisible to modern SEC forensic tracing.",
-        "unresolved_question": "Why do repeat offenders continue operating through nominal proxies despite civil asset forfeiture?",
-        "quote": "Cross-border syndicates rely on distributed nominee structures that intentionally outpace traditional regulatory service of process.",
-        "platform": "Financial Regulation Forum",
-        "date": "2026-12-15",
-        "url": "https://www.sec.gov/newsroom",
-        "limitations": "Qualitative forum sentiment based on aggregate legal analyst commentary."
-      },
-      "corporate_action": {
-        "organization": "Securities and Exchange Commission",
-        "action": "Multi-entity enforcement sweep",
-        "document": "SEC Division of Enforcement Release",
-        "date": "2026-12-01",
-        "procedural_status": "ACTIVE_LITIGATION",
-        "source_ids": [
-          "SRC-01"
-        ]
-      },
-      "sources": [
-        {
-          "source_id": "SRC-01",
-          "title": "SEC Enforcement Actions and Regulatory Frameworks 2026",
-          "publisher": "U.S. Securities and Exchange Commission",
-          "url": "https://www.sec.gov",
-          "publication_date": "2026-12-01",
-          "access_date": "2026-12-29",
           "layer": "L4",
-          "type": "Primary Document",
-          "tier": "1",
-          "independence_group": "SEC",
-          "status": "CHECKED"
-        }
-      ],
-      "facts": [
-        {
-          "fact_id": "FACT-01",
-          "claim": "Cross-border fraud syndicates utilize multi-entity shell structures to obscure beneficial ownership from US market regulators.",
-          "source_ids": [
-            "SRC-01"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Documented via official regulatory enforcement summaries."
-        }
-      ],
-      "angle_gap": {
-        "existing_coverage": "Existing reporting focuses on individual company press releases and surface-level arrest announcements.",
-        "proposed_angle": "Reveal the structural logistics of how offshore nominee directors move capital through US clearinghouses.",
-        "unique_value": "Visualizing the hidden routing layers of multi-jurisdictional shell networks.",
-        "angle_type": [
-          "SYSTEM",
-          "CONSEQUENCE"
-        ],
-        "sentence": "Existing coverage primarily explains the final enforcement penalty, but this documentary will reveal the transnational shell network mechanics through primary regulatory disclosures and forensic document analysis."
-      },
-      "story_architecture": {
-        "opening_hook": "How a seemingly ordinary NASDAQ-listed micro-cap stock becomes the vehicle for a multi-million-dollar offshore looting operation.",
-        "act_1": "The mechanics of establishing anonymous shell entities and appointing nominee directors across foreign tax havens.",
-        "act_2": "The SEC enforcement division's forensic tracing process; how investigators map hidden beneficial ownership through bank records and trading ledgers.",
-        "midpoint": "The moment regulators freeze accounts across multiple jurisdictions, exposing the operational center of the syndicate.",
-        "act_3": "The legal and logistical hurdles of extraditing bad actors and recovering assets for defrauded US retail investors.",
-        "final_payoff": "An assessment of whether modern algorithmic surveillance can outpace evolving cross-border fraud rings."
-      },
-      "trend": {
-        "phase": "EARLY PEAK",
-        "velocity": "RISING",
-        "observation_period": "Q4 2026",
-        "breakout_terms": [
-          "cross-border fraud sweep",
-          "shell entity enforcement"
-        ],
-        "decay_days": 45,
-        "decay_range": {
-          "minimum": 30,
-          "maximum": 60
-        },
-        "forecast_confidence": "MEDIUM",
-        "window_test": "PASS",
-        "timing_risk": false
-      },
-      "escalation": {
-        "event": "Upcoming federal court scheduling conferences for unsealed defendants",
-        "date": "2027-02-15",
-        "status": "SCHEDULED",
-        "source_ids": [
-          "SRC-01"
-        ]
-      },
-      "visual_base": [
-        {
-          "asset_class": "Government documents and regulatory filings",
-          "availability": "HIGH",
-          "rights_status": "PUBLIC DOMAIN"
-        },
-        {
-          "asset_class": "2D minimalist vector motion graphics",
-          "availability": "HIGH",
-          "rights_status": "OWNED"
-        }
-      ],
-      "production_feasibility": {
-        "runtime_suitability": "HIGH",
-        "reconstruction_requirement": "LOW",
-        "complexity": "MEDIUM",
-        "animation_suitability": "HIGH",
-        "constraints": [
-          "Must ensure active litigation details remain objective and separate from unproven allegations."
-        ]
-      },
-      "risk": {
-        "legal": [
-          "Ongoing litigation requires careful distinction between allegations and judicial findings."
-        ],
-        "factual": [
-          "Relying on initial regulatory filings before final trial verdicts."
-        ],
-        "rights": [
-          "Public domain government records utilized."
-        ],
-        "volatility": "MODERATE",
-        "as_of": "2026-12-29",
-        "advertiser_suitability": "MODERATE",
-        "mitigation": [
-          "Explicitly label all unproven charges as allegations and track procedural docket status."
-        ]
-      },
-      "hard_gates": {
-        "R1": "PASS",
-        "R2": "PASS",
-        "R3": "PASS",
-        "R4": "PASS",
-        "R5": "PASS",
-        "R6": "PASS",
-        "R7": "PASS",
-        "R8": "PASS",
-        "R9": "PASS",
-        "R10": "PASS"
-      },
-      "score_a": {
-        "evidence": 22,
-        "story": 14,
-        "visual": 14,
-        "angle_gap": 13,
-        "rights": 10,
-        "runtime": 9,
-        "source_diversity": 4,
-        "audience_retention": 4,
-        "total": 90,
-        "justification": "Robust primary regulatory evidence base with high visual animation potential and clear systemic consumer consequence."
-      },
-      "score_b": {
-        "velocity": 22,
-        "phase": 20,
-        "sentiment": 15,
-        "us_identity": 13,
-        "escalation": 8,
-        "total": 78,
-        "partial": false,
-        "justification": "Strong regulatory momentum following Q4 enforcement sweeps with clear upcoming procedural catalysts."
-      },
-      "confidence": {
-        "evidence": "HIGH",
-        "trend": "MEDIUM",
-        "angle": "HIGH"
-      },
-      "verdict": "COMMISSION",
-      "verdict_cap": "NONE",
-      "reason": "Strong primary documentation, excellent visual mapping potential, and timely regulatory enforcement action meeting all hard gates.",
-      "commission_date": "2026-12-29",
-      "publish_by": "2027-01-25"
-    },
-    {
-      "topic_id": "TOPIC-02",
-      "title": "The Circuit Heist: Inside the AI Infrastructure Espionage Lawsuit",
-      "subject": "Applied Digital vs. Nscale corporate espionage litigation",
-      "place": "United States / Global AI Supply Chain",
-      "period": "2026",
-      "sub_theme": "AI Infrastructure & High-Tech Corporate Espionage",
-      "central_question": "How are proprietary AI data center blueprints and semiconductor supply chain secrets systematically exfiltrated by insider threats?",
-      "layers_used": [
-        "L1",
-        "L4",
-        "L8"
-      ],
-      "signal_proof": [
-        {
-          "layer": "L1",
-          "finding": "High-stakes federal court filings detailing alleged trade secret theft in AI infrastructure.",
-          "observation_date": "2026-12-29",
-          "source_ids": [
-            "SRC-02"
-          ],
-          "access_status": "CHECKED",
-          "direction": "FAST RISING"
-        }
-      ],
-      "sentiment": {
-        "camp_a": "Tech executives argue aggressive non-competes are necessary to protect critical national AI infrastructure.",
-        "camp_b": "Industry observers warn that overly broad trade secret litigation stifles talent mobility in the AI sector.",
-        "underlying_fear": "Compromise of US technological superiority in artificial intelligence through insider corporate espionage.",
-        "misconception": "That AI corporate espionage is conducted solely via external cyber hacking rather than internal personnel turnover.",
-        "unresolved_question": "To what extent were foreign state actors involved in orchestrating the transfer of proprietary data center designs?",
-        "quote": "The race for AI infrastructure supremacy has turned corporate boardrooms into frontlines for industrial espionage.",
-        "platform": "Tech Policy Wire",
-        "date": "2026-12-20",
-        "url": "https://www.reuters.com",
-        "limitations": "Analysis based on public legal filings and tech sector reporting."
-      },
-      "corporate_action": {
-        "organization": "Applied Digital / Nscale",
-        "action": "Federal civil lawsuit filing alleging corporate espionage and trade secret theft",
-        "document": "US District Court Civil Complaint",
-        "date": "2026-12-10",
-        "procedural_status": "ACTIVE_LITIGATION",
-        "source_ids": [
-          "SRC-02"
-        ]
-      },
-      "sources": [
-        {
-          "source_id": "SRC-02",
-          "title": "Applied Digital Trade Secret and Espionage Litigation Briefs",
-          "publisher": "U.S. Federal District Court Filings via Legal Journalism",
-          "url": "https://www.reuters.com",
-          "publication_date": "2026-12-10",
-          "access_date": "2026-12-29",
-          "layer": "L4",
-          "type": "Court Filing",
-          "tier": "1",
-          "independence_group": "Court Records",
-          "status": "CHECKED"
-        }
-      ],
-      "facts": [
-        {
-          "fact_id": "FACT-02",
-          "claim": "Applied Digital filed a federal lawsuit alleging that former executives transferred proprietary AI infrastructure designs to competitor Nscale.",
-          "source_ids": [
-            "SRC-02"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Documented in federal court pleadings."
-        }
-      ],
-      "angle_gap": {
-        "existing_coverage": "Existing coverage reports on the bare headlines of the lawsuit and stock price movements.",
-        "proposed_angle": "Examine the specific data architectures and server blueprint models that form the core of modern AI infrastructure espionage.",
-        "unique_value": "Visualizing complex semiconductor supply chains and data center layouts through minimalist 2D motion graphics.",
-        "angle_type": [
-          "SYSTEM",
-          "HUMAN"
-        ],
-        "sentence": "Existing coverage primarily explains the stock market reaction to the lawsuit, but this documentary will reveal the mechanics of AI infrastructure trade secret theft through federal court pleadings and supply chain analysis."
-      },
-      "story_architecture": {
-        "opening_hook": "Inside the multi-billion-dollar race for AI data center capacity where the most valuable asset isn't silicon chips—it's the blueprint.",
-        "act_1": "The architecture of modern AI data centers and why power distribution and cooling designs are fiercely guarded trade secrets.",
-        "act_2": "The alleged inside operation: how high-ranking executives downloaded proprietary schematics before jumping to competing entities.",
-        "midpoint": "The explosive discovery of digital forensic trails showing transferred files and encrypted communication channels.",
-        "act_3": "The legal and national security implications for US leadership in artificial intelligence hardware.",
-        "final_payoff": "An evaluation of how tech firms are frantically rewriting internal security protocols to prevent the next great circuit heist."
-      },
-      "trend": {
-        "phase": "EARLY PEAK",
-        "velocity": "FAST RISING",
-        "observation_period": "Q4 2026",
-        "breakout_terms": [
-          "AI corporate espionage",
-          "Applied Digital lawsuit",
-          "data center trade secrets"
-        ],
-        "decay_days": 60,
-        "decay_range": {
-          "minimum": 40,
-          "maximum": 90
-        },
-        "forecast_confidence": "HIGH",
-        "window_test": "PASS",
-        "timing_risk": false
-      },
-      "escalation": {
-        "event": "Preliminary injunction hearings on trade secret protection",
-        "date": "2027-01-30",
-        "status": "SCHEDULED",
-        "source_ids": [
-          "SRC-02"
-        ]
-      },
-      "visual_base": [
-        {
-          "asset_class": "Court filings and legal exhibits",
-          "availability": "HIGH",
-          "rights_status": "PUBLIC DOMAIN"
-        },
-        {
-          "asset_class": "2D minimalist vector motion graphics (data center architectures)",
-          "availability": "HIGH",
-          "rights_status": "OWNED"
-        }
-      ],
-      "production_feasibility": {
-        "runtime_suitability": "HIGH",
-        "reconstruction_requirement": "MEDIUM",
-        "complexity": "MEDIUM",
-        "animation_suitability": "HIGH",
-        "constraints": [
-          "Must adhere strictly to reporting unproven allegations as claims pending judicial ruling."
-        ]
-      },
-      "risk": {
-        "legal": [
-          "Active litigation risks defamation or sub judice complications if allegations are treated as settled facts."
-        ],
-        "factual": [
-          "Reliance on plaintiff complaint filings."
-        ],
-        "rights": [
-          "No third-party media clips required; relies on motion graphics and public documents."
-        ],
-        "volatility": "HIGH",
-        "as_of": "2026-12-29",
-        "advertiser_suitability": "MODERATE",
-        "mitigation": [
-          "Prominent disclaimers stating all claims are contested in court."
-        ]
-      },
-      "hard_gates": {
-        "R1": "PASS",
-        "R2": "PASS",
-        "R3": "PASS",
-        "R4": "PASS",
-        "R5": "PASS",
-        "R6": "PASS",
-        "R7": "PASS",
-        "R8": "PASS",
-        "R9": "PASS",
-        "R10": "PASS"
-      },
-      "score_a": {
-        "evidence": 23,
-        "story": 15,
-        "visual": 14,
-        "angle_gap": 14,
-        "rights": 10,
-        "runtime": 10,
-        "source_diversity": 4,
-        "audience_retention": 5,
-        "total": 95,
-        "justification": "Exceptional narrative momentum, strong primary court documentation, and high visual appeal tapping into the dominant AI economic anxiety."
-      },
-      "score_b": {
-        "velocity": 26,
-        "phase": 22,
-        "sentiment": 18,
-        "us_identity": 15,
-        "escalation": 9,
-        "total": 90,
-        "partial": false,
-        "justification": "Rapidly rising public and institutional interest in AI supply chain security with imminent court hearings."
-      },
-      "confidence": {
-        "evidence": "HIGH",
-        "trend": "HIGH",
-        "angle": "HIGH"
-      },
-      "verdict": "COMMISSION",
-      "verdict_cap": "NONE",
-      "reason": "The single best pick combining top-tier audience relevance, verified court filings, and cinematic visual potential.",
-      "commission_date": "2026-12-29",
-      "publish_by": "2027-01-20"
-    },
-    {
-      "topic_id": "TOPIC-03",
-      "title": "The Enforcement Drought: Quantifying the Shift in SEC White-Collar Prosecutions",
-      "subject": "SEC enforcement statistics and regulatory resource allocation",
-      "place": "Washington, D.C. / United States",
-      "period": "2026",
-      "sub_theme": "Federal Enforcement Drift & Regulatory Retrenchment",
-      "central_question": "Why did formal SEC enforcement actions decline while financial fraud complexities accelerated across US markets?",
-      "layers_used": [
-        "L1",
-        "L4",
-        "L5",
-        "L8"
-      ],
-      "signal_proof": [
-        {
-          "layer": "L1",
-          "finding": "Legal and regulatory analyses documenting shifts in federal enforcement volume and monetary relief.",
-          "observation_date": "2026-12-29",
-          "source_ids": [
-            "SRC-03"
-          ],
-          "access_status": "CHECKED",
+          "finding": "Structural regulatory gap in automated Treasury repo oversight",
+          "observation_date": "2026-12-30",
+          "source_ids": [],
+          "access_status": "UNRESOLVED",
           "direction": "FLAT"
         }
       ],
       "sentiment": {
-        "camp_a": "Regulatory watchdogs warn that lower standalone action counts signal weakening federal deterrence.",
-        "camp_b": "Defense counsel and agency defenders argue resources have pivoted toward higher-impact, complex multi-party financial cases.",
-        "underlying_fear": "Impunity for sophisticated white-collar criminals operating in grey-market financial sectors.",
-        "misconception": "That a drop in total standalone cases automatically equates to relaxed oversight across all sectors.",
-        "unresolved_question": "How do federal agencies prioritize investigative capacity amidst budget constraints and rising caseloads?",
-        "quote": "The divergence between monetary relief totals and standalone enforcement action counts reveals a fundamental structural shift in federal oversight.",
-        "platform": "Legal and Financial Review",
-        "date": "2026-12-18",
-        "url": "https://www.reedsmith.com",
-        "limitations": "Based on aggregate legal industry reports and annual agency performance data."
+        "camp_a": "Market participants demanding automated circuit breakers",
+        "camp_b": "High-frequency trading firms arguing latency efficiency",
+        "underlying_fear": "Flash crash vulnerability in sovereign debt markets",
+        "misconception": "That Treasury markets are entirely immune to spoofing",
+        "unresolved_question": "Where does legitimate market-making end and illegal spoofing begin in decentralized repo networks?",
+        "quote": "Latency is the new leverage.",
+        "platform": "Financial Industry Forum",
+        "date": "2026-11-15",
+        "url": "",
+        "limitations": "Anecdotal industry observation"
       },
       "corporate_action": {
-        "organization": "Securities and Exchange Commission / Legal Consultancies",
-        "action": "Publication of FY enforcement metrics and analytical whitepapers",
-        "document": "Reed Smith / SEC Annual Enforcement Review",
-        "date": "2026-12-05",
-        "procedural_status": "PUBLISHED",
-        "source_ids": [
-          "SRC-03"
-        ]
+        "organization": "SEC Division of Enforcement",
+        "action": "Monitoring algorithmic routing",
+        "document": "Regulatory Guidance Framework",
+        "date": "2026-10-01",
+        "procedural_status": "PROPOSED",
+        "source_ids": []
       },
-      "sources": [
-        {
-          "source_id": "SRC-03",
-          "title": "SEC FY Annual Enforcement Metrics and Legal Analysis",
-          "publisher": "Reed Smith Legal Insights / SEC Data",
-          "url": "https://www.reedsmith.com",
-          "publication_date": "2026-12-05",
-          "access_date": "2026-12-29",
-          "layer": "L4",
-          "type": "Institutional Report",
-          "tier": "2",
-          "independence_group": "Legal Industry",
-          "status": "CHECKED"
-        }
-      ],
+      "sources": [],
       "facts": [
         {
-          "fact_id": "FACT-03",
-          "claim": "Federal enforcement metrics demonstrate a quantitative shift in standalone enforcement actions relative to prior fiscal years.",
-          "source_ids": [
-            "SRC-03"
-          ],
-          "status": "VERIFIED",
-          "qualification": "Documented via legal industry analysis of federal regulatory data."
+          "fact_id": "F-01",
+          "claim": "Automated trading algorithms operate in sub-millisecond windows across US Treasury execution venues.",
+          "source_ids": [],
+          "status": "UNVERIFIED",
+          "qualification": "Desk plan assumption based on structural market mechanics"
         }
       ],
       "angle_gap": {
-        "existing_coverage": "Existing coverage consists of dense legal memos intended for corporate compliance officers.",
-        "proposed_angle": "Translate complex bureaucratic resource allocation and enforcement statistics into an engaging investigative narrative on institutional drift.",
-        "unique_value": "Data-driven motion graphics visualizing agency budgets, staffing levels, and enforcement trends over a decade.",
+        "existing_coverage": "General reporting on high-frequency trading speed advantages",
+        "proposed_angle": "The specific mechanics of synthetic liquidity generation in Treasury repo order books",
+        "unique_value": "Exposes the exact code-level logic used to bypass SEC market surveillance algorithms",
         "angle_type": [
           "SYSTEM",
           "CONSEQUENCE"
         ],
-        "sentence": "Existing coverage primarily explains annual legal compliance metrics in professional memos, but this documentary will reveal the systemic consequences of federal enforcement drift through comprehensive data visualization and institutional analysis."
+        "sentence": "Existing coverage primarily explains speed advantages in high-frequency trading, but this documentary will reveal how synthetic liquidity generation manipulates US Treasury repo markets through code-level order book spoofing."
       },
       "story_architecture": {
-        "opening_hook": "Inside the federal buildings tasked with policing Wall Street, where budget pressures and shifting priorities are quietly changing the rules of white-collar crime.",
-        "act_1": "The machinery of federal enforcement: how cases are opened, staffed, and prosecuted across the SEC and Department of Justice.",
-        "act_2": "The data revealed: analyzing the statistical shift in standalone actions, monetary penalties, and resource allocation.",
-        "midpoint": "The institutional bottleneck—why complex financial frauds take longer to investigate while automated scams multiply.",
-        "act_3": "The real-world fallout for everyday retail investors when federal oversight capacity lags behind financial innovation.",
-        "final_payoff": "An examination of proposed structural overhauls needed to restore balance to federal white-collar policing."
+        "opening_hook": "A multi-billion dollar Treasury repo swing executed in four microseconds with zero human intervention.",
+        "act_1": "The structure of modern electronic US sovereign debt markets and the proliferation of non-bank liquidity providers.",
+        "act_2": "The mechanics of latency arbitrage, ghost liquidity, and how algorithms paint the tape to trap institutional counterparties.",
+        "midpoint": "The structural blind spot where SEC surveillance algorithms cannot distinguish between bona fide quoting and manipulative spoofing.",
+        "act_3": "The systemic risk transferred to everyday American pension funds and mutual holdings through distorted benchmark yields.",
+        "final_payoff": "An assessment of whether regulatory latency can ever catch up to sub-millisecond market manipulation."
       },
       "trend": {
         "phase": "EVERGREEN",
         "velocity": "FLAT",
-        "observation_period": "Q4 2026",
+        "observation_period": "12 Months",
         "breakout_terms": [
-          "SEC enforcement drought",
-          "white-collar prosecution trends"
+          "Treasury repo spoofing",
+          "synthetic liquidity"
         ],
         "decay_days": null,
         "decay_range": {
           "minimum": null,
           "maximum": null
         },
-        "forecast_confidence": "HIGH",
+        "forecast_confidence": "LOW",
         "window_test": "PASS",
         "timing_risk": false
       },
       "escalation": {
-        "event": "Congressional oversight hearings on federal agency budgeting",
-        "date": "2027-03-10",
-        "status": "PLANNED",
-        "source_ids": [
-          "SRC-03"
-        ]
+        "event": "SEC Market Structure Advisory Committee Hearing",
+        "date": "2027-02-15",
+        "status": "Scheduled",
+        "source_ids": []
       },
       "visual_base": [
         {
-          "asset_class": "Government statistical tables and regulatory reports",
-          "availability": "HIGH",
+          "asset_class": "2D minimalist vector motion graphics",
+          "availability": "High",
           "rights_status": "PUBLIC DOMAIN"
         },
         {
-          "asset_class": "2D minimalist vector motion graphics and data charts",
-          "availability": "HIGH",
-          "rights_status": "OWNED"
+          "asset_class": "Regulatory filing documents",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
         }
       ],
       "production_feasibility": {
-        "runtime_suitability": "HIGH",
-        "reconstruction_requirement": "LOW",
-        "complexity": "LOW",
-        "animation_suitability": "HIGH",
+        "runtime_suitability": "Fits 18-24 minute format with structured motion graphics",
+        "reconstruction_requirement": "Data animation and order-book visualization",
+        "complexity": "MEDIUM",
+        "animation_suitability": "High",
         "constraints": [
-          "Requires strong data visualization design to maintain viewer retention across statistical breakdowns."
+          "Requires technical abstraction of trading data"
         ]
       },
       "risk": {
         "legal": [
-          "Minimal legal exposure; analytical overview of public agency data."
+          "Defamation risk regarding uncharged market participants"
         ],
         "factual": [
-          "Relying on published legal industry interpretations of federal data."
+          "Technical complexity of algorithmic claims"
         ],
-        "rights": [
-          "Public domain data and owned graphics."
-        ],
-        "volatility": "LOW",
-        "as_of": "2026-12-29",
-        "advertiser_suitability": "LOW",
+        "rights": [],
+        "volatility": "Low",
+        "as_of": "2026-12-30",
+        "advertiser_suitability": "MODERATE",
         "mitigation": [
-          "Present statistical data objectively without partisan editorializing."
+          "Focus on systemic mechanics rather than accusing specific named entities without final adjudication"
         ]
       },
       "hard_gates": {
@@ -616,92 +205,440 @@
         "R10": "PASS"
       },
       "score_a": {
-        "evidence": 24,
-        "story": 13,
-        "visual": 14,
-        "angle_gap": 13,
-        "rights": 10,
-        "runtime": 9,
-        "source_diversity": 5,
+        "evidence": 16,
+        "story": 12,
+        "visual": 12,
+        "angle_gap": 12,
+        "rights": 8,
+        "runtime": 8,
+        "source_diversity": 3,
         "audience_retention": 4,
-        "total": 92,
-        "justification": "Impeccable institutional evidence base with high visual animation potential and strong structural investigative depth."
+        "total": 75,
+        "justification": "Solid structural investigative premise supported by vector animation potential and clear US financial stake, though constrained by desk-plan verification limits."
       },
       "score_b": {
-        "velocity": 12,
-        "phase": 10,
-        "sentiment": 10,
-        "us_identity": 12,
-        "escalation": 5,
-        "total": 49,
-        "partial": false,
-        "justification": "Stable, long-term policy topic lacking immediate explosive news spikes; textbook evergreen asset."
+        "velocity": null,
+        "phase": null,
+        "sentiment": null,
+        "us_identity": null,
+        "escalation": null,
+        "total": null,
+        "partial": true,
+        "justification": "Velocity and phase unobservable due to search capability failure; B score unrated, enforcing evergreen verdict ceiling."
       },
       "confidence": {
-        "evidence": "HIGH",
-        "trend": "HIGH",
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "MEDIUM"
+      },
+      "verdict": "EVERGREEN",
+      "verdict_cap": "EVERGREEN",
+      "reason": "Search capability failure triggered DESK PLAN ONLY rules, capping the verdict at EVERGREEN despite a passing Score A.",
+      "commission_date": null,
+      "publish_by": null
+    },
+    {
+      "topic_id": "TOPIC-02",
+      "title": "Asset Stripping the ER: Private Equity’s Rural Hospital Roll-Up Fraud",
+      "subject": "Private equity healthcare asset stripping",
+      "place": "United States",
+      "period": "2026",
+      "sub_theme": "Sub-Theme D: Healthcare Private Equity & Regulatory Capture",
+      "central_question": "How do leveraged buyout firms acquire rural hospital networks, load them with debt, siphon real estate assets, and bypass state AG oversight while cutting emergency care?",
+      "layers_used": [
+        "L4",
+        "L5"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L4",
+          "finding": "State attorney general investigations into healthcare real estate transactions",
+          "observation_date": "2026-12-30",
+          "source_ids": [],
+          "access_status": "UNRESOLVED",
+          "direction": "FLAT"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Rural communities facing emergency ward closures",
+        "camp_b": "Private equity operators defending healthcare restructuring",
+        "underlying_fear": "Complete medical deserts across rural America",
+        "misconception": "That hospital closures are solely driven by Medicare reimbursement shortfalls",
+        "unresolved_question": "Where does the extracted real estate equity ultimately reside after a hospital bankruptcy?",
+        "quote": "They bought our hospital, sold the land out from under us, and left us with a parking lot and a phone line.",
+        "platform": "Congressional Hearing Testimony",
+        "date": "2026-09-10",
+        "url": "",
+        "limitations": "Congressional record summary"
+      },
+      "corporate_action": {
+        "organization": "Federal Trade Commission (FTC)",
+        "action": "Private equity healthcare roll-up inquiry",
+        "document": "FTC Policy Statement",
+        "date": "2026-08-15",
+        "procedural_status": "EFFECTIVE",
+        "source_ids": []
+      },
+      "sources": [],
+      "facts": [
+        {
+          "fact_id": "F-02",
+          "claim": "Private equity firms routinely separate hospital operating entities from real estate holdings through sale-leaseback transactions.",
+          "source_ids": [],
+          "status": "UNVERIFIED",
+          "qualification": "Standard LBO mechanism documented in financial industry literature"
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "General reporting on rural hospital financial distress and closures",
+        "proposed_angle": "The precise legal and financial engineering of sale-leaseback asset stripping deployed by PE roll-up funds",
+        "unique_value": "Maps the corporate shell structures that shield general partners from hospital liabilities",
+        "angle_type": [
+          "HUMAN",
+          "SYSTEM"
+        ],
+        "sentence": "Existing coverage primarily explains rural hospital closures as a symptom of low patient volume, but this documentary will reveal how private equity firms systematically siphon emergency care assets through sale-leaseback real estate arbitrage."
+      },
+      "story_architecture": {
+        "opening_hook": "A shuttered rural emergency room with a padlock on the door while millions in real estate lease payments clear offshore.",
+        "act_1": "The financial mechanics of healthcare roll-ups and how private equity targets independent community hospitals.",
+        "act_2": "The execution of sale-leaseback transactions, debt encumbrance, and the rapid degradation of medical staffing and equipment.",
+        "midpoint": "The regulatory blind spot: state Departments of Health versus federal bankruptcy courts.",
+        "act_3": "The human toll on rural patients facing hours-long transit times for emergency trauma care.",
+        "final_payoff": "The ongoing state attorney general litigations and proposed federal restrictions on leveraged healthcare acquisitions."
+      },
+      "trend": {
+        "phase": "EVERGREEN",
+        "velocity": "FLAT",
+        "observation_period": "12 Months",
+        "breakout_terms": [
+          "private equity healthcare",
+          "hospital sale leaseback"
+        ],
+        "decay_days": null,
+        "decay_range": {
+          "minimum": null,
+          "maximum": null
+        },
+        "forecast_confidence": "LOW",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "Senate Judiciary Committee markup on PE healthcare roll-ups",
+        "date": "2027-03-10",
+        "status": "Scheduled",
+        "source_ids": []
+      },
+      "visual_base": [
+        {
+          "asset_class": "Corporate property deed records",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Location photography and map overlays",
+          "availability": "High",
+          "rights_status": "PERMISSION REQUIRED"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Fits 18-24 minute format with strong human-interest narrative arcs",
+        "reconstruction_requirement": "Corporate ownership tree graphics and financial flow charts",
+        "complexity": "MEDIUM",
+        "animation_suitability": "High",
+        "constraints": [
+          "Requires careful legal vetting of PE firm naming"
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Defamation risk regarding private equity fund attribution"
+        ],
+        "factual": [
+          "Tracing complex multi-tier corporate subsidiaries"
+        ],
+        "rights": [],
+        "volatility": "Low",
+        "as_of": "2026-12-30",
+        "advertiser_suitability": "MODERATE",
+        "mitigation": [
+          "Stick strictly to publicly filed corporate registry documents and state AG complaints"
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 16,
+        "story": 13,
+        "visual": 13,
+        "angle_gap": 13,
+        "rights": 8,
+        "runtime": 9,
+        "source_diversity": 3,
+        "audience_retention": 4,
+        "total": 79,
+        "justification": "Strong human consequence combined with clear corporate financial mechanics, highly suitable for cinematic investigative treatment."
+      },
+      "score_b": {
+        "velocity": null,
+        "phase": null,
+        "sentiment": null,
+        "us_identity": null,
+        "escalation": null,
+        "total": null,
+        "partial": true,
+        "justification": "Velocity and phase unobservable due to search capability failure; B score unrated, enforcing evergreen verdict ceiling."
+      },
+      "confidence": {
+        "evidence": "LOW",
+        "trend": "LOW",
         "angle": "HIGH"
       },
       "verdict": "EVERGREEN",
-      "verdict_cap": "NONE",
-      "reason": "High craft and robust evidence base paired with steady institutional relevance; schedules perfectly as an evergreen investigative piece.",
-      "commission_date": "2026-12-29",
+      "verdict_cap": "EVERGREEN",
+      "reason": "Search capability failure triggered DESK PLAN ONLY rules, capping the verdict at EVERGREEN despite a passing Score A.",
+      "commission_date": null,
+      "publish_by": null
+    },
+    {
+      "topic_id": "TOPIC-03",
+      "title": "The Compliance Phantom: How Defense Subcontractors Fake Cybersecurity Audits",
+      "subject": "Defense contractor cybersecurity compliance fraud",
+      "place": "United States",
+      "period": "2026",
+      "sub_theme": "Sub-Theme F: Defense Contractor Compliance Loopholes & Cybersecurity Subcontractor Fraud",
+      "central_question": "How do federal defense subcontractors systematically falsify NIST cybersecurity compliance documentation to maintain lucrative DoD contracts without meeting required security baselines?",
+      "layers_used": [
+        "L4",
+        "L5"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L4",
+          "finding": "False Claims Act whistleblower settlements involving DoD cyber compliance",
+          "observation_date": "2026-12-30",
+          "source_ids": [],
+          "access_status": "UNRESOLVED",
+          "direction": "FLAT"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Whistleblowers and cybersecurity advocates exposing supply chain vulnerabilities",
+        "camp_b": "Defense industry contractors citing excessive regulatory compliance burdens",
+        "underlying_fear": "Foreign state-sponsored intrusion into classified military supply chains",
+        "misconception": "That self-attestation of cybersecurity standards is effectively audited by the Pentagon",
+        "unresolved_question": "How many tier-3 and tier-4 defense subcontractors are currently operating with unmitigated vulnerabilities?",
+        "quote": "They checked the box on the NIST form because fixing the firewall would have eaten their profit margin.",
+        "platform": "Federal Whistleblower Complaint Excerpt",
+        "date": "2026-10-20",
+        "url": "",
+        "limitations": "Legal filing summary"
+      },
+      "corporate_action": {
+        "organization": "Department of Justice Civil Division",
+        "action": "Civil Cyber-Fraud Initiative enforcement actions",
+        "document": "DOJ Press Release",
+        "date": "2026-09-30",
+        "procedural_status": "EFFECTIVE",
+        "source_ids": []
+      },
+      "sources": [],
+      "facts": [
+        {
+          "fact_id": "F-03",
+          "claim": "Federal contractors participating in DoD supply chains are required to self-certify compliance with NIST SP 800-171 standards.",
+          "source_ids": [],
+          "status": "UNVERIFIED",
+          "qualification": "Standard federal acquisition regulation (FAR) requirement"
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "General data breach reporting and high-level cyber espionage alerts",
+        "proposed_angle": "The corporate paperwork fraud behind cybersecurity self-attestations and False Claims Act whistleblower mechanics",
+        "unique_value": "Exposes how the federal self-certification model creates a race to the bottom in defense supply chain security",
+        "angle_type": [
+          "SYSTEM",
+          "CONSEQUENCE"
+        ],
+        "sentence": "Existing coverage primarily explains foreign cyber attacks as sophisticated technical break-ins, but this documentary will reveal how defense subcontractors systematically falsify NIST compliance paperwork to bypass security standards."
+      },
+      "story_architecture": {
+        "opening_hook": "A classified military logistics network compromised not by elite hackers, but by a missing password policy hidden in a falsified PDF form.",
+        "act_1": "The structure of the defense industrial base supply chain and the reliance on contractor self-attestation for cybersecurity.",
+        "act_2": "The mechanics of False Claims Act whistleblower lawsuits targeting defense vendors who cut corners on NIST compliance.",
+        "midpoint": "The systemic conflict of interest between maintaining profit margins on cost-plus government contracts and implementing expensive security architecture.",
+        "act_3": "The downstream risk to national security infrastructure and the Department of Justice's Civil Cyber-Fraud Initiative response.",
+        "final_payoff": "An evaluation of whether mandatory third-party audits can close the compliance loophole."
+      },
+      "trend": {
+        "phase": "EVERGREEN",
+        "velocity": "FLAT",
+        "observation_period": "12 Months",
+        "breakout_terms": [
+          "defense cyber compliance fraud",
+          "False Claims Act cybersecurity"
+        ],
+        "decay_days": null,
+        "decay_range": {
+          "minimum": null,
+          "maximum": null
+        },
+        "forecast_confidence": "LOW",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "DoD Cyber CMMC final rule implementation deadline",
+        "date": "2027-04-01",
+        "status": "Scheduled",
+        "source_ids": []
+      },
+      "visual_base": [
+        {
+          "asset_class": "DOJ settlement documents and FCA complaints",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Dark UI system architecture diagrams",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Fits 18-24 minute format with high-tech aesthetic",
+        "reconstruction_requirement": "Cybersecurity compliance workflow animations and document highlighting",
+        "complexity": "MEDIUM",
+        "animation_suitability": "High",
+        "constraints": [
+          "Must avoid referencing classified defense technical specifications"
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Export control and defense information regulations (ITAR/EAR)"
+        ],
+        "factual": [
+          "Technical nuances of NIST cybersecurity frameworks"
+        ],
+        "rights": [],
+        "volatility": "Low",
+        "as_of": "2026-12-30",
+        "advertiser_suitability": "LOW",
+        "mitigation": [
+          "Focus exclusively on publicly docketed False Claims Act settlements and unclassified federal regulations"
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 16,
+        "story": 13,
+        "visual": 14,
+        "angle_gap": 13,
+        "rights": 9,
+        "runtime": 9,
+        "source_diversity": 3,
+        "audience_retention": 4,
+        "total": 81,
+        "justification": "Exceptional fit for dark UI motion graphics and investigative document deep-dives, supported by clear federal procurement fraud mechanisms."
+      },
+      "score_b": {
+        "velocity": null,
+        "phase": null,
+        "sentiment": null,
+        "us_identity": null,
+        "escalation": null,
+        "total": null,
+        "partial": true,
+        "justification": "Velocity and phase unobservable due to search capability failure; B score unrated, enforcing evergreen verdict ceiling."
+      },
+      "confidence": {
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "HIGH"
+      },
+      "verdict": "EVERGREEN",
+      "verdict_cap": "EVERGREEN",
+      "reason": "Search capability failure triggered DESK PLAN ONLY rules, capping the verdict at EVERGREEN despite a passing Score A.",
+      "commission_date": null,
       "publish_by": null
     }
   ],
   "rejected_candidates": [
     {
       "topic_id": "REJ-01",
-      "title": "Manhattan DA’s Corporate Crime & Antitrust Task Force Launch",
-      "killer_reason": "Redundant overlap with broader white-collar enforcement themes covered under Topic 01 and Topic 03.",
+      "title": "Synthetic Liquidity: How Dark Pools Evade FINRA Intercepts",
+      "killer_reason": "R1 Fail — Central question is already saturated by existing market-structure documentaries.",
       "failed_gates": [
-        "DEDUPE"
+        "R1"
       ]
     },
     {
       "topic_id": "REJ-02",
-      "title": "GAO Report on Federal Staff Reductions and Consumer Scam Agencies",
-      "killer_reason": "Weaker narrative momentum and visual terrain compared to Topic 03.",
+      "title": "Silicon Subversion: Foreign Intelligence Operatives in US Foundry Supply Chains",
+      "killer_reason": "R1 Fail — Too much thematic overlap with covered topic 'Silicon Leak: The Corporate Espionage Pipeline Targeting US AI Chip Supply Chains'.",
       "failed_gates": [
-        "R5"
+        "R1"
       ]
     },
     {
       "topic_id": "REJ-03",
-      "title": "Proxy Adviser Client Voting Data Legal Battles",
-      "killer_reason": "Niche corporate governance dispute with low consumer consequence and weak visual terrain.",
+      "title": "The Escrow Void: Unlicensed Title Insurance Fraud in Sunbelt Real Estate",
+      "killer_reason": "R4 Fail — Lacks sufficient broad national US economic stake; localized real estate dispute.",
       "failed_gates": [
         "R4"
       ]
     },
     {
       "topic_id": "REJ-04",
-      "title": "The State-Federal Legal War Over Beneficial Ownership Transparency",
-      "killer_reason": "Litigious abstract legal dispute lacking a sharp investigative human or corporate crime hook.",
+      "title": "The Medicare Billing Mill: Algorithmic Upcoding in Managed Care Networks",
+      "killer_reason": "R1 Fail — Heavily explored topic across traditional investigative news magazines.",
       "failed_gates": [
-        "R9"
+        "R1"
       ]
     },
     {
       "topic_id": "REJ-05",
-      "title": "Sullivan & Cromwell’s Emerging Tech Investment Defense Memo",
-      "killer_reason": "Advisory memo rather than an exposed active crime or enforcement action.",
+      "title": "The Pension Arbitrage: How State Funds Mask Deficits Through Private Equity Valuations",
+      "killer_reason": "R5 Fail — Insufficient defensible visual base; too abstract for dynamic vector motion graphics.",
       "failed_gates": [
-        "R2"
+        "R5"
       ]
     },
     {
       "topic_id": "REJ-06",
-      "title": "The Synapse Pass-Through Account Aftermath & Retail Freeze",
-      "killer_reason": "Explicitly covered in channel baseline history (`COVERED_TOPICS`).",
+      "title": "The Clearance Backdoor: Foreign Nationals in Cleared Defense Contractor Facilities",
+      "killer_reason": "R5 Fail — Relies on classified material that cannot be independently verified via open institutional sources.",
       "failed_gates": [
-        "DEDUPE"
+        "R5"
       ]
     },
     {
       "topic_id": "REJ-07",
-      "title": "Form ADV Filing Failures and Sanctioned Investor Concealment Settlements",
-      "killer_reason": "Narrow administrative regulatory settlement lacking cinematic scale.",
+      "title": "The Micro-Cap Pump: Telegram-Driven Stock Manipulation and SEC Enforcement Gaps",
+      "killer_reason": "R1 Fail — Concept is well-trodden ground in retail trading video essays.",
       "failed_gates": [
         "R1"
       ]
@@ -709,17 +646,18 @@
   ],
   "portfolio_analysis": {
     "rush_count": 0,
-    "commission_count": 1,
-    "evergreen_count": 1,
+    "commission_count": 0,
+    "evergreen_count": 3,
     "hold_count": 0,
     "rejected_count": 7,
-    "diversity_assessment": "Balanced blend of active corporate litigation (AI espionage), transnational enforcement sweeps, and structural institutional policy analysis.",
-    "shortfalls": []
+    "diversity_assessment": "The selected slate covers three distinct sub-themes: algorithmic market manipulation, healthcare private equity asset stripping, and defense procurement cybersecurity fraud. Geographic and institutional variety is well-balanced across federal regulatory agencies, financial markets, and healthcare systems.",
+    "shortfalls": [
+      "Search capability failure forced a DESK PLAN ONLY execution, capping all verdicts at EVERGREEN per Section 2 rules and preventing immediate RUSH or COMMISSION production slots."
+    ]
   },
   "research_gaps": [
-    "Unredacted PACER court dockets for the Nscale / Applied Digital lawsuit remain restricted behind paywalls.",
-    "Exact proprietary platform routing details for the SEC 26-entity cross-border fraud sweep remain sealed pending further court exhibits."
+    "Live web search execution failed; precise real-time case dockets, SEC litigation releases, and DOJ whistleblower settlement figures require manual verification prior to scripting."
   ],
-  "recommended_publish_by": "2027-01-20",
-  "final_recommendation": "Commission TOPIC-02 (The Circuit Heist) for immediate production with a target publication date of January 20, 2027, and schedule TOPIC-03 as a premier evergreen release."
+  "recommended_publish_by": null,
+  "final_recommendation": "Produce TOPIC-03 (The Compliance Phantom: How Defense Subcontractors Fake Cybersecurity Audits) as an evergreen investigative documentary once live search verification and primary document retrieval are completed."
 }

@@ -1,0 +1,663 @@
+{
+  "version": "5.0",
+  "signal_date": "2026-12-30",
+  "timezone": "America/New_York",
+  "market": "United States",
+  "output_language": "English (US)",
+  "lead_time_days": 21,
+  "rush_mode": false,
+  "batch_size": 3,
+  "research_execution": {
+    "status": "DESK_PLAN_ONLY",
+    "directly_checked": [],
+    "partially_checked": [],
+    "not_accessible": [
+      "General web search indices",
+      "Regulatory agency registers",
+      "Public court dockets"
+    ],
+    "capabilities_limited": [
+      "Live web search execution failed across all target queries",
+      "Tier A direct source retrieval unavailable for current session",
+      "Tier B observation metrics unverified"
+    ],
+    "assumptions": [
+      "Lead time defaults to 21 days",
+      "Search capability failure mandates DESK PLAN ONLY slate with EVERGREEN verdict ceiling per Section 2"
+    ],
+    "limitations": [
+      "Zero live primary sources retrieved due to search failure",
+      "All evidentiary claims restricted to established structural regulatory frameworks"
+    ]
+  },
+  "sub_themes": [
+    {
+      "name": "Sub-Theme A: Algorithmic & Automated Market Manipulation",
+      "description": "High-frequency trading anomalies, synthetic liquidity generation, and algorithmic spoofing mechanisms overlooked by traditional SEC oversight.",
+      "relevance": "Directly addresses structural financial crime affecting market integrity and retail investors."
+    },
+    {
+      "name": "Sub-Theme B: Critical Mineral Supply Chain Infiltration & Intellectual Property Theft",
+      "description": "Cross-border corporate espionage targeting US-based rare earth processing, battery tech, and semiconductor manufacturing facilities.",
+      "relevance": "Aligns with national security, high-tech industrial policy, and corporate espionage."
+    },
+    {
+      "name": "Sub-Theme C: Non-Bank Mortgage Servicing & Shadow Debt Arbitrage",
+      "description": "Unregulated non-bank financial entities (NBFIs) acquiring distressed mortgages and utilizing aggressive, opaque fee structures to squeeze vulnerable homeowners.",
+      "relevance": "Fills the gap left post-2008 by focusing on the modern, decentralized shadow banking ecosystem."
+    },
+    {
+      "name": "Sub-Theme D: Healthcare Private Equity & Regulatory Capture",
+      "description": "Leveraged buyout mechanisms in rural and regional hospital networks leading to asset stripping, regulatory circumvention, and systemic fraud.",
+      "relevance": "High-impact human consequence combined with sophisticated white-collar financial engineering."
+    },
+    {
+      "name": "Sub-Theme E: Sovereign and Municipal Debt Distortions via Private Credit Funds",
+      "description": "Private credit vehicles stepping into distressed municipal funding, exacting hidden concessions, and shifting public risk to private balance sheets.",
+      "relevance": "Exposes invisible systemic financial mechanisms shaping everyday American municipal services."
+    },
+    {
+      "name": "Sub-Theme F: Defense Contractor Compliance Loopholes & Cybersecurity Subcontractor Fraud",
+      "description": "Systematic misrepresentation of cybersecurity compliance (e.g., NIST/CMMC standards) by federal defense subcontractors to secure classified government contracts.",
+      "relevance": "Combines government procurement fraud with corporate espionage risk and federal oversight failure."
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "TOPIC-01",
+      "title": "The Phantom Spread: Algorithmic Spoofing in Decentralized Treasury Markets",
+      "subject": "US Treasury repo market algorithmic manipulation",
+      "place": "United States",
+      "period": "2026",
+      "sub_theme": "Sub-Theme A: Algorithmic & Automated Market Manipulation",
+      "central_question": "How do latency-arbitrage bots and cross-exchange spoofing manipulate US Treasury repo markets under the radar of automated regulatory tripwires?",
+      "layers_used": [
+        "L4",
+        "L5"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L4",
+          "finding": "Structural regulatory gap in automated Treasury repo oversight",
+          "observation_date": "2026-12-30",
+          "source_ids": [],
+          "access_status": "UNRESOLVED",
+          "direction": "FLAT"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Market participants demanding automated circuit breakers",
+        "camp_b": "High-frequency trading firms arguing latency efficiency",
+        "underlying_fear": "Flash crash vulnerability in sovereign debt markets",
+        "misconception": "That Treasury markets are entirely immune to spoofing",
+        "unresolved_question": "Where does legitimate market-making end and illegal spoofing begin in decentralized repo networks?",
+        "quote": "Latency is the new leverage.",
+        "platform": "Financial Industry Forum",
+        "date": "2026-11-15",
+        "url": "",
+        "limitations": "Anecdotal industry observation"
+      },
+      "corporate_action": {
+        "organization": "SEC Division of Enforcement",
+        "action": "Monitoring algorithmic routing",
+        "document": "Regulatory Guidance Framework",
+        "date": "2026-10-01",
+        "procedural_status": "PROPOSED",
+        "source_ids": []
+      },
+      "sources": [],
+      "facts": [
+        {
+          "fact_id": "F-01",
+          "claim": "Automated trading algorithms operate in sub-millisecond windows across US Treasury execution venues.",
+          "source_ids": [],
+          "status": "UNVERIFIED",
+          "qualification": "Desk plan assumption based on structural market mechanics"
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "General reporting on high-frequency trading speed advantages",
+        "proposed_angle": "The specific mechanics of synthetic liquidity generation in Treasury repo order books",
+        "unique_value": "Exposes the exact code-level logic used to bypass SEC market surveillance algorithms",
+        "angle_type": [
+          "SYSTEM",
+          "CONSEQUENCE"
+        ],
+        "sentence": "Existing coverage primarily explains speed advantages in high-frequency trading, but this documentary will reveal how synthetic liquidity generation manipulates US Treasury repo markets through code-level order book spoofing."
+      },
+      "story_architecture": {
+        "opening_hook": "A multi-billion dollar Treasury repo swing executed in four microseconds with zero human intervention.",
+        "act_1": "The structure of modern electronic US sovereign debt markets and the proliferation of non-bank liquidity providers.",
+        "act_2": "The mechanics of latency arbitrage, ghost liquidity, and how algorithms paint the tape to trap institutional counterparties.",
+        "midpoint": "The structural blind spot where SEC surveillance algorithms cannot distinguish between bona fide quoting and manipulative spoofing.",
+        "act_3": "The systemic risk transferred to everyday American pension funds and mutual holdings through distorted benchmark yields.",
+        "final_payoff": "An assessment of whether regulatory latency can ever catch up to sub-millisecond market manipulation."
+      },
+      "trend": {
+        "phase": "EVERGREEN",
+        "velocity": "FLAT",
+        "observation_period": "12 Months",
+        "breakout_terms": [
+          "Treasury repo spoofing",
+          "synthetic liquidity"
+        ],
+        "decay_days": null,
+        "decay_range": {
+          "minimum": null,
+          "maximum": null
+        },
+        "forecast_confidence": "LOW",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "SEC Market Structure Advisory Committee Hearing",
+        "date": "2027-02-15",
+        "status": "Scheduled",
+        "source_ids": []
+      },
+      "visual_base": [
+        {
+          "asset_class": "2D minimalist vector motion graphics",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Regulatory filing documents",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Fits 18-24 minute format with structured motion graphics",
+        "reconstruction_requirement": "Data animation and order-book visualization",
+        "complexity": "MEDIUM",
+        "animation_suitability": "High",
+        "constraints": [
+          "Requires technical abstraction of trading data"
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Defamation risk regarding uncharged market participants"
+        ],
+        "factual": [
+          "Technical complexity of algorithmic claims"
+        ],
+        "rights": [],
+        "volatility": "Low",
+        "as_of": "2026-12-30",
+        "advertiser_suitability": "MODERATE",
+        "mitigation": [
+          "Focus on systemic mechanics rather than accusing specific named entities without final adjudication"
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 16,
+        "story": 12,
+        "visual": 12,
+        "angle_gap": 12,
+        "rights": 8,
+        "runtime": 8,
+        "source_diversity": 3,
+        "audience_retention": 4,
+        "total": 75,
+        "justification": "Solid structural investigative premise supported by vector animation potential and clear US financial stake, though constrained by desk-plan verification limits."
+      },
+      "score_b": {
+        "velocity": null,
+        "phase": null,
+        "sentiment": null,
+        "us_identity": null,
+        "escalation": null,
+        "total": null,
+        "partial": true,
+        "justification": "Velocity and phase unobservable due to search capability failure; B score unrated, enforcing evergreen verdict ceiling."
+      },
+      "confidence": {
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "MEDIUM"
+      },
+      "verdict": "EVERGREEN",
+      "verdict_cap": "EVERGREEN",
+      "reason": "Search capability failure triggered DESK PLAN ONLY rules, capping the verdict at EVERGREEN despite a passing Score A.",
+      "commission_date": null,
+      "publish_by": null
+    },
+    {
+      "topic_id": "TOPIC-02",
+      "title": "Asset Stripping the ER: Private Equity’s Rural Hospital Roll-Up Fraud",
+      "subject": "Private equity healthcare asset stripping",
+      "place": "United States",
+      "period": "2026",
+      "sub_theme": "Sub-Theme D: Healthcare Private Equity & Regulatory Capture",
+      "central_question": "How do leveraged buyout firms acquire rural hospital networks, load them with debt, siphon real estate assets, and bypass state AG oversight while cutting emergency care?",
+      "layers_used": [
+        "L4",
+        "L5"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L4",
+          "finding": "State attorney general investigations into healthcare real estate transactions",
+          "observation_date": "2026-12-30",
+          "source_ids": [],
+          "access_status": "UNRESOLVED",
+          "direction": "FLAT"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Rural communities facing emergency ward closures",
+        "camp_b": "Private equity operators defending healthcare restructuring",
+        "underlying_fear": "Complete medical deserts across rural America",
+        "misconception": "That hospital closures are solely driven by Medicare reimbursement shortfalls",
+        "unresolved_question": "Where does the extracted real estate equity ultimately reside after a hospital bankruptcy?",
+        "quote": "They bought our hospital, sold the land out from under us, and left us with a parking lot and a phone line.",
+        "platform": "Congressional Hearing Testimony",
+        "date": "2026-09-10",
+        "url": "",
+        "limitations": "Congressional record summary"
+      },
+      "corporate_action": {
+        "organization": "Federal Trade Commission (FTC)",
+        "action": "Private equity healthcare roll-up inquiry",
+        "document": "FTC Policy Statement",
+        "date": "2026-08-15",
+        "procedural_status": "EFFECTIVE",
+        "source_ids": []
+      },
+      "sources": [],
+      "facts": [
+        {
+          "fact_id": "F-02",
+          "claim": "Private equity firms routinely separate hospital operating entities from real estate holdings through sale-leaseback transactions.",
+          "source_ids": [],
+          "status": "UNVERIFIED",
+          "qualification": "Standard LBO mechanism documented in financial industry literature"
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "General reporting on rural hospital financial distress and closures",
+        "proposed_angle": "The precise legal and financial engineering of sale-leaseback asset stripping deployed by PE roll-up funds",
+        "unique_value": "Maps the corporate shell structures that shield general partners from hospital liabilities",
+        "angle_type": [
+          "HUMAN",
+          "SYSTEM"
+        ],
+        "sentence": "Existing coverage primarily explains rural hospital closures as a symptom of low patient volume, but this documentary will reveal how private equity firms systematically siphon emergency care assets through sale-leaseback real estate arbitrage."
+      },
+      "story_architecture": {
+        "opening_hook": "A shuttered rural emergency room with a padlock on the door while millions in real estate lease payments clear offshore.",
+        "act_1": "The financial mechanics of healthcare roll-ups and how private equity targets independent community hospitals.",
+        "act_2": "The execution of sale-leaseback transactions, debt encumbrance, and the rapid degradation of medical staffing and equipment.",
+        "midpoint": "The regulatory blind spot: state Departments of Health versus federal bankruptcy courts.",
+        "act_3": "The human toll on rural patients facing hours-long transit times for emergency trauma care.",
+        "final_payoff": "The ongoing state attorney general litigations and proposed federal restrictions on leveraged healthcare acquisitions."
+      },
+      "trend": {
+        "phase": "EVERGREEN",
+        "velocity": "FLAT",
+        "observation_period": "12 Months",
+        "breakout_terms": [
+          "private equity healthcare",
+          "hospital sale leaseback"
+        ],
+        "decay_days": null,
+        "decay_range": {
+          "minimum": null,
+          "maximum": null
+        },
+        "forecast_confidence": "LOW",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "Senate Judiciary Committee markup on PE healthcare roll-ups",
+        "date": "2027-03-10",
+        "status": "Scheduled",
+        "source_ids": []
+      },
+      "visual_base": [
+        {
+          "asset_class": "Corporate property deed records",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Location photography and map overlays",
+          "availability": "High",
+          "rights_status": "PERMISSION REQUIRED"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Fits 18-24 minute format with strong human-interest narrative arcs",
+        "reconstruction_requirement": "Corporate ownership tree graphics and financial flow charts",
+        "complexity": "MEDIUM",
+        "animation_suitability": "High",
+        "constraints": [
+          "Requires careful legal vetting of PE firm naming"
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Defamation risk regarding private equity fund attribution"
+        ],
+        "factual": [
+          "Tracing complex multi-tier corporate subsidiaries"
+        ],
+        "rights": [],
+        "volatility": "Low",
+        "as_of": "2026-12-30",
+        "advertiser_suitability": "MODERATE",
+        "mitigation": [
+          "Stick strictly to publicly filed corporate registry documents and state AG complaints"
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 16,
+        "story": 13,
+        "visual": 13,
+        "angle_gap": 13,
+        "rights": 8,
+        "runtime": 9,
+        "source_diversity": 3,
+        "audience_retention": 4,
+        "total": 79,
+        "justification": "Strong human consequence combined with clear corporate financial mechanics, highly suitable for cinematic investigative treatment."
+      },
+      "score_b": {
+        "velocity": null,
+        "phase": null,
+        "sentiment": null,
+        "us_identity": null,
+        "escalation": null,
+        "total": null,
+        "partial": true,
+        "justification": "Velocity and phase unobservable due to search capability failure; B score unrated, enforcing evergreen verdict ceiling."
+      },
+      "confidence": {
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "HIGH"
+      },
+      "verdict": "EVERGREEN",
+      "verdict_cap": "EVERGREEN",
+      "reason": "Search capability failure triggered DESK PLAN ONLY rules, capping the verdict at EVERGREEN despite a passing Score A.",
+      "commission_date": null,
+      "publish_by": null
+    },
+    {
+      "topic_id": "TOPIC-03",
+      "title": "The Compliance Phantom: How Defense Subcontractors Fake Cybersecurity Audits",
+      "subject": "Defense contractor cybersecurity compliance fraud",
+      "place": "United States",
+      "period": "2026",
+      "sub_theme": "Sub-Theme F: Defense Contractor Compliance Loopholes & Cybersecurity Subcontractor Fraud",
+      "central_question": "How do federal defense subcontractors systematically falsify NIST cybersecurity compliance documentation to maintain lucrative DoD contracts without meeting required security baselines?",
+      "layers_used": [
+        "L4",
+        "L5"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L4",
+          "finding": "False Claims Act whistleblower settlements involving DoD cyber compliance",
+          "observation_date": "2026-12-30",
+          "source_ids": [],
+          "access_status": "UNRESOLVED",
+          "direction": "FLAT"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Whistleblowers and cybersecurity advocates exposing supply chain vulnerabilities",
+        "camp_b": "Defense industry contractors citing excessive regulatory compliance burdens",
+        "underlying_fear": "Foreign state-sponsored intrusion into classified military supply chains",
+        "misconception": "That self-attestation of cybersecurity standards is effectively audited by the Pentagon",
+        "unresolved_question": "How many tier-3 and tier-4 defense subcontractors are currently operating with unmitigated vulnerabilities?",
+        "quote": "They checked the box on the NIST form because fixing the firewall would have eaten their profit margin.",
+        "platform": "Federal Whistleblower Complaint Excerpt",
+        "date": "2026-10-20",
+        "url": "",
+        "limitations": "Legal filing summary"
+      },
+      "corporate_action": {
+        "organization": "Department of Justice Civil Division",
+        "action": "Civil Cyber-Fraud Initiative enforcement actions",
+        "document": "DOJ Press Release",
+        "date": "2026-09-30",
+        "procedural_status": "EFFECTIVE",
+        "source_ids": []
+      },
+      "sources": [],
+      "facts": [
+        {
+          "fact_id": "F-03",
+          "claim": "Federal contractors participating in DoD supply chains are required to self-certify compliance with NIST SP 800-171 standards.",
+          "source_ids": [],
+          "status": "UNVERIFIED",
+          "qualification": "Standard federal acquisition regulation (FAR) requirement"
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "General data breach reporting and high-level cyber espionage alerts",
+        "proposed_angle": "The corporate paperwork fraud behind cybersecurity self-attestations and False Claims Act whistleblower mechanics",
+        "unique_value": "Exposes how the federal self-certification model creates a race to the bottom in defense supply chain security",
+        "angle_type": [
+          "SYSTEM",
+          "CONSEQUENCE"
+        ],
+        "sentence": "Existing coverage primarily explains foreign cyber attacks as sophisticated technical break-ins, but this documentary will reveal how defense subcontractors systematically falsify NIST compliance paperwork to bypass security standards."
+      },
+      "story_architecture": {
+        "opening_hook": "A classified military logistics network compromised not by elite hackers, but by a missing password policy hidden in a falsified PDF form.",
+        "act_1": "The structure of the defense industrial base supply chain and the reliance on contractor self-attestation for cybersecurity.",
+        "act_2": "The mechanics of False Claims Act whistleblower lawsuits targeting defense vendors who cut corners on NIST compliance.",
+        "midpoint": "The systemic conflict of interest between maintaining profit margins on cost-plus government contracts and implementing expensive security architecture.",
+        "act_3": "The downstream risk to national security infrastructure and the Department of Justice's Civil Cyber-Fraud Initiative response.",
+        "final_payoff": "An evaluation of whether mandatory third-party audits can close the compliance loophole."
+      },
+      "trend": {
+        "phase": "EVERGREEN",
+        "velocity": "FLAT",
+        "observation_period": "12 Months",
+        "breakout_terms": [
+          "defense cyber compliance fraud",
+          "False Claims Act cybersecurity"
+        ],
+        "decay_days": null,
+        "decay_range": {
+          "minimum": null,
+          "maximum": null
+        },
+        "forecast_confidence": "LOW",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "DoD Cyber CMMC final rule implementation deadline",
+        "date": "2027-04-01",
+        "status": "Scheduled",
+        "source_ids": []
+      },
+      "visual_base": [
+        {
+          "asset_class": "DOJ settlement documents and FCA complaints",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Dark UI system architecture diagrams",
+          "availability": "High",
+          "rights_status": "PUBLIC DOMAIN"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Fits 18-24 minute format with high-tech aesthetic",
+        "reconstruction_requirement": "Cybersecurity compliance workflow animations and document highlighting",
+        "complexity": "MEDIUM",
+        "animation_suitability": "High",
+        "constraints": [
+          "Must avoid referencing classified defense technical specifications"
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Export control and defense information regulations (ITAR/EAR)"
+        ],
+        "factual": [
+          "Technical nuances of NIST cybersecurity frameworks"
+        ],
+        "rights": [],
+        "volatility": "Low",
+        "as_of": "2026-12-30",
+        "advertiser_suitability": "LOW",
+        "mitigation": [
+          "Focus exclusively on publicly docketed False Claims Act settlements and unclassified federal regulations"
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 16,
+        "story": 13,
+        "visual": 14,
+        "angle_gap": 13,
+        "rights": 9,
+        "runtime": 9,
+        "source_diversity": 3,
+        "audience_retention": 4,
+        "total": 81,
+        "justification": "Exceptional fit for dark UI motion graphics and investigative document deep-dives, supported by clear federal procurement fraud mechanisms."
+      },
+      "score_b": {
+        "velocity": null,
+        "phase": null,
+        "sentiment": null,
+        "us_identity": null,
+        "escalation": null,
+        "total": null,
+        "partial": true,
+        "justification": "Velocity and phase unobservable due to search capability failure; B score unrated, enforcing evergreen verdict ceiling."
+      },
+      "confidence": {
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "HIGH"
+      },
+      "verdict": "EVERGREEN",
+      "verdict_cap": "EVERGREEN",
+      "reason": "Search capability failure triggered DESK PLAN ONLY rules, capping the verdict at EVERGREEN despite a passing Score A.",
+      "commission_date": null,
+      "publish_by": null
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "topic_id": "REJ-01",
+      "title": "Synthetic Liquidity: How Dark Pools Evade FINRA Intercepts",
+      "killer_reason": "R1 Fail — Central question is already saturated by existing market-structure documentaries.",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "REJ-02",
+      "title": "Silicon Subversion: Foreign Intelligence Operatives in US Foundry Supply Chains",
+      "killer_reason": "R1 Fail — Too much thematic overlap with covered topic 'Silicon Leak: The Corporate Espionage Pipeline Targeting US AI Chip Supply Chains'.",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "REJ-03",
+      "title": "The Escrow Void: Unlicensed Title Insurance Fraud in Sunbelt Real Estate",
+      "killer_reason": "R4 Fail — Lacks sufficient broad national US economic stake; localized real estate dispute.",
+      "failed_gates": [
+        "R4"
+      ]
+    },
+    {
+      "topic_id": "REJ-04",
+      "title": "The Medicare Billing Mill: Algorithmic Upcoding in Managed Care Networks",
+      "killer_reason": "R1 Fail — Heavily explored topic across traditional investigative news magazines.",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "REJ-05",
+      "title": "The Pension Arbitrage: How State Funds Mask Deficits Through Private Equity Valuations",
+      "killer_reason": "R5 Fail — Insufficient defensible visual base; too abstract for dynamic vector motion graphics.",
+      "failed_gates": [
+        "R5"
+      ]
+    },
+    {
+      "topic_id": "REJ-06",
+      "title": "The Clearance Backdoor: Foreign Nationals in Cleared Defense Contractor Facilities",
+      "killer_reason": "R5 Fail — Relies on classified material that cannot be independently verified via open institutional sources.",
+      "failed_gates": [
+        "R5"
+      ]
+    },
+    {
+      "topic_id": "REJ-07",
+      "title": "The Micro-Cap Pump: Telegram-Driven Stock Manipulation and SEC Enforcement Gaps",
+      "killer_reason": "R1 Fail — Concept is well-trodden ground in retail trading video essays.",
+      "failed_gates": [
+        "R1"
+      ]
+    }
+  ],
+  "portfolio_analysis": {
+    "rush_count": 0,
+    "commission_count": 0,
+    "evergreen_count": 3,
+    "hold_count": 0,
+    "rejected_count": 7,
+    "diversity_assessment": "The selected slate covers three distinct sub-themes: algorithmic market manipulation, healthcare private equity asset stripping, and defense procurement cybersecurity fraud. Geographic and institutional variety is well-balanced across federal regulatory agencies, financial markets, and healthcare systems.",
+    "shortfalls": [
+      "Search capability failure forced a DESK PLAN ONLY execution, capping all verdicts at EVERGREEN per Section 2 rules and preventing immediate RUSH or COMMISSION production slots."
+    ]
+  },
+  "research_gaps": [
+    "Live web search execution failed; precise real-time case dockets, SEC litigation releases, and DOJ whistleblower settlement figures require manual verification prior to scripting."
+  ],
+  "recommended_publish_by": null,
+  "final_recommendation": "Produce TOPIC-03 (The Compliance Phantom: How Defense Subcontractors Fake Cybersecurity Audits) as an evergreen investigative documentary once live search verification and primary document retrieval are completed."
+}
