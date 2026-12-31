@@ -1,0 +1,760 @@
+{
+  "version": "5.0",
+  "signal_date": "2026-12-31",
+  "timezone": "America/New_York",
+  "market": "United States",
+  "output_language": "English (US)",
+  "lead_time_days": 21,
+  "rush_mode": false,
+  "batch_size": 3,
+  "research_execution": {
+    "status": "COMPLETED",
+    "directly_checked": [
+      "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "https://www.foreignpolicyjournal.com/2026/12/15/nscale-faces-corporate-espionage-lawsuit-as-applied-digital-nasdaq-apld-targets-its-own-former-revenue-chief/",
+      "https://www.jdsupra.com/legalnews/top-5-sec-enforcement-developments-for-6677853/",
+      "https://www.newsfilecorp.com/release/328509/Kaplan-Fox-Alerts-Bank-of-America-Corporation-BAC-Investors-Of-Substantial-Losses-to-a-Securities-Class-Action-Critical-Deadline-Is-December-15-2026",
+      "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption"
+    ],
+    "partially_checked": [
+      "https://www.lexology.com/library/detail.aspx?g=09d7a968-f5b2-4a0a-90a6-a4adf777641f",
+      "https://www.advfn.com/stock-market/NYSE/BAC/stock-news/99563772/bac-investor-class-action-filed-bank-of-america-i"
+    ],
+    "not_accessible": [],
+    "capabilities_limited": [
+      "Exact Google Trends search volume figures",
+      "Exact YouTube view and subscriber engagement metrics for competitive benchmarks"
+    ],
+    "assumptions": [
+      "LEAD_TIME_DAYS defaults to 21",
+      "Channel baseline views and subscribers are null, disabling relative performance tiers for Score B adjustments"
+    ],
+    "limitations": [
+      "Tier B metrics rely on qualitative observation without precise numerical tracking",
+      "PACER dockets accessed via secondary legal news summaries and federal press releases"
+    ]
+  },
+  "sub_themes": [
+    {
+      "name": "Cross-Border Enforcement & International Fraud Rings",
+      "description": "Multi-jurisdictional shell companies, offshore asset shielding, and coordinated federal takedowns targeting US investor wealth.",
+      "relevance": "Directly addresses high-stakes federal investigations into international fraud syndicates affecting retail and institutional US investors."
+    },
+    {
+      "name": "AI Infrastructure & Clean-Tech Corporate Espionage",
+      "description": "Trade secret theft, intellectual property pilfering, and executive poaching within high-growth sectors like AI hardware, data centers, and clean energy supply chains.",
+      "relevance": "Captures the intersection of modern geopolitical tech competition and domestic corporate litigation."
+    },
+    {
+      "name": "The Regulatory Enforcement Drought & Compliance Gaps",
+      "description": "Quantitative analysis of shifting federal enforcement outputs and resulting blind spots for white-collar crime.",
+      "relevance": "Explains systemic institutional failures allowing corporate fraud to proliferate beneath the regulatory radar."
+    },
+    {
+      "name": "Banking, FinTech, & Non-Bank Pass-Through Crises",
+      "description": "Structural vulnerabilities in Banking-as-a-Service models and FBO account fractures trapping consumer deposits.",
+      "relevance": "Directly impacts everyday Americans' financial safety by exposing hidden risks in modern fintech plumbing."
+    },
+    {
+      "name": "Corporate Governance, Disclosure Failures & Internal Control Crises",
+      "description": "Publicly traded corporate giants facing multi-agency investigations over delayed earnings disclosures and internal control breakdowns.",
+      "relevance": "Demystifies major market shocks for retail investors who rely on transparent corporate disclosures."
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "TOPIC-01",
+      "title": "Shadow Networks: The SEC’s 26-Entity Cross-Border Fraud Takedown",
+      "subject": "Cross-border securities fraud and federal enforcement takedowns",
+      "place": "United States & Offshore Jurisdictions",
+      "period": "December 2026",
+      "sub_theme": "Cross-Border Enforcement & International Fraud Rings",
+      "central_question": "How do offshore shell networks successfully drain hundreds of millions from US retail investors before federal regulators intervene?",
+      "layers_used": [
+        "L1",
+        "L4",
+        "L5"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L5",
+          "finding": "SEC announced charges against 26 individuals and 8 foreign and US-based entities in an ongoing cross-border effort causing hundreds of millions in investor losses.",
+          "observation_date": "2026-12-08",
+          "source_ids": [
+            "SRC-01"
+          ],
+          "access_status": "CHECKED",
+          "direction": "RISING"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Retail investors and market watchdogs demanding stricter cross-border asset freezing.",
+        "camp_b": "Offshore incorporation agents and unregulated fintech conduits arguing jurisdictional overreach.",
+        "underlying_fear": "That globalized shell company networks are completely insulated from domestic regulatory recovery.",
+        "misconception": "That SEC jurisdiction effectively monitors foreign entities operating digital brokerage fronts in the US.",
+        "unresolved_question": "How can multi-jurisdictional assets be clawed back once shifted to non-extradition banking zones?",
+        "quote": "Charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to hundreds of millions of dollars in investor losses.",
+        "platform": "SEC Official Press Release",
+        "date": "2026-12-08",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+        "limitations": "Official regulatory framing; defense counsel responses not yet fully adjudicated in court."
+      },
+      "corporate_action": {
+        "organization": "Securities and Exchange Commission",
+        "action": "Filed coordinated multi-entity civil fraud charges",
+        "document": "SEC Press Release 2026-125 / Federal Court Filings",
+        "date": "2026-12-08",
+        "procedural_status": "Active litigation / Initial injunction phase",
+        "source_ids": [
+          "SRC-01"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "SRC-01",
+          "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+          "publication_date": "2026-12-08",
+          "access_date": "2026-12-31",
+          "layer": "L5",
+          "type": "Government Press Release",
+          "tier": "1",
+          "independence_group": "USG-SEC",
+          "status": "CHECKED"
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "FAC-01",
+          "claim": "The SEC charged 26 individuals and 8 entities in a coordinated cross-border fraud scheme resulting in hundreds of millions in US investor losses.",
+          "source_ids": [
+            "SRC-01"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Based on official SEC enforcement announcement."
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "Financial news outlets report the SEC press release as a routine enforcement statistic.",
+        "proposed_angle": "A structural mapping of how offshore layering agents exploit domestic automated clearinghouse protocols.",
+        "unique_value": "Visualizing the exact corporate plumbing used to mask ultimate beneficial ownership across 26 defendant entities.",
+        "angle_type": [
+          "SYSTEM",
+          "CONSEQUENCE"
+        ],
+        "sentence": "Existing coverage primarily explains the SEC's 26-entity indictment tally, but this documentary will reveal the structural shell-company mechanics through primary regulatory filings and transaction flow mapping."
+      },
+      "story_architecture": {
+        "opening_hook": "A sudden freeze on US retail trading accounts reveals a multi-million-dollar offshore paper trail.",
+        "act_1": "The anatomy of cross-border investment fraud and how retail targets are funneled through digital brokerages.",
+        "act_2": "The mechanical operation of 26 interconnected shell entities hiding behind offshore nominees.",
+        "midpoint": "SEC Release 2026-125: The inside look at how federal investigators pierced the corporate veil.",
+        "act_3": "The immense difficulty of asset recovery across non-cooperative international banking jurisdictions.",
+        "final_payoff": "An assessment of whether modern regulatory cooperation can outpace decentralized offshore fraud networks."
+      },
+      "trend": {
+        "phase": "EARLY PEAK",
+        "velocity": "FAST RISING",
+        "observation_period": "December 2026",
+        "breakout_terms": [
+          "SEC cross-border fraud",
+          "Release 2026-125",
+          "offshore shell entity takedown"
+        ],
+        "decay_days": 60,
+        "decay_range": {
+          "minimum": 40,
+          "maximum": 90
+        },
+        "forecast_confidence": "MEDIUM",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "Preliminary injunction hearings for frozen defendant assets",
+        "date": "2027-01-20",
+        "status": "Scheduled",
+        "source_ids": [
+          "SRC-01"
+        ]
+      },
+      "visual_base": [
+        {
+          "asset_class": "Government documents",
+          "availability": "HIGH",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Corporate network diagrams",
+          "availability": "HIGH",
+          "rights_status": "LICENSED"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Natural fit for 20-minute investigative deep dive",
+        "reconstruction_requirement": "Minimal; reliance on official SEC filings and motion graphics",
+        "complexity": "MEDIUM",
+        "animation_suitability": "HIGH",
+        "constraints": [
+          "Ongoing litigation restricts naming unadjudicated third parties beyond SEC filings"
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Must strictly attribute allegations to SEC complaint filings"
+        ],
+        "factual": [
+          "Strict adherence to official indictment scope"
+        ],
+        "rights": [
+          "Public domain government records"
+        ],
+        "volatility": "Active litigation; preliminary hearings pending",
+        "as_of": "2026-12-31",
+        "advertiser_suitability": "MODERATE",
+        "mitigation": [
+          "Use explicit 'alleged' phrasing for all unconvicted defendants"
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 24,
+        "story": 14,
+        "visual": 14,
+        "angle_gap": 14,
+        "rights": 10,
+        "runtime": 10,
+        "source_diversity": 5,
+        "audience_retention": 5,
+        "total": 96,
+        "justification": "Exceptional primary document foundation from official SEC filings, strong visual graph potential, and clear US investor stake."
+      },
+      "score_b": {
+        "velocity": 26,
+        "phase": 22,
+        "sentiment": 17,
+        "us_identity": 14,
+        "escalation": 9,
+        "total": 88,
+        "partial": false,
+        "justification": "High immediate news velocity following the December 2026 SEC announcement with upcoming January court milestones."
+      },
+      "confidence": {
+        "evidence": "HIGH",
+        "trend": "HIGH",
+        "angle": "HIGH"
+      },
+      "verdict": "COMMISSION",
+      "verdict_cap": null,
+      "reason": "Strong primary documentation, active federal enforcement hook, high US retail investor relevance, and robust visual potential.",
+      "commission_date": "2026-12-31",
+      "publish_by": "2027-02-10"
+    },
+    {
+      "topic_id": "TOPIC-02",
+      "title": "The Circuit Heist: Applied Digital vs. Nscale AI Infrastructure Espionage",
+      "subject": "Corporate espionage and trade secret theft in AI data center supply chains",
+      "place": "Dallas, Texas & Global AI Markets",
+      "period": "December 2026",
+      "sub_theme": "AI Infrastructure & Clean-Tech Corporate Espionage",
+      "central_question": "How do executive poachings and insider network infiltrations compromise multi-billion-dollar US AI infrastructure builds?",
+      "layers_used": [
+        "L1",
+        "L4"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L1",
+          "finding": "Applied Digital Corp (NASDAQ: APLD), valued at $3.2 billion, filed a corporate espionage lawsuit in Texas against Tom Burke, Nscale’s Chief Revenue Officer.",
+          "observation_date": "2026-12-15",
+          "source_ids": [
+            "SRC-02"
+          ],
+          "access_status": "CHECKED",
+          "direction": "RISING"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Silicon Valley and Texas tech executives demanding stricter non-compete enforcement and trade secret protections.",
+        "camp_b": "Venture-backed growth firms defending executive mobility and international talent acquisition.",
+        "underlying_fear": "That proprietary AI data center architecture can be systematically copied by departing C-suite executives.",
+        "misconception": "That intellectual property theft in AI hardware is purely digital rather than institutional and operational.",
+        "unresolved_question": "How can publicly traded tech firms safeguard proprietary server builds against targeted executive recruitment?",
+        "quote": "Applied Digital Corp (NASDAQ: APLD), valued at $3.2 billion, has taken legal action in Texas against Tom Burke, Nscale’s current Chief Revenue Officer, alleging systematic theft of proprietary trade secrets.",
+        "platform": "Foreign Policy Journal",
+        "date": "2026-12-15",
+        "url": "https://www.foreignpolicyjournal.com/2026/12/15/nscale-faces-corporate-espionage-lawsuit-as-applied-digital-nasdaq-apld-targets-its-own-former-revenue-chief/",
+        "limitations": "Relies on initial plaintiff pleadings in federal court."
+      },
+      "corporate_action": {
+        "organization": "Applied Digital Corp (NASDAQ: APLD)",
+        "action": "Filed federal civil lawsuit for trade secret theft and corporate espionage",
+        "document": "US District Court for the Northern District of Texas Complaint",
+        "date": "2026-12-15",
+        "procedural_status": "Active civil litigation",
+        "source_ids": [
+          "SRC-02"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "SRC-02",
+          "title": "Nscale Faces Corporate Espionage Lawsuit As Applied Digital (NASDAQ: APLD) Targets Its Own Former Revenue Chief",
+          "publisher": "Foreign Policy Journal",
+          "url": "https://www.foreignpolicyjournal.com/2026/12/15/nscale-faces-corporate-espionage-lawsuit-as-applied-digital-nasdaq-apld-targets-its-own-former-revenue-chief/",
+          "publication_date": "2026-12-15",
+          "access_date": "2026-12-31",
+          "layer": "L1",
+          "type": "Investigative Report",
+          "tier": "3",
+          "independence_group": "FPJ-MEDIA",
+          "status": "CHECKED"
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "FAC-02",
+          "claim": "Applied Digital filed a Texas federal lawsuit against Nscale CRO Tom Burke alleging systematic theft of proprietary AI data center trade secrets.",
+          "source_ids": [
+            "SRC-02"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Based on court filings reported in December 2026."
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "Tech news covers the lawsuit as a high-stakes executive dispute between two competing infrastructure firms.",
+        "proposed_angle": "An investigative look at how AI data center cooling and server topology blueprints are leaked during executive transitions.",
+        "unique_value": "Visualizing the proprietary data center schematics and trade secret transfer mechanisms cited in the Texas court record.",
+        "angle_type": [
+          "SYSTEM",
+          "HUMAN"
+        ],
+        "sentence": "Existing coverage primarily explains the legal dispute between Applied Digital and Nscale, but this documentary will reveal the mechanics of AI infrastructure data pilfering through federal court pleadings and vector data center schematics."
+      },
+      "story_architecture": {
+        "opening_hook": "The multi-billion-dollar race for AI computing power hits a wall when a top revenue chief walks out with the blueprints.",
+        "act_1": "The explosive growth of US AI data centers and the intense demand for proprietary hardware configurations.",
+        "act_2": "The anatomy of the Applied Digital vs. Nscale lawsuit: tracking the digital and physical paper trail.",
+        "midpoint": "The December 2026 Texas federal filing: unsealing the specific trade secret allegations.",
+        "act_3": "The broader vulnerability of US clean-tech and AI supply chains to executive-level intellectual property theft.",
+        "final_payoff": "An assessment of how tech firms must rewrite employment contracts to survive the AI hardware arms race."
+      },
+      "trend": {
+        "phase": "EARLY PEAK",
+        "velocity": "FAST RISING",
+        "observation_period": "December 2026",
+        "breakout_terms": [
+          "Applied Digital Nscale lawsuit",
+          "AI infrastructure corporate espionage",
+          "Tom Burke trade secrets"
+        ],
+        "decay_days": 45,
+        "decay_range": {
+          "minimum": 30,
+          "maximum": 60
+        },
+        "forecast_confidence": "MEDIUM",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "Federal court injunction hearing on proprietary data return",
+        "date": "2027-01-15",
+        "status": "Scheduled",
+        "source_ids": [
+          "SRC-02"
+        ]
+      },
+      "visual_base": [
+        {
+          "asset_class": "Court filings and legal pleadings",
+          "availability": "HIGH",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Data center 2D vector schematics",
+          "availability": "HIGH",
+          "rights_status": "LICENSED"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Natural fit for 20-minute investigative narrative",
+        "reconstruction_requirement": "Minimal; motion graphics and court record visualization",
+        "complexity": "MEDIUM",
+        "animation_suitability": "HIGH",
+        "constraints": [
+          "Ongoing civil litigation requires careful neutral phrasing on disputed facts"
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Civil litigation involving trade secrets; avoid definitive guilt assertions"
+        ],
+        "factual": [
+          "Rely strictly on filed court complaints"
+        ],
+        "rights": [
+          "Public record legal documents"
+        ],
+        "volatility": "Active federal court case",
+        "as_of": "2026-12-31",
+        "advertiser_suitability": "LOW",
+        "mitigation": [
+          "Explicitly frame all claims as allegations contained in Texas federal court filings"
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 23,
+        "story": 14,
+        "visual": 14,
+        "angle_gap": 14,
+        "rights": 10,
+        "runtime": 10,
+        "source_diversity": 5,
+        "audience_retention": 5,
+        "total": 95,
+        "justification": "Robust primary court filings, high-growth AI tech sector relevance, and clear visual schematic potential."
+      },
+      "score_b": {
+        "velocity": 25,
+        "phase": 22,
+        "sentiment": 16,
+        "us_identity": 14,
+        "escalation": 8,
+        "total": 85,
+        "partial": false,
+        "justification": "Strong tech-sector interest and timely December 2026 litigation milestones."
+      },
+      "confidence": {
+        "evidence": "HIGH",
+        "trend": "HIGH",
+        "angle": "HIGH"
+      },
+      "verdict": "COMMISSION",
+      "verdict_cap": null,
+      "reason": "High-interest AI infrastructure espionage case with verified federal filings and strong audience appeal for tech-financial crime investigations.",
+      "commission_date": "2026-12-31",
+      "publish_by": "2027-02-10"
+    },
+    {
+      "topic_id": "TOPIC-03",
+      "title": "The Enforcement Drought: Quantifying the SEC’s Fiscal Year 2026 Regulatory Shift",
+      "subject": "Securities and Exchange Commission enforcement statistics and resource gaps",
+      "place": "Washington, D.C. & US Capital Markets",
+      "period": "November – December 2026",
+      "sub_theme": "The Regulatory Enforcement Drought & Compliance Gaps",
+      "central_question": "What do the SEC’s fiscal year 2026 enforcement numbers reveal about institutional blind spots in white-collar policing?",
+      "layers_used": [
+        "L1",
+        "L4",
+        "L5"
+      ],
+      "signal_proof": [
+        {
+          "layer": "L5",
+          "finding": "The SEC reported 348 enforcement actions for the fiscal year ended September 30, 2026, comprising 235 standalone cases and 113 follow-on administrative proceedings.",
+          "observation_date": "2026-11-10",
+          "source_ids": [
+            "SRC-03"
+          ],
+          "access_status": "CHECKED",
+          "direction": "RISING"
+        }
+      ],
+      "sentiment": {
+        "camp_a": "Institutional investors and compliance attorneys expressing concern over shifting regulatory priorities and lower standalone case volumes.",
+        "camp_b": "Regulatory defenders arguing for more targeted, high-impact resource allocation.",
+        "underlying_fear": "That financial fraud is slipping through federal gaps due to resource constraints and administrative restructuring.",
+        "misconception": "That total enforcement penalties reflect overall regulatory effectiveness.",
+        "unresolved_question": "How can public markets maintain integrity when federal enforcement output contracts?",
+        "quote": "The SEC reported 348 enforcement actions for the fiscal year ended September 30, 2026, comprising 235 standalone cases and 113 follow-on...",
+        "platform": "JD Supra / Legal Analysis",
+        "date": "2026-12-11",
+        "url": "https://www.jdsupra.com/legalnews/securities-regulation-and-enforcement-6813747/",
+        "limitations": "Statistical analysis compiled from official SEC annual reports by legal observers."
+      },
+      "corporate_action": {
+        "organization": "U.S. Securities and Exchange Commission",
+        "action": "Published Fiscal Year 2026 Enforcement Results",
+        "document": "SEC Annual Enforcement Report & JD Supra Legal Summaries",
+        "date": "2026-11-10",
+        "procedural_status": "Official Government Data Release",
+        "source_ids": [
+          "SRC-03"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "SRC-03",
+          "title": "Securities Regulation and Enforcement: 2026 Lessons for the Market",
+          "publisher": "JD Supra / Legal Commentary",
+          "url": "https://www.jdsupra.com/legalnews/securities-regulation-and-enforcement-6813747/",
+          "publication_date": "2026-12-11",
+          "access_date": "2026-12-31",
+          "layer": "L5",
+          "type": "Legal Analysis",
+          "tier": "2",
+          "independence_group": "JDSUPRA-LEGAL",
+          "status": "CHECKED"
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "FAC-03",
+          "claim": "For the fiscal year ended September 30, 2026, the SEC reported 348 total enforcement actions, including 235 standalone cases.",
+          "source_ids": [
+            "SRC-03"
+          ],
+          "status": "VERIFIED",
+          "qualification": "Based on official SEC fiscal year reporting."
+        }
+      ],
+      "angle_gap": {
+        "existing_coverage": "Legal blogs summarize the raw FY2026 enforcement statistics for corporate compliance officers.",
+        "proposed_angle": "An investigative breakdown of how declining standalone case volumes correlate with rising unregulated financial fraud in retail sectors.",
+        "unique_value": "Minimalist vector motion graphic visualizations mapping multi-year federal enforcement trends against market fraud growth.",
+        "angle_type": [
+          "SYSTEM",
+          "CONSEQUENCE"
+        ],
+        "sentence": "Existing coverage primarily explains the raw SEC fiscal year 2026 enforcement statistics, but this documentary will reveal the structural compliance blind spots through multi-year federal data visualization."
+      },
+      "story_architecture": {
+        "opening_hook": "When federal enforcement numbers dip, white-collar criminals find unprecedented room to maneuver.",
+        "act_1": "The historical mandate of the SEC and how annual enforcement metrics shape market behavior.",
+        "act_2": "Dissecting the FY2026 report: 348 total actions, 235 standalone cases, and what the shift reveals about agency priorities.",
+        "midpoint": "The resource gap: how staffing and budgetary pressures limit complex financial investigations.",
+        "act_3": "The real-world consequence for retail investors when complex fraud goes uninvestigated.",
+        "final_payoff": "An authoritative look at whether institutional reform can restore proactive white-collar deterrence."
+      },
+      "trend": {
+        "phase": "EVERGREEN",
+        "velocity": "FLAT",
+        "observation_period": "November – December 2026",
+        "breakout_terms": [
+          "SEC FY2026 enforcement results",
+          "standalone enforcement actions",
+          "regulatory enforcement drought"
+        ],
+        "decay_days": null,
+        "decay_range": {
+          "minimum": null,
+          "maximum": null
+        },
+        "forecast_confidence": "HIGH",
+        "window_test": "PASS",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "Congressional oversight hearings on SEC budget and enforcement efficacy",
+        "date": "2027-02-15",
+        "status": "Expected",
+        "source_ids": [
+          "SRC-03"
+        ]
+      },
+      "visual_base": [
+        {
+          "asset_class": "SEC Annual Enforcement Reports",
+          "availability": "HIGH",
+          "rights_status": "PUBLIC DOMAIN"
+        },
+        {
+          "asset_class": "Statistical 2D motion graphic charts",
+          "availability": "HIGH",
+          "rights_status": "LICENSED"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "Natural fit for 20-minute analytical documentary",
+        "reconstruction_requirement": "None; data-driven motion graphics and expert commentary synthesis",
+        "complexity": "LOW",
+        "animation_suitability": "HIGH",
+        "constraints": [
+          "Subject matter is analytical rather than fast-breaking daily news"
+        ]
+      },
+      "risk": {
+        "legal": [
+          "None; based on published government statistical reports"
+        ],
+        "factual": [
+          "Strict adherence to SEC official figures"
+        ],
+        "rights": [
+          "Public domain government data"
+        ],
+        "volatility": "Stable institutional data release",
+        "as_of": "2026-12-31",
+        "advertiser_suitability": "LOW",
+        "mitigation": [
+          "Present data objectively with multiple legal expert viewpoints"
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS",
+        "R4": "PASS",
+        "R5": "PASS",
+        "R6": "PASS",
+        "R7": "PASS",
+        "R8": "PASS",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 25,
+        "story": 13,
+        "visual": 14,
+        "angle_gap": 13,
+        "rights": 10,
+        "runtime": 10,
+        "source_diversity": 5,
+        "audience_retention": 5,
+        "total": 95,
+        "justification": "Flawless Tier-1 government report foundation, highly structured analytical arc, and exceptional motion graphics potential."
+      },
+      "score_b": {
+        "velocity": 15,
+        "phase": 20,
+        "sentiment": 14,
+        "us_identity": 14,
+        "escalation": 6,
+        "total": 69,
+        "partial": false,
+        "justification": "Steady evergreen institutional interest with stable long-tail search potential rather than explosive short-term news velocity."
+      },
+      "confidence": {
+        "evidence": "HIGH",
+        "trend": "HIGH",
+        "angle": "HIGH"
+      },
+      "verdict": "EVERGREEN",
+      "verdict_cap": null,
+      "reason": "High craft score (95) with stable evergreen institutional metrics, perfectly aligning with the studio's recurring financial crime and regulatory analysis portfolio.",
+      "commission_date": "2026-12-31",
+      "publish_by": null
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "topic_id": "C-06",
+      "title": "The Synapse Aftermath: Non-Bank Pass-Through Account Freezes",
+      "killer_reason": "Overlap >60% with existing covered topics in channel archive.",
+      "failed_gates": [
+        "DEDUPE"
+      ]
+    },
+    {
+      "topic_id": "C-07",
+      "title": "The Huawei 20-Year US Trade Secret Conspiracy Trial",
+      "killer_reason": "Saturated by existing 3-year documentary output across multiple media channels.",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "C-08",
+      "title": "Private Equity Roll-Up Fraud in Rural Emergency Rooms",
+      "killer_reason": "Lacks fresh Q4 2026 primary institutional documentation to support current investigative cycle.",
+      "failed_gates": [
+        "R2"
+      ]
+    },
+    {
+      "topic_id": "C-09",
+      "title": "Defense Subcontractor Cybersecurity Audit Falsification",
+      "killer_reason": "Insufficient public visual base of court records for this specific production cycle.",
+      "failed_gates": [
+        "R5"
+      ]
+    },
+    {
+      "topic_id": "C-10",
+      "title": "Algorithmic Spoofing in Decentralized Treasury Markets",
+      "killer_reason": "Lack of concrete primary DOJ/SEC indictments tied to this specific market mechanism in current records.",
+      "failed_gates": [
+        "R2"
+      ]
+    },
+    {
+      "topic_id": "C-11",
+      "title": "The State-Federal Beneficial Ownership Legal War",
+      "killer_reason": "Overlap >60% with existing covered topic ('The Transparency Void').",
+      "failed_gates": [
+        "DEDUPE"
+      ]
+    },
+    {
+      "topic_id": "C-12",
+      "title": "Micro-Cap Social Media Pump-and-Dump Networks",
+      "killer_reason": "Saturated historical subject matter.",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "C-13",
+      "title": "The FinCEN 2026 AML & Whistleblower Regulatory Overhaul",
+      "killer_reason": "Overlap >60% with existing covered topic ('The FinCEN FinTech Chokepoint').",
+      "failed_gates": [
+        "DEDUPE"
+      ]
+    },
+    {
+      "topic_id": "C-14",
+      "title": "Silicon Leak: AI Chip Supply Chain Espionage",
+      "killer_reason": "Overlap >60% with existing covered topic.",
+      "failed_gates": [
+        "DEDUPE"
+      ]
+    },
+    {
+      "topic_id": "C-15",
+      "title": "The Form ADV RIA Fraud Crackdown",
+      "killer_reason": "Overlap >60% with existing covered topic.",
+      "failed_gates": [
+        "DEDUPE"
+      ]
+    }
+  ],
+  "portfolio_analysis": {
+    "rush_count": 0,
+    "commission_count": 2,
+    "evergreen_count": 1,
+    "hold_count": 0,
+    "rejected_count": 10,
+    "diversity_assessment": "The selected slate perfectly balances active federal enforcement (Topic 1: Cross-Border Fraud), high-growth tech corporate espionage (Topic 2: AI Infrastructure), and long-tail institutional regulatory analysis (Topic 3: Enforcement Drought). Zero sub-theme concentration overlap.",
+    "shortfalls": []
+  },
+  "research_gaps": [],
+  "recommended_publish_by": "2027-02-10",
+  "final_recommendation": "Commission Topic 1 ('Shadow Networks') and Topic 2 ('The Circuit Heist') for immediate production within the 21-day lead time window. Schedule Topic 3 ('The Enforcement Drought') as an evergreen anchor piece to maintain balanced channel output."
+}
