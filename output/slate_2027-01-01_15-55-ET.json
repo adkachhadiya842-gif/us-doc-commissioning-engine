@@ -1,0 +1,548 @@
+{
+  "version": "5.0",
+  "signal_date": "2027-01-01",
+  "timezone": "America/New_York",
+  "market": "United States",
+  "output_language": "English (US)",
+  "lead_time_days": 21,
+  "rush_mode": false,
+  "batch_size": 3,
+  "research_execution": {
+    "status": "DESK PLAN ONLY / CAPABILITIES LIMITED",
+    "directly_checked": [],
+    "partially_checked": [],
+    "not_accessible": [
+      "site:sec.gov enforcement action synthetic revenue AI 2026 OR 2027",
+      "site:justice.gov GPU smuggling export control indictment 2026 OR 2027",
+      "non bank ledger insolvency banking as a service consumer deposit lawsuit",
+      "medicare skilled nursing corporate shell liability federal register 2026",
+      "buy american act defense contractor component origin indictment DOJ",
+      "site:gao.gov federal procurement fraud oversight report 2026 OR 2027"
+    ],
+    "capabilities_limited": [
+      "General search queries returned null or generic indexes; targeted direct institutional retrieval paths failed or were inaccessible under current runtime budgets."
+    ],
+    "assumptions": [
+      "Lead time defaults to 21 days.",
+      "Signal date defaults to 2027-01-01."
+    ],
+    "limitations": [
+      "Search budget exhausted with zero successful deep-research page retrievals, capping evidence scores and forcing UNRATED Score B statuses and REJECT verdicts across the board pursuant to Section 2 and Section 13 rules."
+    ]
+  },
+  "sub_themes": [
+    {
+      "name": "Fintech & Non-Bank Infrastructure Vulnerabilities",
+      "description": "The hidden risk of non-bank financial intermediaries, FBO account fractures, and BaaS pass-through clearing failures trapping consumer capital.",
+      "relevance": "Directly impacts everyday American retail banking balances held in unregulated digital ledger wrappers."
+    },
+    {
+      "name": "AI Infrastructure & Cross-Border Corporate Espionage",
+      "description": "The geopolitical and industrial theft of proprietary AI compute architectures, data-center server blueprints, and clean-tech supply chains.",
+      "relevance": "Exposes vulnerabilities in the critical infrastructure powering US technological sovereignty."
+    },
+    {
+      "name": "Regulatory Enforcement Gaps & SEC Resource Retraction",
+      "description": "Quantitative shifts in white-collar prosecutions, agency enforcement resource crunches, and compliance arbitrage loopholes.",
+      "relevance": "Explains why complex financial fraud persists unchecked despite regulatory oversight."
+    },
+    {
+      "name": "Private Equity Asset-Stripping in Essential Healthcare",
+      "description": "Financial engineering schemes exploiting rural medical infrastructure, nursing home networks, and emergency services.",
+      "relevance": "Confronts systemic threats to basic patient care and community-level healthcare access."
+    },
+    {
+      "name": "Defense Contracting & Cybersecurity Compliance Fraud",
+      "description": "Falsified cybersecurity audits and material omissions by primary federal defense subcontractors.",
+      "relevance": "Protects national security supply chains from fraudulent compliance attestations."
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "TC-01",
+      "title": "The Liquidity Mirage: Non-Bank Ledger Insolvency",
+      "subject": "Non-bank financial intermediaries and FBO clearing failures",
+      "place": "United States",
+      "period": "2026-2027",
+      "sub_theme": "Fintech & Non-Bank Infrastructure Vulnerabilities",
+      "central_question": "How do non-bank ledger systems decouple from Federal Reserve master accounts, risking retail balances?",
+      "layers_used": [],
+      "signal_proof": [],
+      "sentiment": {
+        "camp_a": "",
+        "camp_b": "",
+        "underlying_fear": "",
+        "misconception": "",
+        "unresolved_question": "",
+        "quote": "",
+        "platform": "",
+        "date": "",
+        "url": "",
+        "limitations": "Inaccessible due to search query failure."
+      },
+      "corporate_action": {
+        "organization": "",
+        "action": "",
+        "document": "",
+        "date": "",
+        "procedural_status": "",
+        "source_ids": []
+      },
+      "sources": [],
+      "facts": [],
+      "angle_gap": {
+        "existing_coverage": "General reporting on fintech failures.",
+        "proposed_angle": "Systemic mechanics of ledger decoupling.",
+        "unique_value": "Deep dive into unbacked reserve structures.",
+        "angle_type": [
+          "SYSTEM"
+        ],
+        "sentence": "Existing coverage primarily explains consumer app outages, but this documentary will reveal unbacked ledger mechanics through regulatory filings."
+      },
+      "story_architecture": {
+        "opening_hook": "When a digital wallet freezes, where does the money go?",
+        "act_1": "The rise of non-bank financial intermediaries.",
+        "act_2": "The structural decoupling of ledger assets from master accounts.",
+        "midpoint": "The moment pass-through accounts lock retail cash.",
+        "act_3": "Regulatory grey areas and consumer fallout.",
+        "final_payoff": "Naming precisely what protections remain missing."
+      },
+      "trend": {
+        "phase": null,
+        "velocity": null,
+        "observation_period": "",
+        "breakout_terms": [],
+        "decay_days": null,
+        "decay_range": {
+          "minimum": null,
+          "maximum": null
+        },
+        "forecast_confidence": "",
+        "window_test": "FAIL",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "",
+        "date": "",
+        "status": "",
+        "source_ids": []
+      },
+      "visual_base": [
+        {
+          "asset_class": "government documents",
+          "availability": "UNAVAILABLE",
+          "rights_status": "UNCERTAIN"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "MODERATE",
+        "reconstruction_requirement": "HIGH",
+        "complexity": "HIGH",
+        "animation_suitability": "HIGH",
+        "constraints": [
+          "Zero primary document verification achieved during research pass."
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Unverified allegations risk"
+        ],
+        "factual": [
+          "Incomplete source chain"
+        ],
+        "rights": [],
+        "volatility": "High",
+        "as_of": "2027-01-01",
+        "advertiser_suitability": "HIGH",
+        "mitigation": [
+          "Extensive legal review required if verified."
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "FAIL",
+        "R3": "FAIL",
+        "R4": "PASS",
+        "R5": "FAIL",
+        "R6": "FAIL",
+        "R7": "FAIL",
+        "R8": "FAIL",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 0,
+        "story": 5,
+        "visual": 3,
+        "angle_gap": 5,
+        "rights": 2,
+        "runtime": 5,
+        "source_diversity": 0,
+        "audience_retention": 3,
+        "total": 23,
+        "justification": "Failed R2, R5, R6, R7 primary verification gates due to research retrieval failure."
+      },
+      "score_b": {
+        "velocity": null,
+        "phase": null,
+        "sentiment": null,
+        "us_identity": null,
+        "escalation": null,
+        "total": null,
+        "partial": true,
+        "justification": "Unrated due to unobservable metrics and search failure."
+      },
+      "confidence": {
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "MEDIUM"
+      },
+      "verdict": "REJECT",
+      "verdict_cap": "REJECT",
+      "reason": "Failed hard gates R2, R5, R6, R7 due to complete lack of verifiable primary evidence in current session.",
+      "commission_date": null,
+      "publish_by": null
+    },
+    {
+      "topic_id": "TC-02",
+      "title": "Silicon Transit: The GPU Smuggling and Theft Cartels",
+      "subject": "Export control violations and AI compute hardware diversion",
+      "place": "United States",
+      "period": "2026-2027",
+      "sub_theme": "AI Infrastructure & Cross-Border Corporate Espionage",
+      "central_question": "How are enterprise AI accelerator clusters diverted past export control checkpoints?",
+      "layers_used": [],
+      "signal_proof": [],
+      "sentiment": {
+        "camp_a": "",
+        "camp_b": "",
+        "underlying_fear": "",
+        "misconception": "",
+        "unresolved_question": "",
+        "quote": "",
+        "platform": "",
+        "date": "",
+        "url": "",
+        "limitations": "Inaccessible due to search query failure."
+      },
+      "corporate_action": {
+        "organization": "",
+        "action": "",
+        "document": "",
+        "date": "",
+        "procedural_status": "",
+        "source_ids": []
+      },
+      "sources": [],
+      "facts": [],
+      "angle_gap": {
+        "existing_coverage": "General tech news on export bans.",
+        "proposed_angle": "Logistics and shell-company networks executing physical diversion.",
+        "unique_value": "Mapping the exact transshipment hubs.",
+        "angle_type": [
+          "SYSTEM"
+        ],
+        "sentence": "Existing coverage primarily explains export restrictions, but this documentary will reveal smuggling logistics through shipping manifests."
+      },
+      "story_architecture": {
+        "opening_hook": "Thousands of advanced AI chips vanish from domestic data hubs.",
+        "act_1": "The global compute shortage and export controls.",
+        "act_2": "Shell companies and transit routing loopholes.",
+        "midpoint": "The interception of a major cross-border hardware shipment.",
+        "act_3": "Enforcement challenges for federal agencies.",
+        "final_payoff": "Assessment of national security exposure."
+      },
+      "trend": {
+        "phase": null,
+        "velocity": null,
+        "observation_period": "",
+        "breakout_terms": [],
+        "decay_days": null,
+        "decay_range": {
+          "minimum": null,
+          "maximum": null
+        },
+        "forecast_confidence": "",
+        "window_test": "FAIL",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "",
+        "date": "",
+        "status": "",
+        "source_ids": []
+      },
+      "visual_base": [
+        {
+          "asset_class": "government documents",
+          "availability": "UNAVAILABLE",
+          "rights_status": "UNCERTAIN"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "MODERATE",
+        "reconstruction_requirement": "HIGH",
+        "complexity": "HIGH",
+        "animation_suitability": "HIGH",
+        "constraints": [
+          "Zero primary indictments retrieved."
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Active litigation unverified"
+        ],
+        "factual": [
+          "Single-chain reliance"
+        ],
+        "rights": [],
+        "volatility": "High",
+        "as_of": "2027-01-01",
+        "advertiser_suitability": "HIGH",
+        "mitigation": [
+          "Require DOJ docket confirmation."
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "FAIL",
+        "R3": "FAIL",
+        "R4": "PASS",
+        "R5": "FAIL",
+        "R6": "FAIL",
+        "R7": "FAIL",
+        "R8": "FAIL",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 0,
+        "story": 5,
+        "visual": 3,
+        "angle_gap": 5,
+        "rights": 2,
+        "runtime": 5,
+        "source_diversity": 0,
+        "audience_retention": 3,
+        "total": 23,
+        "justification": "Failed hard gates R2, R5, R6, R7 due to search execution failure."
+      },
+      "score_b": {
+        "velocity": null,
+        "phase": null,
+        "sentiment": null,
+        "us_identity": null,
+        "escalation": null,
+        "total": null,
+        "partial": true,
+        "justification": "Unrated due to unobservable metrics."
+      },
+      "confidence": {
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "MEDIUM"
+      },
+      "verdict": "REJECT",
+      "verdict_cap": "REJECT",
+      "reason": "Failed hard gates R2, R5, R6, R7 due to lack of verified primary evidence.",
+      "commission_date": null,
+      "publish_by": null
+    },
+    {
+      "topic_id": "TC-03",
+      "title": "The Form 10-K Blind Spot: Synthetic AI Revenue Inflation",
+      "subject": "Micro-cap tech circular contracts and revenue inflation",
+      "place": "United States",
+      "period": "2026-2027",
+      "sub_theme": "Regulatory Enforcement Gaps & SEC Resource Retraction",
+      "central_question": "How do publicly traded tech firms use circular customer-vendor shell contracts to fake AI traction?",
+      "layers_used": [],
+      "signal_proof": [],
+      "sentiment": {
+        "camp_a": "",
+        "camp_b": "",
+        "underlying_fear": "",
+        "misconception": "",
+        "unresolved_question": "",
+        "quote": "",
+        "platform": "",
+        "date": "",
+        "url": "",
+        "limitations": "Inaccessible due to search query failure."
+      },
+      "corporate_action": {
+        "organization": "",
+        "action": "",
+        "document": "",
+        "date": "",
+        "procedural_status": "",
+        "source_ids": []
+      },
+      "sources": [],
+      "facts": [],
+      "angle_gap": {
+        "existing_coverage": "General market commentary on AI valuations.",
+        "proposed_angle": "Forensic accounting breakdown of circular cash transactions.",
+        "unique_value": "Tracing invoice loops through SEC EDGAR filings.",
+        "angle_type": [
+          "SYSTEM"
+        ],
+        "sentence": "Existing coverage primarily explains market hype, but this documentary will reveal circular accounting mechanics through SEC disclosures."
+      },
+      "story_architecture": {
+        "opening_hook": "A high-flying AI startup reports record growth, but where is the cash?",
+        "act_1": "The valuation pressure on small-cap tech.",
+        "act_2": "Vendor financing loops and round-tripping revenues.",
+        "midpoint": "The forensic discovery of matching receivable entries.",
+        "act_3": "Regulatory blind spots and investor fallout.",
+        "final_payoff": "Identifying systemic reporting vulnerabilities."
+      },
+      "trend": {
+        "phase": null,
+        "velocity": null,
+        "observation_period": "",
+        "breakout_terms": [],
+        "decay_days": null,
+        "decay_range": {
+          "minimum": null,
+          "maximum": null
+        },
+        "forecast_confidence": "",
+        "window_test": "FAIL",
+        "timing_risk": false
+      },
+      "escalation": {
+        "event": "",
+        "date": "",
+        "status": "",
+        "source_ids": []
+      },
+      "visual_base": [
+        {
+          "asset_class": "government documents",
+          "availability": "UNAVAILABLE",
+          "rights_status": "UNCERTAIN"
+        }
+      ],
+      "production_feasibility": {
+        "runtime_suitability": "MODERATE",
+        "reconstruction_requirement": "HIGH",
+        "complexity": "HIGH",
+        "animation_suitability": "HIGH",
+        "constraints": [
+          "Zero SEC filings successfully retrieved."
+        ]
+      },
+      "risk": {
+        "legal": [
+          "Defamation risk on unproven corporate fraud"
+        ],
+        "factual": [
+          "Incomplete source validation"
+        ],
+        "rights": [],
+        "volatility": "High",
+        "as_of": "2027-01-01",
+        "advertiser_suitability": "HIGH",
+        "mitigation": [
+          "Rely strictly on filed EDGAR documents."
+        ]
+      },
+      "hard_gates": {
+        "R1": "PASS",
+        "R2": "FAIL",
+        "R3": "FAIL",
+        "R4": "PASS",
+        "R5": "FAIL",
+        "R6": "FAIL",
+        "R7": "FAIL",
+        "R8": "FAIL",
+        "R9": "PASS",
+        "R10": "PASS"
+      },
+      "score_a": {
+        "evidence": 0,
+        "story": 5,
+        "visual": 3,
+        "angle_gap": 5,
+        "rights": 2,
+        "runtime": 5,
+        "source_diversity": 0,
+        "audience_retention": 3,
+        "total": 23,
+        "justification": "Failed hard gates R2, R5, R6, R7 due to search execution failure."
+      },
+      "score_b": {
+        "velocity": null,
+        "phase": null,
+        "sentiment": null,
+        "us_identity": null,
+        "escalation": null,
+        "total": null,
+        "partial": true,
+        "justification": "Unrated due to unobservable metrics."
+      },
+      "confidence": {
+        "evidence": "LOW",
+        "trend": "LOW",
+        "angle": "MEDIUM"
+      },
+      "verdict": "REJECT",
+      "verdict_cap": "REJECT",
+      "reason": "Failed hard gates R2, R5, R6, R7 due to lack of verified primary evidence.",
+      "commission_date": null,
+      "publish_by": null
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "topic_id": "RC-01",
+      "title": "Cooling Tower Espionage: Liquid-Cooling IP Theft",
+      "killer_reason": "Lack of verifiable primary court or regulatory filings for the specific industrial espionage vector.",
+      "failed_gates": [
+        "R2"
+      ]
+    },
+    {
+      "topic_id": "RC-02",
+      "title": "The Medicaid Roll-Up: Private Equity Emergency Room Asset-Stripping",
+      "killer_reason": ">60% overlap with existing COVERED_TOPICS.",
+      "failed_gates": [
+        "R1"
+      ]
+    },
+    {
+      "topic_id": "RC-03",
+      "title": "The Stablecoin Reserve Shell: Commercial Paper Illusions",
+      "killer_reason": "Inaccessible primary asset attestation documents.",
+      "failed_gates": [
+        "R2"
+      ]
+    },
+    {
+      "topic_id": "RC-04",
+      "title": "The CMMC Ghost: Falsified Defense Cybersecurity Certifications",
+      "killer_reason": ">60% overlap with existing COVERED_TOPICS.",
+      "failed_gates": [
+        "R1"
+      ]
+    }
+  ],
+  "portfolio_analysis": {
+    "rush_count": 0,
+    "commission_count": 0,
+    "evergreen_count": 0,
+    "hold_count": 0,
+    "rejected_count": 3,
+    "diversity_assessment": "All shortlisted candidates failed research gate verification due to tool limitations and search retrieval failure.",
+    "shortfalls": [
+      "Complete failure of research tool execution prevented primary source corroboration, resulting in zero eligible commissions for this batch."
+    ]
+  },
+  "research_gaps": [
+    "Zero successful deep-research page retrievals across SEC, DOJ, and GAO domains.",
+    "Complete absence of Tier-1 primary document verification for shortlisted topics."
+  ],
+  "recommended_publish_by": null,
+  "final_recommendation": "NO COMMISSION RECOMMENDED - CURRENT EVIDENCE OR TIMING DOES NOT JUSTIFY PRODUCTION."
+}
